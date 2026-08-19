@@ -2,15 +2,33 @@
 -- Requires pgcrypto extension for gen_random_uuid()
 CREATE EXTENSION IF NOT EXISTS pgcrypto;
 
+CREATE TABLE users (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    username VARCHAR(100) UNIQUE NOT NULL,
+    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+INSERT INTO users (id, username, created_at)
+VALUES (
+    '11111111-1111-1111-1111-111111111111',
+    'mock_user',
+    NOW()
+)
+ON CONFLICT (username) DO NOTHING;
+
 CREATE TABLE exercise_families (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    user_id UUID NOT NULL,
     name VARCHAR(150) NOT NULL UNIQUE,
     description TEXT NULL,
-    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+    CONSTRAINT fk_exercise_families_user
+        FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
 );
 
 CREATE TABLE exercises (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    user_id UUID NOT NULL,
     family_id UUID NULL,
     canonical_name VARCHAR(255) NOT NULL UNIQUE,
     body_region VARCHAR(50) NULL,
@@ -26,19 +44,24 @@ CREATE TABLE exercises (
     explanation_video_url VARCHAR(500) NULL,
     is_custom BOOLEAN NOT NULL DEFAULT FALSE,
     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+    CONSTRAINT fk_exercises_user
+        FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
     CONSTRAINT fk_exercises_family
         FOREIGN KEY (family_id) REFERENCES exercise_families(id)
 );
 
 CREATE TABLE workout_sessions (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    user_id UUID NOT NULL,
     session_name VARCHAR(150) NULL,
     date TIMESTAMPTZ NOT NULL DEFAULT NOW(),
     weekday VARCHAR NOT NULL,
     raw_input_text TEXT NULL,
     raw_audio_uri VARCHAR(500) NULL,
     notes TEXT NULL,
-    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+    CONSTRAINT fk_workout_sessions_user
+        FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
 );
 
 CREATE TABLE logged_sets (
@@ -71,9 +94,12 @@ CREATE TABLE logged_sets (
 
 CREATE TABLE workout_templates (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    user_id UUID NOT NULL,
     name VARCHAR(150) NOT NULL,
     description TEXT NULL,
-    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+    CONSTRAINT fk_workout_templates_user
+        FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
 );
 
 CREATE TABLE template_items (
@@ -96,6 +122,15 @@ CREATE TABLE template_items (
         CHECK (target_rest_seconds IS NULL OR target_rest_seconds >= 0)
 );
 
+CREATE INDEX idx_users_username
+    ON users (username);
+
+CREATE INDEX idx_exercise_families_user_id
+    ON exercise_families (user_id);
+
+CREATE INDEX idx_exercises_user_id
+    ON exercises (user_id);
+
 CREATE INDEX idx_exercises_family_id
     ON exercises (family_id);
 
@@ -107,6 +142,12 @@ CREATE INDEX idx_exercises_primary_muscle_group
 
 CREATE INDEX idx_exercises_equipment
     ON exercises (equipment);
+
+CREATE INDEX idx_workout_sessions_user_id
+    ON workout_sessions (user_id);
+
+CREATE INDEX idx_workout_templates_user_id
+    ON workout_templates (user_id);
 
 CREATE INDEX idx_logged_sets_session_id
     ON logged_sets (session_id);
