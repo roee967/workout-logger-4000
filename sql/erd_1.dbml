@@ -1,0 +1,436 @@
+Project workout_logger_conceptual_erd {
+  database_type: 'PostgreSQL'
+  Note: 'Conceptual ERD for the approved provenance-first workout logger schema. This is a design artifact, not production DDL.'
+}
+
+enum source_kind {
+  external_dataset
+  manual
+  internal
+}
+
+enum import_status {
+  running
+  completed
+  failed
+  partial
+}
+
+enum measurement_type {
+  reps
+  duration
+  either
+}
+
+enum global_movement_type {
+  push
+  pull
+  other
+  unknown
+}
+
+enum global_exercise_status {
+  active
+  provisional
+  deprecated
+  merged
+}
+
+enum alias_kind {
+  alternate_name
+  abbreviation
+  translation
+  slang
+  source_term
+}
+
+enum mapping_status {
+  proposed
+  confirmed
+  rejected
+  needs_review
+}
+
+enum mapping_method {
+  manual
+  alias
+  rule
+  similarity
+  model
+  other
+}
+
+enum user_exercise_status {
+  active
+  archived
+  merged
+}
+
+enum enrichment_value_kind {
+  text
+  number
+  boolean
+  structured
+}
+
+enum enrichment_origin_kind {
+  global_catalog
+  system_inference
+  confirmed_user_interpretation
+}
+
+enum enrichment_status {
+  proposed
+  confirmed
+  superseded
+  rejected
+}
+
+enum parse_status {
+  unparsed
+  parsed
+  needs_review
+  confirmed
+  failed
+}
+
+enum rep_scope {
+  total
+  per_side
+  per_limb
+  alternating
+  unknown
+}
+
+enum side {
+  left
+  right
+  bilateral
+  alternating
+}
+
+enum parse_revision_status {
+  generated
+  superseded
+  confirmed
+  rejected
+}
+
+enum parse_target_type {
+  session
+  workout_exercise
+  set
+}
+
+enum parse_value_origin {
+  parser
+  user_correction
+  manual_entry
+}
+
+Table users {
+  id uuid [pk, not null]
+  username varchar(100) [not null, unique]
+  status varchar(30)
+  created_at timestamp [not null]
+
+  Note: 'Application users and ownership root.'
+}
+
+Table data_source {
+  id uuid [pk, not null]
+  name varchar(150) [not null, unique]
+  source_kind source_kind [not null]
+  version varchar(100)
+  homepage_url varchar(500)
+  created_at timestamp [not null]
+
+  Note: 'An external provider or other origin of exercise records.'
+}
+
+Table source_import_batch {
+  id uuid [pk, not null]
+  data_source_id uuid [not null]
+  started_at timestamp [not null]
+  completed_at timestamp
+  status import_status [not null]
+  source_version varchar(100)
+  source_uri varchar(500)
+  record_count integer
+  error_summary text
+
+  indexes {
+    data_source_id
+    (data_source_id, source_version)
+  }
+
+  Note: 'One ingestion run. Earlier imports remain available for audit.'
+}
+
+Table source_exercise_record {
+  id uuid [pk, not null]
+  data_source_id uuid [not null]
+  source_import_batch_id uuid [not null]
+  source_record_id varchar(255) [not null]
+  source_name varchar(255) [not null]
+  raw_payload jsonb [not null]
+  normalized_name varchar(255)
+  created_at timestamp [not null]
+
+  indexes {
+    (data_source_id, source_record_id) [unique]
+    normalized_name
+  }
+
+  Note: 'Lossless source evidence. source_record_id is only unique within a source.'
+}
+
+Table global_exercise {
+  id uuid [pk, not null]
+  canonical_name varchar(255) [not null, unique]
+  description text
+  measurement_type measurement_type [not null]
+  movement_type global_movement_type [not null]
+  body_region varchar(100)
+  equipment varchar(100)
+  laterality varchar(50)
+  status global_exercise_status [not null]
+  created_at timestamp [not null]
+  updated_at timestamp [not null]
+
+  indexes {
+    body_region
+    movement_type
+    equipment
+    status
+  }
+
+  Note: 'Curated application-level exercise identity, not a copied source row.'
+}
+
+Table global_exercise_alias {
+  id uuid [pk, not null]
+  global_exercise_id uuid [not null]
+  alias varchar(255) [not null]
+  locale varchar(20)
+  alias_kind alias_kind [not null]
+  confidence decimal(5,4)
+  created_at timestamp [not null]
+
+  indexes {
+    alias
+    (global_exercise_id, alias, locale) [unique]
+  }
+
+  Note: 'Alternate names used for matching while canonical_name remains stable.'
+}
+
+Table global_exercise_source_map {
+  id uuid [pk, not null]
+  source_exercise_record_id uuid [not null]
+  global_exercise_id uuid [not null]
+  mapping_status mapping_status [not null]
+  confidence decimal(5,4)
+  mapping_method mapping_method [not null]
+  reviewed_by uuid
+  reviewed_at timestamp
+  notes text
+  created_at timestamp [not null]
+  updated_at timestamp [not null]
+
+  indexes {
+    (source_exercise_record_id, global_exercise_id) [unique]
+    global_exercise_id
+    mapping_status
+  }
+
+  Note: 'Mapping uncertainty and review metadata belong on the relationship.'
+}
+
+Table user_exercise {
+  id uuid [pk, not null]
+  user_id uuid [not null]
+  name varchar(255) [not null]
+  measurement_type measurement_type
+  laterality varchar(50)
+  notes text
+  status user_exercise_status [not null]
+  created_at timestamp [not null]
+  updated_at timestamp [not null]
+
+  indexes {
+    (user_id, name) [unique]
+    user_id
+    status
+  }
+
+  Note: 'The user\'s own exercise vocabulary. It may exist without a global match.'
+}
+
+Table user_exercise_global_match {
+  id uuid [pk, not null]
+  user_exercise_id uuid [not null]
+  global_exercise_id uuid [not null]
+  match_status mapping_status [not null]
+  confidence decimal(5,4)
+  match_method mapping_method [not null]
+  is_current boolean [not null]
+  created_at timestamp [not null]
+  ended_at timestamp
+  notes text
+
+  indexes {
+    user_exercise_id
+    global_exercise_id
+    (user_exercise_id, is_current)
+  }
+
+  Note: 'Match history allows global interpretation to change without changing user identity.'
+}
+
+Table user_exercise_enrichment {
+  id uuid [pk, not null]
+  user_exercise_id uuid [not null]
+  attribute_name varchar(100) [not null]
+  attribute_value text [not null]
+  value_kind enrichment_value_kind [not null]
+  origin_kind enrichment_origin_kind [not null]
+  origin_reference uuid
+  confidence decimal(5,4)
+  status enrichment_status [not null]
+  parser_or_model_version varchar(100)
+  created_at timestamp [not null]
+  superseded_at timestamp
+
+  indexes {
+    user_exercise_id
+    (user_exercise_id, attribute_name, status)
+  }
+
+  Note: 'Optional materialized effective attributes. Never silently overwrites user facts.'
+}
+
+Table workout_session {
+  id uuid [pk, not null]
+  user_id uuid [not null]
+  occurred_at timestamp [not null]
+  session_name varchar(150)
+  raw_input_text text
+  raw_audio_uri varchar(500)
+  notes text
+  parse_status parse_status [not null]
+  parser_version varchar(100)
+  created_at timestamp [not null]
+  updated_at timestamp [not null]
+
+  indexes {
+    user_id
+    occurred_at
+    parse_status
+  }
+
+  Note: 'Workout event and append-preserving raw user input.'
+}
+
+Table workout_exercise {
+  id uuid [pk, not null]
+  workout_session_id uuid [not null]
+  user_exercise_id uuid [not null]
+  order_in_session integer [not null]
+  notes text
+  created_at timestamp [not null]
+
+  indexes {
+    workout_session_id
+    user_exercise_id
+    (workout_session_id, order_in_session) [unique]
+  }
+
+  Note: 'One exercise occurrence within a workout. Keeps history tied to user vocabulary.'
+}
+
+Table workout_set {
+  id uuid [pk, not null]
+  workout_exercise_id uuid [not null]
+  set_order integer [not null]
+  reps integer
+  duration_seconds integer
+  load_value decimal(10,3)
+  load_unit varchar(30)
+  rep_scope rep_scope [not null]
+  side side
+  rest_after_seconds integer
+  execution_details jsonb
+  notes text
+  raw_fragment text
+  created_at timestamp [not null]
+
+  indexes {
+    workout_exercise_id
+    (workout_exercise_id, set_order) [unique]
+  }
+
+  Note: 'Performed set. NULL means unknown or unstated; zero is a reported value.'
+}
+
+Table workout_parse_revision {
+  id uuid [pk, not null]
+  workout_session_id uuid [not null]
+  revision_number integer [not null]
+  parser_version varchar(100)
+  status parse_revision_status [not null]
+  created_at timestamp [not null]
+  created_by uuid
+  notes text
+
+  indexes {
+    workout_session_id
+    (workout_session_id, revision_number) [unique]
+  }
+
+  Note: 'Auditable parser or correction revision for a workout session.'
+}
+
+Table workout_parse_value {
+  id uuid [pk, not null]
+  workout_parse_revision_id uuid [not null]
+  target_type parse_target_type [not null]
+  target_id uuid [not null]
+  field_name varchar(100) [not null]
+  value text
+  confidence decimal(5,4)
+  origin parse_value_origin [not null]
+  created_at timestamp [not null]
+
+  indexes {
+    workout_parse_revision_id
+    (target_type, target_id)
+  }
+
+  Note: 'Interpreted value at session, exercise, or set scope. Target integrity is enforced conceptually for now.'
+}
+
+Ref: source_import_batch.data_source_id > data_source.id [delete: restrict]
+Ref: source_exercise_record.data_source_id > data_source.id [delete: restrict]
+Ref: source_exercise_record.source_import_batch_id > source_import_batch.id [delete: restrict]
+
+Ref: global_exercise_alias.global_exercise_id > global_exercise.id [delete: cascade]
+Ref: global_exercise_source_map.source_exercise_record_id > source_exercise_record.id [delete: cascade]
+Ref: global_exercise_source_map.global_exercise_id > global_exercise.id [delete: cascade]
+Ref: global_exercise_source_map.reviewed_by > users.id [delete: set null]
+
+Ref: user_exercise.user_id > users.id [delete: cascade]
+Ref: user_exercise_global_match.user_exercise_id > user_exercise.id [delete: cascade]
+Ref: user_exercise_global_match.global_exercise_id > global_exercise.id [delete: restrict]
+Ref: user_exercise_enrichment.user_exercise_id > user_exercise.id [delete: cascade]
+
+Ref: workout_session.user_id > users.id [delete: cascade]
+Ref: workout_exercise.workout_session_id > workout_session.id [delete: cascade]
+Ref: workout_exercise.user_exercise_id > user_exercise.id [delete: restrict]
+Ref: workout_set.workout_exercise_id > workout_exercise.id [delete: cascade]
+
+Ref: workout_parse_revision.workout_session_id > workout_session.id [delete: cascade]
+Ref: workout_parse_revision.created_by > users.id [delete: set null]
+
+// target_id in workout_parse_value is intentionally polymorphic at this conceptual stage.
+Ref: workout_parse_value.workout_parse_revision_id > workout_parse_revision.id [delete: cascade]

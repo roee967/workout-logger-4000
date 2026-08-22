@@ -1,0 +1,3635 @@
+# Proposed Exercise Family Catalog
+
+This is a Stage 2 proposal only. It does not write to PostgreSQL.
+
+- Source: `staging\exercise_records_clean.json`
+- Deterministic rules: 81
+- Proposed families: 75
+- Unambiguous proposed members: 2261
+- Ambiguous exercises requiring review: 482
+- Unresolved exercises: 499
+
+## Proposed Families
+
+### back extension
+- Confidence: **high**
+- Reason: The canonical movement phrase is back extension.
+- Members:
+  - `239` — Stability Ball Hyperextension
+  - `383` — Stability Ball Bent Knee Reverse Hyperextension
+  - `384` — Bodyweight Bent Knee Reverse Hyperextension
+  - `1826` — Stability Ball Reverse Hyperextension
+  - `1827` — Bodyweight Frog Reverse Hyperextension
+  - `1828` — Bodyweight Reverse Hyperextension
+  - `2162` — Stability Ball Frog Reverse Hyperextension
+
+### bear crawl
+- Confidence: **high**
+- Reason: The canonical movement phrase is bear crawl.
+- Members:
+  - `31` — Bodyweight Bear Crawl
+  - `1675` — Bodyweight Lateral Bear Crawl
+
+### bench press
+- Confidence: **high**
+- Reason: All bench press variations share horizontal pressing mechanics.
+- Members:
+  - `147` — Barbell Bench Press
+  - `165` — Barbell Close Grip Bench Press
+  - `181` — Barbell Incline Bench Press
+  - `185` — Double Dumbbell Reverse Grip Bench Press
+  - `204` — Barbell Decline Bench Press
+  - `415` — EZ Bar Close Grip Bench Press
+  - `416` — EZ Bar Close Grip Incline Bench Press
+  - `417` — EZ Bar Close Grip Decline Bench Press
+  - `435` — Barbell Close Grip Incline Bench Press
+  - `436` — Barbell Close Grip Decline Bench Press
+  - `480` — Trap Bar Bench Press
+  - `514` — Double Kettlebell Bottoms Up Incline Bench Press
+  - `518` — Alternating Double Kettlebell Bottoms Up Incline Bench Press
+  - `519` — Single Arm Kettlebell Bottoms Up Incline Bench Press
+  - `547` — Double Kettlebell Bottoms Up Bench Press
+  - `552` — Alternating Double Kettlebell Bottoms Up Bench Press
+  - `559` — Single Arm Kettlebell Bottoms Up Bench Press
+  - `584` — Double Kettlebell Bottoms Up Decline Bench Press
+  - `586` — Alternating Double Kettlebell Bottoms Up Decline Bench Press
+  - `605` — Single Arm Kettlebell Bottoms Up Decline Bench Press
+  - `676` — Double Kettlebell Bottoms Up Seesaw Bench Press
+  - `677` — Double Kettlebell Bottoms Up Seesaw Incline Bench Press
+  - `678` — Double Kettlebell Bottoms Up Seesaw Decline Bench Press
+  - `904` — Barbell Reverse Grip Bench Press
+  - `1164` — Trap Bar Bottoms Up Bench Press
+  - `1681` — Double Dumbbell Close Grip Bench Press
+  - `1690` — Double Dumbbell Close Grip Incline Bench Press
+  - `1779` — Single Arm Dumbbell Bench Press
+  - `1780` — Double Dumbbell Bench Press
+  - `1783` — Double Dumbbell Incline Bench Press
+  - `1800` — Double Dumbbell Decline Bench Press
+  - `1854` — Alternating Double Dumbbell Bench Press
+  - `1871` — Alternating Double Dumbbell Incline Bench Press
+  - `1872` — Alternating Double Dumbbell Decline Bench Press
+  - `1874` — Alternating Double Dumbbell Top Down Bench Press
+  - `1875` — Alternating Double Dumbbell Top Down Incline Bench Press
+  - `1876` — Alternating Double Dumbbell Top Down Decline Bench Press
+  - `1977` — Double Dumbbell Close Grip Decline Bench Press
+  - `2029` — Single Arm Dumbbell Incline Bench Press
+  - `2030` — Single Arm Dumbbell Decline Bench Press
+  - `2093` — Double Kettlebell Incline Bench Press
+  - `2094` — Single Arm Kettlebell Incline Bench Press
+  - `2095` — Alternating Double Kettlebell Incline Bench Press
+  - `2105` — Double Kettlebell Bench Press
+  - `2114` — Single Arm Kettlebell Bench Press
+  - `2117` — Alternating Double Kettlebell Bench Press
+  - `2124` — Double Kettlebell Decline Bench Press
+  - `2125` — Single Arm Kettlebell Decline Bench Press
+  - `2135` — Alternating Double Kettlebell Decline Bench Press
+  - `2206` — Double Dumbbell Seesaw Bench Press
+  - `2208` — Double Dumbbell Seesaw Incline Bench Press
+  - `2209` — Double Dumbbell Seesaw Decline Bench Press
+  - `2241` — Double Kettlebell Seesaw Bench Press
+  - `2242` — Double Kettlebell Seesaw Incline Bench Press
+  - `2244` — Double Kettlebell Seesaw Decline Bench Press
+  - `3115` — Barbell Reverse Grip Incline Bench Press
+  - `3116` — Barbell Reverse Grip Decline Bench Press
+
+### biceps curl
+- Confidence: **medium**
+- Reason: Biceps-curl variants share elbow-flexion mechanics; compound names remain reviewable.
+- Members:
+  - `115` — Cable Supine Bicep Curl
+  - `116` — Cable Straight Bar High Bicep Curl
+  - `117` — Double Dumbbell Spider Curl
+  - `118` — EZ Bar Spider Curl
+  - `119` — Stability Ball Cable Preacher Curl
+  - `120` — Single Arm Dumbbell Standing Concentration Curl
+  - `121` — EZ Bar Wide Grip Bicep Curl
+  - `122` — Single Arm Cable Standing High Bicep Curl
+  - `130` — EZ Bar Reverse Grip Bicep Curl
+  - `150` — Barbell Bicep Curl
+  - `155` — Cable Straight Bar Seated Bicep Curl
+  - `166` — Single Arm Cable Bicep Curl
+  - `174` — Kettlebell Horn Grip Bicep Curl
+  - `337` — Suspension Reverse Grip Bicep Curl
+  - `338` — Cable Straight Bar Reverse Grip Bicep Curl
+  - `339` — Single Arm Cable Reverse Grip Bicep Curl
+  - `386` — EZ Bar Close Grip Bicep Curl
+  - `512` — Single Arm Dumbbell Spider Curl
+  - `513` — Double Kettlebell Spider Curl
+  - `546` — Single Arm Kettlebell Spider Curl
+  - `583` — Macebell Offset Bicep Curl
+  - `611` — Macebell Reverse Grip Offset Bicep Curl
+  - `630` — Cable Straight Bar Spider Curl
+  - `644` — Dumbbell Crush Grip Spider Curl
+  - `645` — Alternating Double Dumbbell Spider Curl
+  - `652` — Alternating Double Kettlebell Spider Curl
+  - `684` — EZ Bar Wide Grip Strict Bicep Curl
+  - `856` — Single Arm Suspension Bicep Curl
+  - `952` — Suspension Single Leg Standing Bent Knee Bicep Curl
+  - `1082` — Barbell Reverse Grip Bicep Curl
+  - `1647` — Alternating Double Dumbbell Bicep Curl
+  - `1648` — Alternating Double Dumbbell Incline Bench Bicep Curl
+  - `1649` — Alternating Double Dumbbell Hammer Curl
+  - `1650` — Alternating Double Dumbbell Cross Body Hammer Curl
+  - `1651` — Single Arm Dumbbell Incline Bench Preacher Curl
+  - `1652` — Dumbbell Crush Grip Bicep Curl
+  - `1653` — Double Dumbbell Zottman Curl
+  - `1656` — Cable Rope Hammer Curl
+  - `1658` — Suspension Bicep Curl
+  - `1765` — Single Arm Dumbbell Seated Concentration Curl
+  - `1766` — Alternating Double Dumbbell Seated Bicep Curl
+  - `1843` — Cable Straight Bar Bicep Curl
+  - `1853` — Double Dumbbell Hammer Curl
+  - `1880` — Resistance Band Alternating Bicep Curl
+  - `1888` — Resistance Band Bicep Curl
+  - `1912` — Resistance Band Reverse Grip Bicep Curl
+  - `1913` — Resistance Band Alternating Reverse Grip Bicep Curl
+  - `1914` — Resistance Band Hammer Curl
+  - `1924` — Resistance Band Alternating Hammer Curl
+  - `1979` — Double Dumbbell Bicep Curl
+  - `1981` — Double Dumbbell Incline Bench Bicep Curl
+  - `1982` — Double Dumbbell Seated Hammer Curl
+  - `1983` — Alternating Double Dumbbell Seated Hammer Curl
+  - `1984` — Double Dumbbell Incline Bench Hammer Curl
+  - `1987` — Alternating Double Dumbbell Incline Bench Hammer Curl
+  - `1996` — Double Dumbbell Seated Zottman Curl
+  - `1999` — Alternating Double Dumbbell Zottman Curl
+  - `2000` — Alternating Double Dumbbell Seated Zottman Curl
+  - `2004` — Double Dumbbell Seated Bicep Curl
+  - `2005` — Double Dumbbell Incline Bench Zottman Curl
+  - `2006` — Alternating Double Dumbbell Incline Bench Zottman Curl
+  - `2018` — Dumbbell Crush Grip Seated Bicep Curl
+  - `2019` — Double Dumbbell Incline Bench Prone Hammer Curl
+  - `2028` — Alternating Double Dumbbell Incline Bench Prone Hammer Curl
+  - `2388` — Single Arm Dumbbell Cross Body Hammer Curl
+  - `2394` — Single Arm Dumbbell Bicep Curl
+  - `2395` — Single Arm Dumbbell Hammer Curl
+  - `2491` — Barbell Single Leg Bent Knee Bicep Curl
+  - `2519` — Single Arm Barbell Bicep Curl
+  - `2556` — Single Arm Suspension Single Leg Standing Bent Knee Contralateral Bicep Curl
+  - `2557` — Single Arm Suspension Single Leg Standing Bent Knee Ipsilateral Bicep Curl
+  - `2561` — Ring Pelican Curl
+  - `2587` — Suspension Pelican Curl
+  - `2834` — Barbell Tall Kneeling Bicep Curl
+  - `2898` — Single Arm Cable Incline Bench Preacher Curl
+  - `2901` — Barbell Spider Curl
+  - `2995` — Kettlebell Horn Grip Seated Bicep Curl
+  - `3003` — Kettlebell Horn Grip Tall Kneeling Bicep Curl
+  - `3004` — Kettlebell Horn Grip Half Kneeling Bicep Curl
+  - `3005` — Double Kettlebell Bicep Curl
+  - `3006` — Double Kettlebell Seated Bicep Curl
+  - `3007` — Alternating Double Kettlebell Bicep Curl
+  - `3008` — Alternating Double Kettlebell Seated Bicep Curl
+  - `3009` — Single Arm Kettlebell Bicep Curl
+  - `3010` — Single Arm Kettlebell Seated Bicep Curl
+  - `3011` — Single Arm Dumbbell Incline Bench Bicep Curl
+  - `3012` — Alternating Double Kettlebell Incline Bench Bicep Curl
+  - `3013` — Double Kettlebell Incline Bench Bicep Curl
+  - `3014` — Single Arm Kettlebell Incline Bench Bicep Curl
+  - `3015` — Alternating Double Kettlebell Tall Kneeling Bicep Curl
+  - `3016` — Double Kettlebell Tall Kneeling Bicep Curl
+  - `3017` — Single Arm Kettlebell Tall Kneeling Bicep Curl
+  - `3018` — Single Arm Dumbbell Half Kneeling Concentration Curl
+  - `3032` — Barbell Tall Kneeling Reverse Grip Bicep Curl
+  - `3074` — Dumbbell Crush Grip Tall Kneeling Bicep Curl
+  - `3131` — EZ Bar Close Grip Strict Bicep Curl
+
+### bird dog
+- Confidence: **high**
+- Reason: All bird-dog variations share the quadruped contralateral pattern.
+- Members:
+  - `3` — Bodyweight Bird Dog
+  - `9` — Bodyweight Knee Hover Bird Dog
+  - `38` — Bodyweight Ipsilateral Bird Dog
+  - `592` — Bodyweight Bird Dog Knee to Elbow
+
+### burpee
+- Confidence: **high**
+- Reason: All burpee variants share the burpee conditioning pattern.
+- Members:
+  - `197` — Bodyweight Burpee
+  - `1895` — Battle Rope Power Slam to Burpee
+
+### calf raise
+- Confidence: **high**
+- Reason: Calf and heel raise variants share plantar-flexion mechanics.
+- Members:
+  - `545` — Double Kettlebell Suitcase Feet Elevated Calf Raise
+  - `1704` — Double Dumbbell Suitcase Feet Elevated Calf Raise
+  - `1705` — Double Dumbbell Suitcase Calf Raise
+  - `1707` — Double Dumbbell Seated Calf Raise
+  - `1708` — Barbell Seated Calf Raise
+  - `1709` — Double Clubbell Order Feet Elevated Calf Raise
+  - `1710` — Double Clubbell Order Calf Raise
+  - `1711` — Clubbell Order Feet Elevated Calf Raise
+  - `1712` — Clubbell Order Calf Raise
+  - `1713` — Single Arm Clubbell Order Feet Elevated Calf Raise
+  - `1714` — Single Arm Clubbell Order Calf Raise
+  - `1715` — Bodyweight Hand Assisted Feet Elevated Calf Raise
+  - `1716` — Bodyweight Hand Assisted Calf Raise
+  - `1717` — Bodyweight Calf Raise
+  - `1718` — Bodyweight Hand Assisted Foot Elevated Single Leg Calf Raise
+  - `1719` — Bodyweight Hand Assisted Single Leg Calf Raise
+  - `1720` — Bodyweight Single Leg Calf Raise
+  - `1721` — Barbell Front Rack Feet Elevated Calf Raise
+  - `1724` — Double Dumbbell Front Rack Feet Elevated Calf Raise
+  - `1725` — Double Dumbbell Front Rack Calf Raise
+  - `1726` — Barbell Back Rack Feet Elevated Calf Raise
+  - `1735` — Double Dumbbell Seated Feet Elevated Calf Raise
+  - `1736` — Barbell Seated Feet Elevated Calf Raise
+  - `1750` — Single Arm Dumbbell Suitcase Hand Assisted Ipsilateral Foot Elevated Single Leg Calf Raise
+  - `1807` — Double Kettlebell Suitcase Calf Raise
+  - `1808` — Double Kettlebell Front Rack Feet Elevated Calf Raise
+  - `1810` — Double Kettlebell Front Rack Calf Raise
+  - `1819` — Single Arm Kettlebell Suitcase Hand Assisted Ipsilateral Foot Elevated Single Leg Calf Raise
+  - `1825` — Bodyweight Feet Elevated Calf Raise
+  - `1901` — Barbell Front Rack Calf Raise
+  - `1902` — Barbell Back Rack Calf Raise
+  - `1903` — Trap Bar Calf Raise
+  - `2036` — Double Kettlebell Seated Calf Raise
+  - `2037` — Double Kettlebell Seated Feet Elevated Calf Raise
+  - `2904` — Trap Bar Feet Elevated Calf Raise
+
+### chest press
+- Confidence: **high**
+- Reason: Chest press variants share horizontal pressing mechanics.
+- Members:
+  - `131` — Stability Ball Single Arm Dumbbell Chest Press
+  - `1178` — Landmine V Grip Tall Kneeling Chest Press
+  - `1889` — Resistance Band Chest Press
+  - `1890` — Resistance Band Alternating Chest Press
+  - `1911` — Single Arm Resistance Band Chest Press
+
+### chin-up
+- Confidence: **high**
+- Reason: All chin-up variations share the supinated vertical pulling family.
+- Members:
+  - `40` — Ring Eccentric Chin Up
+  - `340` — Bar Eccentric Chin Up
+  - `759` — Single Arm Ring Chin Up
+  - `969` — Ring Chin Up
+  - `1101` — Bar Chin Up
+  - `1453` — Single Arm Ring Eccentric Chin Up
+  - `1455` — Ring Gironda Sternum Chin Up
+  - `1574` — Bar Gironda Sternum Chin Up
+  - `2553` — Single Ring Chin Up
+  - `2562` — Ring Two Finger Chin Up
+  - `3079` — Single Arm Bar Chin Up
+  - `3085` — Superband Assisted Bar Chin Up
+
+### clean
+- Confidence: **medium**
+- Reason: Clean variants share the Olympic lifting pull-to-catch pattern.
+- Members:
+  - `267` — Barbell Power Clean
+  - `333` — Single Arm Landmine Split Clean to Split Jerk
+  - `431` — Barbell Hang Power Clean
+  - `549` — Single Arm Kettlebell Clean
+  - `599` — Double Kettlebell Clean
+  - `722` — Alternating Single Arm Kettlebell Clean
+  - `731` — Double Kettlebell Outside Clean
+  - `795` — Single Arm Kettlebell Waiter Clean
+  - `796` — Alternating Single Arm Kettlebell Waiter Clean
+  - `797` — Double Kettlebell Waiter Clean
+  - `799` — Single Arm Kettlebell Tactical Waiter Clean
+  - `813` — Double Kettlebell Dead Clean
+  - `824` — Single Arm Kettlebell Dead Clean
+  - `825` — Alternating Single Arm Kettlebell Dead Clean
+  - `851` — Double Kettlebell Clean to Sots Press
+  - `852` — Double Kettlebell Bottoms Up Clean to Sots Press
+  - `934` — Single Arm Kettlebell Half Kneeling Dead Clean
+  - `937` — Single Arm Kettlebell Half Kneeling Clean
+  - `972` — Double Kettlebell Bottoms Up Dead Clean
+  - `1003` — Single Arm Kettlebell Tactical Clean
+  - `1095` — Double Kettlebell Bottoms Up Clean
+  - `1159` — Clubbell Clean
+  - `1160` — Double Clubbell Clean
+  - `1161` — Single Arm Clubbell Clean
+  - `1170` — Bulgarian Bag Dead Clean
+  - `1191` — Double Kettlebell Clean to Split Jerk
+  - `1192` — Double Kettlebell Bottoms Up Clean to Split Jerk
+  - `1198` — Single Arm Kettlebell Clean to Split Jerk
+  - `1199` — Alternating Single Arm Kettlebell Clean to Split Jerk
+  - `1234` — Single Arm Kettlebell Bottoms Up Clean to Split Jerk
+  - `1235` — Alternating Single Arm Kettlebell Bottoms Up Clean to Split Jerk
+  - `1253` — Alternating Single Arm Kettlebell Bottoms Up Clean
+  - `1254` — Single Arm Kettlebell Bottoms Up Clean
+  - `1283` — Heavy Sandbag Shoulder Clean
+  - `1285` — Heavy Sandbag Alternating Shoulder Clean
+  - `1782` — Barbell Power Clean to Split Jerk
+  - `2509` — Double Kettlebell Start Stop Clean
+  - `2510` — Single Arm Kettlebell Start Stop Clean
+  - `2511` — Alternating Single Arm Kettlebell Start Stop Clean
+  - `2513` — Clubbell Staggered Stance Rotational Clean
+  - `2518` — Double Dumbbell Hang Power Clean
+  - `2523` — Single Arm Landmine Split Clean
+  - `2533` — Barbell Split Clean
+  - `2534` — Double Dumbbell Hang Split Clean
+  - `2598` — Barbell Hang Power Clean to Split Jerk
+  - `2629` — Heavy Sandbag Alternating Hang Shoulder Clean
+  - `2630` — Heavy Sandbag Hang Shoulder Clean
+  - `2632` — Kettlebell Dead Clean
+  - `2675` — Single Arm Dumbbell Hang Power Clean
+  - `2676` — Alternating Single Arm Dumbbell Hang Power Clean
+  - `2756` — Single Arm Kettlebell Bottoms Up Dead Clean
+  - `2757` — Alternating Single Arm Kettlebell Bottoms Up Dead Clean
+  - `2992` — Double Kettlebell Gorilla Clean
+  - `2996` — Alternating Single Arm Kettlebell Clean to Bent Press
+  - `2997` — Single Arm Kettlebell Clean to Bent Press
+  - `3026` — Single Arm Kettlebell Tactical Clean to Split Jerk
+  - `3030` — Single Arm Kettlebell Tactical Clean to Bent Press
+  - `3045` — Double Kettlebell Start Stop Clean to Split Jerk
+  - `3051` — Single Arm Kettlebell Start Stop Clean to Split Jerk
+  - `3061` — Alternating Single Arm Kettlebell Start Stop Clean to Split Jerk
+
+### crunch
+- Confidence: **high**
+- Reason: All crunch variations share trunk-flexion mechanics.
+- Members:
+  - `5` — Stability Ball Feet Elevated Crunch
+  - `24` — Cable Seated Crunch
+  - `25` — Cable Kneeling Crunch
+  - `48` — Cable Reverse Crunch
+  - `61` — Bar Inverted Hanging Crunch
+  - `62` — Bodyweight Inverted Hanging Oblique Crunch
+  - `66` — Miniband Bicycle Crunch
+  - `74` — Stability Ball Crunch
+  - `75` — Stability Ball Feet Elevated Oblique Crunch
+  - `379` — Bodyweight Cocoon Crunch
+  - `392` — Stability Ball Oblique Crunch
+  - `1771` — Bodyweight Bicycle Crunch
+  - `2923` — Bodyweight Crunch
+  - `2924` — Bodyweight Reverse Crunch
+  - `3040` — Bodyweight Oblique Crunch
+  - `3106` — Stability Ball Reverse Crunch
+
+### dead bug
+- Confidence: **high**
+- Reason: All dead bug variations share the dead-bug anti-extension pattern.
+- Members:
+  - `1` — Stability Ball Dead Bug
+  - `11` — Bodyweight Dead Bug
+  - `602` — Superband Dead Bug
+  - `988` — Kettlebell Dead Bug
+  - `2081` — Plate Dead Bug
+  - `3180` — Miniband Dead Bug
+
+### dead hang
+- Confidence: **high**
+- Reason: The canonical movement phrase is dead hang.
+- Members:
+  - `228` — Single Arm Ring Dead Hang
+  - `343` — Single Arm Bar Dead Hang
+  - `1617` — Ring Dead Hang
+  - `1877` — Bar Dead Hang
+  - `3104` — Climbing Rope Dead Hang
+
+### deadlift
+- Confidence: **high**
+- Reason: All deadlift variations share the hip-hinge pulling family.
+- Members:
+  - `81` — Double Dumbbell Romanian Deadlift
+  - `229` — Single Arm Dumbbell Suitcase Deadlift
+  - `234` — Barbell Conventional Deadlift
+  - `235` — Barbell Sumo Deadlift
+  - `252` — Miniband Romanian Deadlift
+  - `258` — Barbell Block Pull Deadlift
+  - `260` — Barbell Deficit Deadlift
+  - `263` — Barbell Halting Deadlift
+  - `270` — Barbell Romanian Deadlift
+  - `273` — Barbell Stiff Legged Deadlift
+  - `328` — Barbell Single Leg Romanian Deadlift
+  - `352` — Landmine Romanian Deadlift
+  - `353` — Single Arm Landmine Single Leg Romanian Deadlift
+  - `506` — Single Arm Cable Single Leg Romanian Deadlift
+  - `548` — Single Arm Kettlebell Suitcase Deadlift
+  - `554` — Kettlebell Sumo Deadlift
+  - `577` — Double Kettlebell Single Leg Romanian Deadlift
+  - `578` — Double Kettlebell Romanian Deadlift
+  - `579` — Single Arm Kettlebell Contralateral Single Leg Romanian Deadlift
+  - `621` — Double Kettlebell Sumo Deadlift
+  - `715` — Single Arm Kettlebell Sumo Deadlift
+  - `916` — Dumbbell Crush Grip Romanian Deadlift
+  - `958` — Double Dumbbell Staggered Stance Romanian Deadlift
+  - `959` — Barbell Staggered Stance Romanian Deadlift
+  - `1094` — Double Kettlebell Suitcase Deadlift
+  - `1266` — Alternating Single Arm Kettlebell Sumo Deadlift
+  - `1436` — Kettlebell Romanian Deadlift
+  - `1452` — Kettlebell Single Leg Romanian Deadlift
+  - `1878` — Trap Bar Deadlift
+  - `1879` — Trap Bar Staggered Stance Deadlift
+  - `1887` — Trap Bar Romanian Deadlift
+  - `1891` — Trap Bar Deficit Deadlift
+  - `2830` — Double Dumbbell Single Leg Romanian Deadlift
+  - `2831` — Single Arm Dumbbell Contralateral Single Leg Romanian Deadlift
+  - `2832` — Dumbbell Crush Grip Single Leg Romanian Deadlift
+  - `3065` — Single Arm Barbell Suitcase Deadlift
+  - `3066` — Double Dumbbell Suitcase Deadlift
+
+### dip
+- Confidence: **medium**
+- Reason: Dip variants share the bodyweight pressing family.
+- Members:
+  - `717` — Ring Dip to Handstand
+  - `719` — Ring Dip Straight Body Press to Handstand
+  - `998` — Superband Assisted Dips
+  - `2396` — Ring Dips
+  - `2925` — Bodyweight Dips
+
+### face pull
+- Confidence: **high**
+- Reason: Face pull is a distinct scapular/rear-shoulder pulling family.
+- Members:
+  - `112` — Cable Face Pull
+  - `113` — Cable Seated Face Pull
+  - `132` — Suspension Face Pull
+  - `168` — Cable Half Kneeling Face Pull
+  - `220` — Cable Tall Kneeling Face Pull
+  - `933` — Suspension Single Leg Standing Bent Knee Face Pull
+  - `1760` — Resistance Band Half Kneeling Face Pull
+  - `1907` — Resistance Band Face Pull
+  - `1934` — Resistance Band Tall Kneeling Face Pull
+
+### fire hydrant
+- Confidence: **high**
+- Reason: The canonical movement phrase is fire hydrant.
+- Members:
+  - `45` — Miniband Fire Hydrant
+  - `381` — Cable Fire Hydrant
+  - `641` — Miniband Knee Hover Quadruped Fire Hydrant
+  - `642` — Bodyweight Fire Hydrant
+  - `643` — Bodyweight Knee Hover Quadruped Fire Hydrant
+  - `1980` — Cable Knee Hover Quadruped Fire Hydrant
+
+### floor press
+- Confidence: **high**
+- Reason: Floor press is a distinct horizontal pressing variation family.
+- Members:
+  - `448` — Double Kettlebell Bottoms Up Floor Press
+  - `449` — Alternating Double Kettlebell Bottoms Up Floor Press
+  - `450` — Single Arm Kettlebell Bottoms Up Floor Press
+  - `465` — Trap Bar Floor Press
+  - `490` — Barbell Floor Press
+  - `679` — Double Kettlebell Bottoms Up Seesaw Floor Press
+  - `1163` — Trap Bar Bottoms Up Floor Press
+  - `1670` — Double Dumbbell Close Grip Floor Press
+  - `1813` — Dumbbell Crush Grip Floor Press
+  - `2008` — Double Kettlebell Floor Press
+  - `2009` — Single Arm Kettlebell Floor Press
+  - `2010` — Alternating Double Kettlebell Floor Press
+  - `2032` — Double Dumbbell Floor Press
+  - `2034` — Alternating Double Dumbbell Floor Press
+  - `2039` — Single Arm Dumbbell Floor Press
+  - `2240` — Double Dumbbell Seesaw Floor Press
+  - `2246` — Double Kettlebell Seesaw Floor Press
+
+### flutter kick
+- Confidence: **high**
+- Reason: The canonical movement phrase is flutter kick.
+- Members:
+  - `13` — Bodyweight Flutter Kicks
+
+### fly
+- Confidence: **medium**
+- Reason: Fly variants share horizontal shoulder-adduction mechanics.
+- Members:
+  - `879` — Ring Chest Fly
+  - `929` — Suspension Single Leg Standing Bent Knee Reverse Fly
+  - `1629` — Resistance Band Reverse Fly
+  - `1695` — Suspension Chest Fly
+  - `1696` — Stability Ball Double Dumbbell Chest Fly
+  - `1699` — Double Dumbbell Incline Bench Chest Fly
+  - `1764` — Double Dumbbell Seated Reverse Fly
+  - `1799` — Suspension Reverse Fly
+  - `1805` — Double Dumbbell Chest Fly
+  - `1806` — Double Dumbbell Decline Bench Chest Fly
+  - `1894` — Resistance Band Chest Fly
+  - `2140` — Double Dumbbell Bent Over Reverse Fly
+  - `3076` — Double Kettlebell Incline Bench Chest Fly
+  - `3077` — Double Kettlebell Chest Fly
+  - `3078` — Double Kettlebell Decline Bench Chest Fly
+  - `3125` — Slider Chest Fly
+  - `3126` — Slider Kneeling Chest Fly
+  - `3204` — Double Cable Chest Fly
+  - `3205` — Double Cable High to Low Chest Fly
+  - `3206` — Double Cable Low to High Chest Fly
+  - `3207` — Resistance Band High to Low Chest Fly
+  - `3208` — Resistance Band Low to High Chest Fly
+  - `3229` — Double Cable Incline Bench Chest Fly
+  - `3230` — Double Cable Seated Chest Fly
+  - `3231` — Double Cable Decline Bench Chest Fly
+
+### frog pump
+- Confidence: **high**
+- Reason: The canonical movement phrase is frog pump.
+- Members:
+  - `92` — Bodyweight Frog Pump
+  - `93` — Dumbbell Frog Pump
+  - `640` — Miniband Frog Pump
+  - `697` — Stability Ball Feet Elevated Frog Pump
+  - `1900` — Barbell Frog Pump
+  - `2252` — Bodyweight Feet Elevated Frog Pump
+  - `2253` — Miniband Feet Elevated Frog Pump
+  - `3135` — Plate Frog Pump
+  - `3136` — Dumbbell Feet Elevated Frog Pump
+  - `3137` — Plate Feet Elevated Frog Pump
+  - `3138` — Kettlebell Frog Pump
+  - `3139` — Kettlebell Feet Elevated Frog Pump
+
+### front raise
+- Confidence: **high**
+- Reason: The canonical movement phrase is front raise.
+- Members:
+  - `161` — Barbell Front Raise
+  - `162` — Single Arm Cable Front Raise
+  - `164` — Cable Straight Bar Front Raise
+  - `376` — EZ Bar Front Raise
+  - `895` — Barbell Reverse Grip Front Raise
+  - `1767` — Alternating Double Dumbbell Front Raise
+  - `2016` — Double Dumbbell Front Raise
+  - `2387` — Single Arm Dumbbell Front Raise
+  - `3240` — Cable Straight Bar Reverse Grip Front Raise
+  - `3241` — EZ Bar Reverse Grip Front Raise
+
+### glute bridge
+- Confidence: **high**
+- Reason: The canonical movement phrase is glute bridge.
+- Members:
+  - `2` — Bodyweight Glute Bridge
+  - `83` — Bodyweight Single Leg Glute Bridge
+  - `84` — Dumbbell Glute Bridge
+  - `95` — Bodyweight Single Leg Foot Elevated Glute Bridge
+  - `96` — Suspension Feet Elevated Glute Bridge
+  - `103` — Stability Ball Single Leg Foot Elevated Glute Bridge
+  - `262` — Barbell Glute Bridge
+  - `287` — Bodyweight Feet Elevated Glute Bridge
+  - `1597` — Stability Ball Feet Elevated Glute Bridge
+  - `1698` — Tire Feet Elevated Glute Bridge
+  - `1873` — Miniband Glute Bridge
+  - `2161` — Stability Ball Miniband Feet Elevated Glute Bridge
+  - `2200` — Suspension Single Leg Foot Elevated Glute Bridge
+  - `2201` — Tire Single Leg Foot Elevated Glute Bridge
+  - `2254` — Miniband Feet Elevated Glute Bridge
+  - `2827` — Barbell Feet Elevated Glute Bridge
+
+### good morning
+- Confidence: **high**
+- Reason: The canonical movement phrase is good morning.
+- Members:
+  - `240` — Barbell Seated Good Morning
+  - `241` — Barbell Good Morning
+  - `515` — Double Dumbbell Seated Good Morning
+  - `2667` — Dumbbell Crush Grip Seated Good Morning
+  - `2903` — Superband Good Morning
+  - `2930` — Heavy Sandbag Bear Hug Good Morning
+
+### halo
+- Confidence: **high**
+- Reason: The canonical movement phrase is halo.
+- Members:
+  - `172` — Kettlebell Alternating Halo
+  - `205` — Kettlebell Half Kneeling Alternating Halo
+  - `206` — Kettlebell Tall Kneeling Alternating Halo
+  - `208` — Kettlebell Tall Kneeling Alternating Hip to Halo
+  - `3098` — Kettlebell Single Leg Standing Bent Knee Alternating Halo
+
+### hamstring curl
+- Confidence: **high**
+- Reason: Hamstring and leg-curl variants share knee-flexion mechanics.
+- Members:
+  - `254` — Cable Prone Single Leg Hamstring Curl
+  - `309` — Cable Prone Bench Hamstring Curl
+  - `311` — Cable Standing Single Leg Hamstring Curl
+  - `312` — Bodyweight Nordic Hamstring Curl
+  - `322` — Stability Ball Hamstring Curl
+  - `323` — Slider Hamstring Curl
+  - `327` — Stability Ball Single Leg Hamstring Curl
+  - `619` — Slider Eccentric Hamstring Curl
+  - `691` — Slider Single Leg Eccentric Hamstring Curl
+  - `964` — Superband Assisted Nordic Hamstring Curl
+  - `1024` — Slider Single Leg Hamstring Curl
+  - `2389` — Suspension Hamstring Curl
+  - `2390` — Suspension Single Leg Hamstring Curl
+  - `2391` — Superband Prone Hamstring Curl
+  - `2392` — Cable Prone Hamstring Curl
+  - `2393` — Superband Prone Bench Hamstring Curl
+  - `2839` — Cable Prone Bench Single Leg Hamstring Curl
+  - `2905` — Superband Prone Single Leg Hamstring Curl
+  - `2906` — Superband Prone Bench Single Leg Hamstring Curl
+
+### hamstring walkout
+- Confidence: **high**
+- Reason: The canonical movement phrase is hamstring walkout.
+- Members:
+  - `324` — Bodyweight Hamstring Walkout
+
+### heel tap
+- Confidence: **high**
+- Reason: The canonical movement phrase is heel tap.
+- Members:
+  - `12` — Bodyweight Alternating Heel Taps
+
+### hip abduction
+- Confidence: **high**
+- Reason: Hip-abduction and clamshell variants share lateral hip-abduction mechanics.
+- Members:
+  - `86` — Miniband Side Lying Clamshell
+  - `87` — Miniband Ankle Side Lying Hip Abduction
+  - `88` — Miniband Bench Seated Hip Abduction
+  - `104` — Miniband Standing Hip Abduction
+  - `107` — Cable Hip Abduction
+  - `903` — Cable Quadruped Hip Abduction
+  - `3224` — Plate Side Lying Bent Knee Hip Abduction
+  - `3225` — Bodyweight Side Lying Hip Abduction
+  - `3226` — Bodyweight Extended Range Side Lying Hip Abduction
+  - `3227` — Bodyweight Side Lying Clamshell
+
+### hip adduction
+- Confidence: **high**
+- Reason: The canonical movement phrase is hip adduction.
+- Members:
+  - `617` — Cable Hip Adduction
+  - `688` — Bodyweight Side Lying Hip Adduction
+  - `990` — Superband Standing Hip Adduction
+  - `991` — Superband Lateral Step Hip Adduction
+  - `3223` — Superband Side Lying Hanging Hip Adduction
+
+### hip thrust
+- Confidence: **high**
+- Reason: The canonical movement phrase is hip thrust.
+- Members:
+  - `90` — Stability Ball Hip Thrust
+  - `91` — Stability Ball Dumbbell Hip Thrust
+  - `101` — Barbell Hip Thrust
+  - `102` — Barbell Single Leg Hip Thrust
+  - `516` — Bodyweight Hip Thrust
+  - `660` — Miniband Single Leg Hip Thrust
+  - `1250` — Dumbbell Hip Thrust
+  - `1816` — Bodyweight Single Leg Hip Thrust
+  - `1817` — Stability Ball Single Leg Hip Thrust
+  - `2198` — Plate Hip Thrust
+  - `2743` — Miniband Hip Thrust
+
+### hollow body
+- Confidence: **high**
+- Reason: The canonical movement phrase is hollow body.
+- Members:
+  - `59` — Bodyweight Hollow Body Hold
+  - `60` — Dumbbell Crush Grip Hollow Body Hold
+  - `501` — Bodyweight Hollow Body Rock
+  - `686` — Double Kettlebell Hollow Body Hold
+  - `689` — Superband Hollow Body Hold
+  - `2239` — Plate Hollow Body Hold
+
+### jump
+- Confidence: **medium**
+- Reason: Jump variants share explosive lower-body propulsion; compound names remain reviewable.
+- Members:
+  - `253` — Superband Resisted Skater Jump
+  - `255` — Bodyweight Candlestick Roll Up Tuck Jump
+  - `299` — Bodyweight Tuck Jump
+  - `305` — Bodyweight Alternating Lateral Bench Jump
+  - `307` — Bodyweight Skater Jump
+  - `1306` — Bodyweight Box Jump
+  - `1307` — Bodyweight Lateral Box Jump
+  - `1308` — Bodyweight Alternating Lateral Box Jump
+  - `1660` — Tire Jump
+  - `1661` — Tire Jump Through
+  - `1662` — Tire Broad Jump
+  - `1667` — Tire Lateral Jump Through
+  - `1772` — Bodyweight Broad Jump
+  - `1915` — Battle Rope Jumping Jack
+  - `2508` — Suspension Skater Jump
+  - `3141` — Bodyweight Single Leg Box Jump
+
+### kettlebell swing
+- Confidence: **high**
+- Reason: All kettlebell swing variants share ballistic hip-hinge mechanics.
+- Members:
+  - `544` — Single Arm Kettlebell Swing
+  - `564` — Double Kettlebell Swing
+  - `720` — Kettlebell Swing
+  - `721` — Alternating Single Arm Kettlebell Swing
+
+### knee tuck
+- Confidence: **high**
+- Reason: All knee-tuck variations share trunk-flexion mechanics.
+- Members:
+  - `27` — Suspension Knee Tuck
+  - `28` — Suspension Lateral Knee Tuck
+  - `32` — Stability Ball Knee Tuck
+  - `77` — Stability Ball Single Leg Knee Tuck
+  - `373` — Slider Knee Tuck
+  - `623` — Slider Parallette Knee Tuck
+
+### l-sit
+- Confidence: **high**
+- Reason: The canonical movement phrase is L-sit.
+- Members:
+  - `34` — Parallette L Sit
+  - `385` — Parallette Tuck L Sit
+  - `388` — Parallette Single Leg L Sit
+  - `454` — Bodyweight Tuck L Sit
+  - `455` — Parallette Straddle L Sit
+  - `456` — Ring Turned Out L Sit
+  - `585` — Parallette L Sit to Tuck Planche
+  - `627` — Ring L Sit
+  - `672` — Parallette L Sit to Handstand
+  - `673` — Ring Straddle L Sit
+  - `704` — Parallette L Sit to Bent Arm Press Handstand
+  - `724` — Ring Straight Arm L Sit Straddle Press Handstand
+  - `1412` — Parallette L Sit to Straddle Press Handstand
+  - `1422` — Ring L Sit Muscle Up
+  - `1465` — Double Kettlebell L Sit
+  - `1466` — Double Kettlebell L Sit Lift Over
+  - `1561` — Bar Hanging L Sit
+  - `1562` — Ring Hanging L Sit
+  - `1563` — Single Arm Bar Hanging L Sit
+  - `1564` — Single Arm Ring Hanging L Sit
+  - `1583` — Bodyweight L Sit
+  - `1584` — Bodyweight Single Arm L Sit
+  - `1600` — Bodyweight Straddle L Sit
+  - `1609` — Ring Tuck L Sit
+  - `1610` — Ring Hanging Tuck L Sit
+  - `1611` — Bar Hanging Tuck L Sit
+  - `1751` — Double Kettlebell Straddle L Sit
+  - `2243` — Double Kettlebell Tuck L Sit
+  - `3092` — Climbing Rope Hanging L Sit
+  - `3094` — Climbing Rope L Sit Climb
+
+### lateral raise
+- Confidence: **high**
+- Reason: Lateral and side raise variants share shoulder-abduction mechanics.
+- Members:
+  - `1630` — Resistance Band Lateral Raise
+  - `1631` — Double Dumbbell Lateral Raise
+  - `1633` — Double Dumbbell Seated Lateral Raise
+  - `1638` — Single Arm Cable Lateral Raise
+  - `2017` — Double Dumbbell Incline Bench Prone Lateral Raise
+  - `3069` — Double Dumbbell Tall Kneeling Lateral Raise
+
+### lateral walk
+- Confidence: **high**
+- Reason: Lateral-walk variants share frontal-plane hip-abductor locomotion.
+- Members:
+  - `97` — Miniband Thigh Lateral Walk
+  - `98` — Miniband Ankle Lateral Walk
+  - `99` — Miniband Feet Lateral Walk
+
+### leg extension
+- Confidence: **high**
+- Reason: The canonical movement phrase is leg extension.
+- Members:
+  - `2531` — Ring Tuck Back Lever with Alternating Single Leg Extensions
+  - `2532` — Ring Tuck Front Lever with Alternating Single Leg Extensions
+  - `2592` — Bar Tuck Back Lever with Alternating Single Leg Extensions
+  - `2593` — Bar Tuck Front Lever with Alternating Single Leg Extensions
+
+### leg raise
+- Confidence: **medium**
+- Reason: Leg and knee raise variants share the hip-flexion/trunk-control pattern.
+- Members:
+  - `6` — Ring Hanging Knee Raise
+  - `16` — Ring Hanging Oblique Knee Raise
+  - `33` — Ring Hanging Leg Raise
+  - `64` — Bodyweight Supine Alternating Single Leg Raise
+  - `65` — Bodyweight Supine Leg Raise
+  - `1370` — Bar Hanging Knee Raise
+  - `1373` — Bar Hanging Leg Raise
+  - `1375` — Bar Hanging Oblique Knee Raise
+  - `3202` — Climbing Rope Hanging Leg Raise
+
+### lunge
+- Confidence: **high**
+- Reason: All lunge variations share the lunge movement family.
+- Members:
+  - `51` — Slider Double Kettlebell Bottoms Up Overhead Lateral Lunge
+  - `55` — Slider Double Kettlebell Bottoms Up Front Rack Lateral Lunge
+  - `56` — Slider Double Kettlebell Front Rack Lateral Lunge
+  - `58` — Slider Double Kettlebell Suitcase Reverse Lunge
+  - `63` — Slider Double Kettlebell Front Rack Reverse Lunge
+  - `80` — Slider Double Kettlebell Overhead Reverse Lunge
+  - `106` — Slider Single Arm Kettlebell Suitcase Contralateral Reverse Lunge
+  - `109` — Slider Barbell Overhead Lateral Lunge
+  - `215` — Slider Single Arm Kettlebell Suitcase Ipsilateral Reverse Lunge
+  - `216` — Slider Single Arm Kettlebell Front Rack Contralateral Reverse Lunge
+  - `230` — Slider Single Arm Kettlebell Front Rack Ipsilateral Reverse Lunge
+  - `246` — Suspension Alternating Reverse Lunge
+  - `250` — Bodyweight Walking Lunge
+  - `281` — Double Dumbbell Suitcase Alternating Forward Lunge
+  - `282` — Double Dumbbell Suitcase Alternating Reverse Lunge
+  - `288` — Slider Single Arm Kettlebell Bottoms Up Front Rack Contralateral Reverse Lunge
+  - `289` — Slider Single Arm Kettlebell Bottoms Up Front Rack Ipsilateral Reverse Lunge
+  - `290` — Slider Single Arm Kettlebell Overhead Contralateral Reverse Lunge
+  - `291` — Slider Single Arm Kettlebell Overhead Ipsilateral Reverse Lunge
+  - `292` — Slider Single Arm Kettlebell Bottoms Up Overhead Contralateral Reverse Lunge
+  - `293` — Slider Single Arm Kettlebell Bottoms Up Overhead Ipsilateral Reverse Lunge
+  - `294` — Slider Kettlebell Goblet Reverse Lunge
+  - `302` — Double Dumbbell Overhead Walking Lunge
+  - `308` — Slider Single Arm Dumbbell Front Rack Contralateral Reverse Lunge
+  - `314` — Slider Double Kettlebell Bottoms Up Front Rack Reverse Lunge
+  - `316` — Double Dumbbell Suitcase Walking Lunge
+  - `317` — Barbell Back Rack Walking Lunge
+  - `320` — Slider Double Kettlebell Bottoms Up Overhead Reverse Lunge
+  - `325` — Slider Dumbbell Goblet Reverse Lunge
+  - `329` — Double Dumbbell Suitcase Lateral Lunge
+  - `330` — Barbell Zombie Walking Lunge
+  - `331` — Barbell Overhead Walking Lunge
+  - `361` — Landmine Zercher Curtsy Lunge
+  - `364` — Slider Double Kettlebell Overhead Lateral Lunge
+  - `394` — Slider Double Kettlebell Suitcase Lateral Lunge
+  - `395` — Slider Kettlebell Horn Grip Lateral Lunge
+  - `574` — Double Kettlebell Bottoms Up Overhead Walking Lunge
+  - `575` — Single Arm Kettlebell Bottoms Up Front Rack Walking Lunge
+  - `620` — Landmine Low Hold Lateral Lunge
+  - `669` — Double Kettlebell Front Rack Walking Lunge
+  - `670` — Double Kettlebell Overhead Walking Lunge
+  - `887` — Barbell Front Rack Alternating Curtsy Lunge
+  - `939` — Double Kettlebell Front Rack Alternating Curtsy Lunge
+  - `940` — Slider Lateral Lunge
+  - `950` — Slider Barbell Overhead Reverse Lunge
+  - `992` — Double Kettlebell Bottoms Up Front Rack Walking Lunge
+  - `1027` — Single Arm Kettlebell Suitcase Alternating Curtsy Lunge Pass Through
+  - `1032` — Single Arm Kettlebell Suitcase Walking Lunge Pass Through
+  - `1034` — Slider Suspension Lateral Lunge
+  - `1037` — Slider Barbell Front Rack Lateral Lunge
+  - `1038` — Slider Barbell Back Rack Lateral Lunge
+  - `1040` — Barbell Overhead Alternating Reverse Lunge
+  - `1052` — Suspension Alternating Curtsy Lunge
+  - `1054` — Barbell Front Rack Alternating Forward Lunge
+  - `1055` — Barbell Front Rack Alternating Reverse Lunge
+  - `1056` — Barbell Overhead Alternating Forward Lunge
+  - `1265` — Double Kettlebell Suitcase Alternating Reverse Lunge
+  - `1278` — Heavy Sandbag Bear Hug Alternating Forward Lunge
+  - `1279` — Heavy Sandbag Bear Hug Alternating Reverse Lunge
+  - `1280` — Heavy Sandbag Shoulder Alternating Forward Lunge
+  - `1281` — Heavy Sandbag Shoulder Alternating Reverse Lunge
+  - `1282` — Heavy Sandbag Shoulder Walking Lunge
+  - `1287` — Heavy Sandbag Bear Hug Walking Lunge
+  - `1294` — Double Dumbbell Front Rack Walking Lunge
+  - `1295` — Single Arm Dumbbell Suitcase Walking Lunge
+  - `1296` — Single Arm Dumbbell Overhead Walking Lunge
+  - `1297` — Single Arm Dumbbell Front Rack Walking Lunge
+  - `1298` — Barbell Front Rack Walking Lunge
+  - `1303` — Double Clubbell Order Walking Lunge
+  - `1304` — Single Arm Clubbell Order Walking Lunge
+  - `1305` — Clubbell Order Walking Lunge
+  - `1417` — Double Kettlebell Suitcase Walking Lunge
+  - `1424` — Single Arm Kettlebell Suitcase Walking Lunge
+  - `1425` — Single Arm Kettlebell Front Rack Walking Lunge
+  - `1426` — Single Arm Kettlebell Overhead Walking Lunge
+  - `1427` — Single Arm Kettlebell Bottoms Up Overhead Walking Lunge
+  - `1447` — Barbell Back Rack Alternating Forward Lunge
+  - `1448` — Barbell Back Rack Alternating Reverse Lunge
+  - `1449` — Barbell Overhead Alternating Lateral Lunge
+  - `1450` — Barbell Front Rack Alternating Lateral Lunge
+  - `1451` — Barbell Back Rack Alternating Lateral Lunge
+  - `1473` — Double Kettlebell Suitcase Alternating Forward Lunge
+  - `1474` — Double Kettlebell Suitcase Alternating Lateral Lunge
+  - `1475` — Double Kettlebell Front Rack Alternating Lateral Lunge
+  - `1476` — Double Kettlebell Front Rack Alternating Forward Lunge
+  - `1477` — Double Kettlebell Front Rack Alternating Reverse Lunge
+  - `1478` — Double Kettlebell Bottoms Up Front Rack Alternating Lateral Lunge
+  - `1479` — Double Kettlebell Bottoms Up Front Rack Alternating Forward Lunge
+  - `1480` — Double Kettlebell Bottoms Up Front Rack Alternating Reverse Lunge
+  - `1481` — Double Dumbbell Suitcase Alternating Lateral Lunge
+  - `1482` — Double Dumbbell Front Rack Alternating Lateral Lunge
+  - `1483` — Double Dumbbell Front Rack Alternating Forward Lunge
+  - `1484` — Double Dumbbell Front Rack Alternating Reverse Lunge
+  - `1485` — Double Dumbbell Overhead Alternating Lateral Lunge
+  - `1486` — Double Dumbbell Overhead Alternating Forward Lunge
+  - `1487` — Double Dumbbell Overhead Alternating Reverse Lunge
+  - `1488` — Single Arm Dumbbell Suitcase Alternating Forward Lunge
+  - `1489` — Single Arm Dumbbell Suitcase Alternating Reverse Lunge
+  - `1490` — Alternating Single Arm Dumbbell Low Hold Alternating Lateral Lunge
+  - `1491` — Single Arm Dumbbell Front Rack Alternating Lateral Lunge
+  - `1492` — Single Arm Dumbbell Front Rack Alternating Forward Lunge
+  - `1493` — Single Arm Dumbbell Front Rack Alternating Reverse Lunge
+  - `1494` — Single Arm Dumbbell Overhead Alternating Lateral Lunge
+  - `1495` — Single Arm Dumbbell Overhead Alternating Forward Lunge
+  - `1496` — Single Arm Dumbbell Overhead Alternating Reverse Lunge
+  - `1497` — Double Kettlebell Overhead Alternating Lateral Lunge
+  - `1498` — Double Kettlebell Overhead Alternating Forward Lunge
+  - `1499` — Double Kettlebell Overhead Alternating Reverse Lunge
+  - `1500` — Dumbbell Goblet Alternating Lateral Lunge
+  - `1501` — Dumbbell Goblet Alternating Forward Lunge
+  - `1502` — Dumbbell Goblet Alternating Reverse Lunge
+  - `1503` — Clubbell Order Alternating Lateral Lunge
+  - `1504` — Clubbell Order Alternating Forward Lunge
+  - `1505` — Clubbell Order Alternating Reverse Lunge
+  - `1506` — Double Clubbell Order Alternating Lateral Lunge
+  - `1507` — Double Clubbell Order Alternating Forward Lunge
+  - `1508` — Double Clubbell Order Alternating Reverse Lunge
+  - `1509` — Single Arm Clubbell Order Alternating Lateral Lunge
+  - `1510` — Single Arm Clubbell Order Alternating Forward Lunge
+  - `1511` — Single Arm Clubbell Order Alternating Reverse Lunge
+  - `1512` — Landmine Low Hold Alternating Lateral Lunge
+  - `1513` — Landmine Goblet Alternating Lateral Lunge
+  - `1514` — Landmine Goblet Alternating Reverse Lunge
+  - `1515` — Macebell Order Alternating Lateral Lunge
+  - `1516` — Macebell Order Alternating Forward Lunge
+  - `1517` — Macebell Order Alternating Reverse Lunge
+  - `1518` — Double Kettlebell Bottoms Up Overhead Alternating Lateral Lunge
+  - `1519` — Double Kettlebell Bottoms Up Overhead Alternating Forward Lunge
+  - `1520` — Double Kettlebell Bottoms Up Overhead Alternating Reverse Lunge
+  - `1521` — Single Arm Kettlebell Suitcase Alternating Forward Lunge
+  - `1526` — Bodyweight Alternating Lateral Lunge
+  - `1527` — Bodyweight Alternating Forward Lunge
+  - `1528` — Bodyweight Alternating Reverse Lunge
+  - `1541` — Macebell Order Walking Lunge
+  - `1542` — Suspension Alternating Lateral Lunge
+  - `1543` — Bulgarian Bag Back Rack Alternating Lateral Lunge
+  - `1544` — Bulgarian Bag Back Rack Walking Lunge
+  - `1545` — Bulgarian Bag Back Rack Alternating Forward Lunge
+  - `1546` — Heavy Sandbag Bear Hug Alternating Lateral Lunge
+  - `1547` — Heavy Sandbag Shoulder Alternating Lateral Lunge
+  - `1548` — Sandbag Front Rack Alternating Lateral Lunge
+  - `1549` — Sandbag Front Rack Walking Lunge
+  - `1550` — Sandbag Front Rack Alternating Forward Lunge
+  - `1551` — Sandbag Front Rack Alternating Reverse Lunge
+  - `1552` — Plate Overhead Walking Lunge
+  - `1553` — Plate Overhead Alternating Lateral Lunge
+  - `1554` — Plate Overhead Alternating Forward Lunge
+  - `1555` — Plate Overhead Alternating Reverse Lunge
+  - `1565` — Single Arm Kettlebell Suitcase Alternating Reverse Lunge
+  - `1585` — Alternating Single Arm Kettlebell Low Hold Alternating Lateral Lunge
+  - `1586` — Single Arm Kettlebell Front Rack Alternating Lateral Lunge
+  - `1587` — Single Arm Kettlebell Front Rack Alternating Forward Lunge
+  - `1588` — Single Arm Kettlebell Front Rack Alternating Reverse Lunge
+  - `1589` — Single Arm Kettlebell Bottoms Up Front Rack Alternating Lateral Lunge
+  - `1590` — Single Arm Kettlebell Bottoms Up Front Rack Alternating Forward Lunge
+  - `1601` — Single Arm Kettlebell Bottoms Up Front Rack Alternating Reverse Lunge
+  - `1612` — Single Arm Kettlebell Overhead Alternating Lateral Lunge
+  - `1613` — Single Arm Kettlebell Overhead Alternating Forward Lunge
+  - `1616` — Single Arm Kettlebell Overhead Alternating Reverse Lunge
+  - `1625` — Single Arm Kettlebell Bottoms Up Overhead Alternating Lateral Lunge
+  - `1626` — Single Arm Kettlebell Bottoms Up Overhead Alternating Forward Lunge
+  - `1627` — Single Arm Kettlebell Bottoms Up Overhead Alternating Reverse Lunge
+  - `1657` — Kettlebell Goblet Alternating Lateral Lunge
+  - `1703` — Kettlebell Goblet Alternating Forward Lunge
+  - `1722` — Kettlebell Goblet Alternating Reverse Lunge
+  - `1731` — Kettlebell Goblet Walking Lunge
+  - `1733` — Kettlebell Horn Grip Alternating Lateral Lunge
+  - `1734` — Kettlebell Low Hold Alternating Lateral Lunge
+  - `1737` — Kettlebell Horn Grip Alternating Forward Lunge
+  - `1744` — Kettlebell Horn Grip Alternating Reverse Lunge
+  - `1745` — Kettlebell Horn Grip Walking Lunge
+  - `1831` — Slider Barbell Front Rack Reverse Lunge
+  - `1832` — Slider Barbell Back Rack Reverse Lunge
+  - `1833` — Slider Reverse Lunge
+  - `1838` — Single Arm Kettlebell Suitcase Alternating Forward Lunge Pass Through
+  - `1839` — Single Arm Kettlebell Suitcase Alternating Reverse Lunge Pass Through
+  - `1845` — Slider Single Arm Dumbbell Front Rack Ipsilateral Reverse Lunge
+  - `1846` — Slider Single Arm Dumbbell Suitcase Contralateral Reverse Lunge
+  - `1847` — Slider Single Arm Dumbbell Suitcase Ipsilateral Reverse Lunge
+  - `1848` — Slider Single Arm Dumbbell Overhead Contralateral Reverse Lunge
+  - `1849` — Slider Single Arm Dumbbell Overhead Ipsilateral Reverse Lunge
+  - `1850` — Slider Double Dumbbell Front Rack Reverse Lunge
+  - `1851` — Slider Double Dumbbell Suitcase Reverse Lunge
+  - `1852` — Slider Double Dumbbell Overhead Reverse Lunge
+  - `1855` — Slider Single Arm Clubbell Order Contralateral Reverse Lunge
+  - `1856` — Slider Single Arm Clubbell Order Ipsilateral Reverse Lunge
+  - `1857` — Slider Double Clubbell Order Reverse Lunge
+  - `1858` — Slider Clubbell Order Reverse Lunge
+  - `1859` — Slider Macebell Order Reverse Lunge
+  - `1860` — Slider Single Arm Macebell Order Contralateral Reverse Lunge
+  - `1861` — Slider Single Arm Macebell Order Ipsilateral Reverse Lunge
+  - `1862` — Slider Landmine Goblet Reverse Lunge
+  - `1863` — Slider Landmine Shoulder Contralateral Reverse Lunge
+  - `1864` — Slider Single Arm Landmine Front Rack Contralateral Reverse Lunge
+  - `1865` — Slider Single Arm Landmine Front Rack Ipsilateral Reverse Lunge
+  - `1866` — Slider Single Arm Landmine Suitcase Contralateral Reverse Lunge
+  - `1867` — Slider Single Arm Landmine Suitcase Ipsilateral Reverse Lunge
+  - `1868` — Slider Single Arm Landmine Overhead Contralateral Reverse Lunge
+  - `1869` — Slider Single Arm Landmine Overhead Ipsilateral Reverse Lunge
+  - `1881` — Landmine Goblet Alternating Curtsy Lunge
+  - `1882` — Landmine Goblet Curtsy Lunge
+  - `1883` — Barbell Overhead Alternating Curtsy Lunge
+  - `1884` — Barbell Back Rack Alternating Curtsy Lunge
+  - `1885` — Barbell Zercher Alternating Curtsy Lunge
+  - `1897` — Battle Rope Alternating Reverse Lunge Alternating Wave
+  - `1939` — Slider Double Dumbbell Front Rack Lateral Lunge
+  - `1940` — Slider Double Dumbbell Suitcase Lateral Lunge
+  - `1941` — Slider Double Dumbbell Overhead Lateral Lunge
+  - `2133` — Bulgarian Bag Back Rack Curtsy Lunge
+  - `2134` — Bulgarian Bag Back Rack Alternating Curtsy Lunge
+  - `2137` — Sandbag Back Rack Walking Lunge
+  - `2145` — Slider Dumbbell Goblet Lateral Lunge
+  - `2146` — Slider Single Arm Dumbbell Front Rack Contralateral Lateral Lunge
+  - `2147` — Slider Single Arm Dumbbell Front Rack Ipsilateral Lateral Lunge
+  - `2148` — Slider Single Arm Dumbbell Overhead Contralateral Lateral Lunge
+  - `2149` — Slider Single Arm Dumbbell Overhead Ipsilateral Lateral Lunge
+  - `2150` — Slider Single Arm Dumbbell Low Hold Contralateral Lateral Lunge
+  - `2151` — Double Dumbbell Low Hold Alternating Lateral Lunge
+  - `2154` — Slider Clubbell Order Lateral Lunge
+  - `2155` — Slider Double Clubbell Order Lateral Lunge
+  - `2156` — Slider Single Arm Clubbell Order Contralateral Lateral Lunge
+  - `2157` — Slider Single Arm Clubbell Order Ipsilateral Lateral Lunge
+  - `2158` — Slider Macebell Order Lateral Lunge
+  - `2159` — Slider Single Arm Macebell Order Contralateral Lateral Lunge
+  - `2160` — Slider Single Arm Macebell Order Ipsilateral Lateral Lunge
+  - `2165` — Slider Suspension Reverse Lunge
+  - `2166` — Slider Bulgarian Bag Back Rack Lateral Lunge
+  - `2167` — Slider Sandbag Front Rack Lateral Lunge
+  - `2168` — Slider Sandbag Back Rack Lateral Lunge
+  - `2170` — Slider Landmine Goblet Lateral Lunge
+  - `2171` — Slider Landmine Low Hold Lateral Lunge
+  - `2172` — Slider Single Arm Kettlebell Front Rack Contralateral Lateral Lunge
+  - `2173` — Slider Single Arm Kettlebell Front Rack Ipsilateral Lateral Lunge
+  - `2174` — Slider Single Arm Kettlebell Bottoms Up Front Rack Contralateral Lateral Lunge
+  - `2175` — Slider Single Arm Kettlebell Bottoms Up Front Rack Ipsilateral Lateral Lunge
+  - `2176` — Slider Single Arm Kettlebell Overhead Contralateral Lateral Lunge
+  - `2177` — Slider Single Arm Kettlebell Overhead Ipsilateral Lateral Lunge
+  - `2178` — Slider Single Arm Kettlebell Bottoms Up Overhead Contralateral Lateral Lunge
+  - `2179` — Slider Single Arm Kettlebell Bottoms Up Overhead Ipsilateral Lateral Lunge
+  - `2180` — Slider Single Arm Kettlebell Low Hold Contralateral Lateral Lunge
+  - `2181` — Slider Plate Overhead Lateral Lunge
+  - `2182` — Slider Plate Overhead Reverse Lunge
+  - `2195` — Battle Rope Alternating Lateral Lunge Alternating Wave
+  - `2211` — Double Kettlebell Suitcase Alternating Curtsy Lunge
+  - `2212` — Double Kettlebell Overhead Alternating Curtsy Lunge
+  - `2213` — Double Kettlebell Bottoms Up Front Rack Alternating Curtsy Lunge
+  - `2214` — Double Kettlebell Bottoms Up Overhead Alternating Curtsy Lunge
+  - `2215` — Single Arm Kettlebell Front Rack Alternating Curtsy Lunge
+  - `2216` — Single Arm Kettlebell Suitcase Alternating Curtsy Lunge
+  - `2217` — Single Arm Kettlebell Overhead Alternating Curtsy Lunge
+  - `2218` — Single Arm Kettlebell Bottoms Up Overhead Alternating Curtsy Lunge
+  - `2219` — Single Arm Kettlebell Bottoms Up Front Rack Alternating Curtsy Lunge
+  - `2220` — Double Dumbbell Front Rack Alternating Curtsy Lunge
+  - `2221` — Double Dumbbell Suitcase Alternating Curtsy Lunge
+  - `2222` — Double Dumbbell Overhead Alternating Curtsy Lunge
+  - `2223` — Single Arm Dumbbell Front Rack Alternating Curtsy Lunge
+  - `2224` — Single Arm Dumbbell Suitcase Alternating Curtsy Lunge
+  - `2225` — Single Arm Dumbbell Overhead Alternating Curtsy Lunge
+  - `2226` — Dumbbell Goblet Alternating Curtsy Lunge
+  - `2227` — Kettlebell Horn Grip Alternating Curtsy Lunge
+  - `2228` — Kettlebell Goblet Alternating Curtsy Lunge
+  - `2229` — Clubbell Order Alternating Curtsy Lunge
+  - `2230` — Double Clubbell Order Alternating Curtsy Lunge
+  - `2231` — Single Arm Clubbell Order Alternating Curtsy Lunge
+  - `2232` — Macebell Order Alternating Curtsy Lunge
+  - `2233` — Bodyweight Alternating Curtsy Lunge
+  - `2234` — Heavy Sandbag Bear Hug Alternating Curtsy Lunge
+  - `2235` — Heavy Sandbag Shoulder Alternating Curtsy Lunge
+  - `2236` — Plate Overhead Alternating Curtsy Lunge
+  - `2237` — Sandbag Front Rack Alternating Curtsy Lunge
+  - `2238` — Sandbag Back Rack Alternating Curtsy Lunge
+  - `2399` — Slider Barbell Front Rack Curtsy Lunge
+  - `2400` — Slider Double Kettlebell Front Rack Curtsy Lunge
+  - `2401` — Slider Suspension Curtsy Lunge
+  - `2402` — Slider Landmine Goblet Curtsy Lunge
+  - `2403` — Slider Barbell Overhead Curtsy Lunge
+  - `2404` — Slider Barbell Back Rack Curtsy Lunge
+  - `2405` — Slider Barbell Zercher Curtsy Lunge
+  - `2406` — Slider Bulgarian Bag Back Rack Curtsy Lunge
+  - `2407` — Slider Double Kettlebell Suitcase Curtsy Lunge
+  - `2408` — Slider Double Kettlebell Overhead Curtsy Lunge
+  - `2409` — Slider Double Kettlebell Bottoms Up Front Rack Curtsy Lunge
+  - `2410` — Slider Double Kettlebell Bottoms Up Overhead Curtsy Lunge
+  - `2411` — Slider Single Arm Kettlebell Front Rack Contralateral Curtsy Lunge
+  - `2412` — Slider Single Arm Kettlebell Suitcase Contralateral Curtsy Lunge
+  - `2413` — Slider Single Arm Kettlebell Overhead Contralateral Curtsy Lunge
+  - `2414` — Slider Single Arm Kettlebell Bottoms Up Overhead Contralateral Curtsy Lunge
+  - `2415` — Slider Single Arm Kettlebell Bottoms Up Front Rack Contralateral Curtsy Lunge
+  - `2416` — Slider Double Dumbbell Front Rack Curtsy Lunge
+  - `2417` — Slider Double Dumbbell Suitcase Curtsy Lunge
+  - `2418` — Slider Double Dumbbell Overhead Curtsy Lunge
+  - `2419` — Slider Single Arm Dumbbell Front Rack Contralateral Curtsy Lunge
+  - `2420` — Slider Single Arm Dumbbell Suitcase Contralateral Curtsy Lunge
+  - `2421` — Slider Single Arm Dumbbell Overhead Contralateral Curtsy Lunge
+  - `2422` — Slider Dumbbell Goblet Curtsy Lunge
+  - `2423` — Slider Kettlebell Horn Grip Curtsy Lunge
+  - `2424` — Slider Kettlebell Goblet Curtsy Lunge
+  - `2425` — Slider Clubbell Order Curtsy Lunge
+  - `2426` — Slider Double Clubbell Order Curtsy Lunge
+  - `2427` — Slider Single Arm Clubbell Order Contralateral Curtsy Lunge
+  - `2428` — Slider Macebell Order Curtsy Lunge
+  - `2429` — Slider Single Arm Macebell Order Contralateral Curtsy Lunge
+  - `2430` — Slider Curtsy Lunge
+  - `2431` — Slider Plate Overhead Curtsy Lunge
+  - `2432` — Slider Sandbag Front Rack Curtsy Lunge
+  - `2433` — Slider Sandbag Back Rack Curtsy Lunge
+  - `2434` — Slider Single Arm Kettlebell Front Rack Ipsilateral Curtsy Lunge
+  - `2435` — Slider Single Arm Kettlebell Suitcase Ipsilateral Curtsy Lunge
+  - `2436` — Slider Single Arm Kettlebell Overhead Ipsilateral Curtsy Lunge
+  - `2437` — Slider Single Arm Kettlebell Bottoms Up Overhead Ipsilateral Curtsy Lunge
+  - `2438` — Slider Single Arm Kettlebell Bottoms Up Front Rack Ipsilateral Curtsy Lunge
+  - `2439` — Slider Single Arm Dumbbell Front Rack Ipsilateral Curtsy Lunge
+  - `2440` — Slider Single Arm Dumbbell Suitcase Ipsilateral Curtsy Lunge
+  - `2441` — Slider Single Arm Dumbbell Overhead Ipsilateral Curtsy Lunge
+  - `2442` — Slider Single Arm Clubbell Order Ipsilateral Curtsy Lunge
+  - `2443` — Slider Single Arm Macebell Order Ipsilateral Curtsy Lunge
+  - `2447` — Dumbbell Goblet Walking Lunge
+  - `2449` — Barbell Front Rack Curtsy Lunge
+  - `2450` — Double Kettlebell Front Rack Curtsy Lunge
+  - `2451` — Suspension Curtsy Lunge
+  - `2452` — Barbell Overhead Curtsy Lunge
+  - `2453` — Barbell Back Rack Curtsy Lunge
+  - `2454` — Barbell Zercher Curtsy Lunge
+  - `2455` — Double Kettlebell Suitcase Curtsy Lunge
+  - `2456` — Double Kettlebell Overhead Curtsy Lunge
+  - `2457` — Double Kettlebell Bottoms Up Front Rack Curtsy Lunge
+  - `2458` — Double Kettlebell Bottoms Up Overhead Curtsy Lunge
+  - `2459` — Single Arm Kettlebell Front Rack Contralateral Curtsy Lunge
+  - `2460` — Single Arm Kettlebell Suitcase Contralateral Curtsy Lunge
+  - `2461` — Single Arm Kettlebell Overhead Contralateral Curtsy Lunge
+  - `2462` — Single Arm Kettlebell Bottoms Up Overhead Contralateral Curtsy Lunge
+  - `2463` — Single Arm Kettlebell Bottoms Up Front Rack Contralateral Curtsy Lunge
+  - `2464` — Double Dumbbell Front Rack Curtsy Lunge
+  - `2465` — Double Dumbbell Suitcase Curtsy Lunge
+  - `2466` — Double Dumbbell Overhead Curtsy Lunge
+  - `2467` — Single Arm Dumbbell Front Rack Contralateral Curtsy Lunge
+  - `2468` — Single Arm Dumbbell Suitcase Contralateral Curtsy Lunge
+  - `2469` — Single Arm Dumbbell Overhead Contralateral Curtsy Lunge
+  - `2470` — Dumbbell Goblet Curtsy Lunge
+  - `2471` — Kettlebell Horn Grip Curtsy Lunge
+  - `2472` — Kettlebell Goblet Curtsy Lunge
+  - `2473` — Clubbell Order Curtsy Lunge
+  - `2474` — Double Clubbell Order Curtsy Lunge
+  - `2475` — Single Arm Clubbell Order Contralateral Curtsy Lunge
+  - `2476` — Macebell Order Curtsy Lunge
+  - `2477` — Bodyweight Curtsy Lunge
+  - `2478` — Plate Overhead Curtsy Lunge
+  - `2479` — Sandbag Front Rack Curtsy Lunge
+  - `2480` — Sandbag Back Rack Curtsy Lunge
+  - `2481` — Single Arm Kettlebell Front Rack Ipsilateral Curtsy Lunge
+  - `2482` — Single Arm Kettlebell Suitcase Ipsilateral Curtsy Lunge
+  - `2483` — Single Arm Kettlebell Overhead Ipsilateral Curtsy Lunge
+  - `2484` — Single Arm Kettlebell Bottoms Up Overhead Ipsilateral Curtsy Lunge
+  - `2485` — Single Arm Kettlebell Bottoms Up Front Rack Ipsilateral Curtsy Lunge
+  - `2486` — Single Arm Dumbbell Front Rack Ipsilateral Curtsy Lunge
+  - `2487` — Single Arm Dumbbell Suitcase Ipsilateral Curtsy Lunge
+  - `2488` — Single Arm Dumbbell Overhead Ipsilateral Curtsy Lunge
+  - `2489` — Single Arm Clubbell Order Ipsilateral Curtsy Lunge
+  - `2521` — Slider Kettlebell Goblet Lateral Lunge
+  - `2581` — Barbell Zercher Alternating Reverse Lunge
+  - `2582` — Barbell Zercher Alternating Forward Lunge
+  - `2583` — Barbell Zercher Walking Lunge
+  - `2584` — Barbell Zercher Alternating Lateral Lunge
+  - `2585` — Slider Barbell Zercher Lateral Lunge
+  - `2586` — Slider Barbell Zercher Reverse Lunge
+  - `2634` — Clubbell Barbarian Alternating Forward Lunge
+  - `2635` — Clubbell Barbarian Forward Lunge
+  - `2636` — Macebell Barbarian Alternating Forward Lunge
+  - `2637` — Macebell Barbarian Forward Lunge
+  - `2770` — Double Dumbbell Suitcase Forward Lunge
+  - `2771` — Barbell Front Rack Forward Lunge
+  - `2772` — Barbell Overhead Forward Lunge
+  - `2773` — Heavy Sandbag Bear Hug Forward Lunge
+  - `2774` — Heavy Sandbag Shoulder Contralateral Forward Lunge
+  - `2775` — Barbell Back Rack Forward Lunge
+  - `2776` — Double Kettlebell Suitcase Forward Lunge
+  - `2777` — Double Kettlebell Front Rack Forward Lunge
+  - `2778` — Double Kettlebell Bottoms Up Front Rack Forward Lunge
+  - `2779` — Double Dumbbell Front Rack Forward Lunge
+  - `2780` — Double Dumbbell Overhead Forward Lunge
+  - `2781` — Single Arm Dumbbell Suitcase Contralateral Forward Lunge
+  - `2782` — Single Arm Dumbbell Front Rack Contralateral Forward Lunge
+  - `2783` — Single Arm Dumbbell Overhead Contralateral Forward Lunge
+  - `2784` — Double Kettlebell Overhead Forward Lunge
+  - `2785` — Dumbbell Goblet Forward Lunge
+  - `2786` — Clubbell Order Forward Lunge
+  - `2787` — Double Clubbell Order Forward Lunge
+  - `2788` — Single Arm Clubbell Order Contralateral Forward Lunge
+  - `2789` — Macebell Order Forward Lunge
+  - `2790` — Double Kettlebell Bottoms Up Overhead Forward Lunge
+  - `2791` — Single Arm Kettlebell Suitcase Contralateral Forward Lunge
+  - `2792` — Bodyweight Forward Lunge
+  - `2793` — Bulgarian Bag Back Rack Forward Lunge
+  - `2794` — Sandbag Front Rack Forward Lunge
+  - `2795` — Plate Overhead Forward Lunge
+  - `2796` — Single Arm Kettlebell Front Rack Contralateral Forward Lunge
+  - `2797` — Single Arm Kettlebell Bottoms Up Front Rack Contralateral Forward Lunge
+  - `2798` — Single Arm Kettlebell Overhead Contralateral Forward Lunge
+  - `2799` — Single Arm Kettlebell Bottoms Up Overhead Contralateral Forward Lunge
+  - `2800` — Kettlebell Goblet Forward Lunge
+  - `2801` — Kettlebell Horn Grip Forward Lunge
+  - `2802` — Barbell Zercher Forward Lunge
+  - `2803` — Single Arm Dumbbell Suitcase Ipsilateral Forward Lunge
+  - `2804` — Single Arm Dumbbell Front Rack Ipsilateral Forward Lunge
+  - `2805` — Single Arm Dumbbell Overhead Ipsilateral Forward Lunge
+  - `2806` — Single Arm Clubbell Order Ipsilateral Forward Lunge
+  - `2807` — Single Arm Kettlebell Suitcase Ipsilateral Forward Lunge
+  - `2808` — Single Arm Kettlebell Front Rack Ipsilateral Forward Lunge
+  - `2809` — Single Arm Kettlebell Bottoms Up Front Rack Ipsilateral Forward Lunge
+  - `2810` — Single Arm Kettlebell Overhead Ipsilateral Forward Lunge
+  - `2811` — Single Arm Kettlebell Bottoms Up Overhead Ipsilateral Forward Lunge
+  - `2817` — Macebell Half Battle Lunge
+  - `2821` — Macebell Battle Lunge
+  - `2823` — Heavy Sandbag Shoulder Ipsilateral Forward Lunge
+  - `2844` — Double Dumbbell Suitcase Reverse Lunge
+  - `2845` — Barbell Front Rack Reverse Lunge
+  - `2846` — Barbell Overhead Reverse Lunge
+  - `2847` — Heavy Sandbag Bear Hug Reverse Lunge
+  - `2848` — Heavy Sandbag Shoulder Contralateral Reverse Lunge
+  - `2849` — Barbell Back Rack Reverse Lunge
+  - `2850` — Double Kettlebell Suitcase Reverse Lunge
+  - `2851` — Double Kettlebell Front Rack Reverse Lunge
+  - `2852` — Double Kettlebell Bottoms Up Front Rack Reverse Lunge
+  - `2853` — Double Dumbbell Front Rack Reverse Lunge
+  - `2854` — Double Dumbbell Overhead Reverse Lunge
+  - `2855` — Single Arm Dumbbell Suitcase Contralateral Reverse Lunge
+  - `2856` — Single Arm Dumbbell Front Rack Contralateral Reverse Lunge
+  - `2857` — Single Arm Dumbbell Overhead Contralateral Reverse Lunge
+  - `2858` — Double Kettlebell Overhead Reverse Lunge
+  - `2859` — Dumbbell Goblet Reverse Lunge
+  - `2860` — Clubbell Order Reverse Lunge
+  - `2861` — Double Clubbell Order Reverse Lunge
+  - `2862` — Single Arm Clubbell Order Contralateral Reverse Lunge
+  - `2863` — Macebell Order Reverse Lunge
+  - `2864` — Double Kettlebell Bottoms Up Overhead Reverse Lunge
+  - `2865` — Single Arm Kettlebell Suitcase Contralateral Reverse Lunge
+  - `2866` — Bodyweight Reverse Lunge
+  - `2867` — Bulgarian Bag Back Rack Reverse Lunge
+  - `2868` — Sandbag Front Rack Reverse Lunge
+  - `2869` — Plate Overhead Reverse Lunge
+  - `2870` — Single Arm Kettlebell Front Rack Contralateral Reverse Lunge
+  - `2871` — Single Arm Kettlebell Bottoms Up Front Rack Contralateral Reverse Lunge
+  - `2872` — Single Arm Kettlebell Overhead Contralateral Reverse Lunge
+  - `2873` — Single Arm Kettlebell Bottoms Up Overhead Contralateral Reverse Lunge
+  - `2874` — Kettlebell Goblet Reverse Lunge
+  - `2875` — Kettlebell Horn Grip Reverse Lunge
+  - `2876` — Barbell Zercher Reverse Lunge
+  - `2877` — Single Arm Dumbbell Suitcase Ipsilateral Reverse Lunge
+  - `2878` — Single Arm Dumbbell Front Rack Ipsilateral Reverse Lunge
+  - `2879` — Single Arm Dumbbell Overhead Ipsilateral Reverse Lunge
+  - `2880` — Single Arm Clubbell Order Ipsilateral Reverse Lunge
+  - `2881` — Single Arm Kettlebell Suitcase Ipsilateral Reverse Lunge
+  - `2882` — Single Arm Kettlebell Front Rack Ipsilateral Reverse Lunge
+  - `2883` — Single Arm Kettlebell Bottoms Up Front Rack Ipsilateral Reverse Lunge
+  - `2884` — Single Arm Kettlebell Overhead Ipsilateral Reverse Lunge
+  - `2885` — Single Arm Kettlebell Bottoms Up Overhead Ipsilateral Reverse Lunge
+  - `2886` — Heavy Sandbag Shoulder Ipsilateral Reverse Lunge
+  - `2887` — Single Arm Macebell Order Walking Lunge
+  - `2888` — Single Arm Macebell Order Alternating Lateral Lunge
+  - `2889` — Single Arm Macebell Order Alternating Forward Lunge
+  - `2890` — Single Arm Macebell Order Alternating Reverse Lunge
+  - `2891` — Single Arm Macebell Order Alternating Curtsy Lunge
+  - `2892` — Single Arm Macebell Order Contralateral Curtsy Lunge
+  - `2893` — Single Arm Macebell Order Ipsilateral Curtsy Lunge
+  - `2894` — Single Arm Macebell Order Contralateral Forward Lunge
+  - `2895` — Single Arm Macebell Order Ipsilateral Forward Lunge
+  - `2896` — Single Arm Macebell Order Contralateral Reverse Lunge
+  - `2897` — Single Arm Macebell Order Ipsilateral Reverse Lunge
+  - `2902` — Slider Kettlebell Horn Grip Reverse Lunge
+  - `2944` — Double Dumbbell Low Hold Lateral Lunge
+  - `2945` — Barbell Front Rack Lateral Lunge
+  - `2946` — Barbell Overhead Lateral Lunge
+  - `2947` — Heavy Sandbag Bear Hug Lateral Lunge
+  - `2948` — Heavy Sandbag Shoulder Contralateral Lateral Lunge
+  - `2949` — Barbell Back Rack Lateral Lunge
+  - `2950` — Double Kettlebell Suitcase Lateral Lunge
+  - `2951` — Double Kettlebell Front Rack Lateral Lunge
+  - `2952` — Double Kettlebell Bottoms Up Front Rack Lateral Lunge
+  - `2953` — Double Dumbbell Front Rack Lateral Lunge
+  - `2954` — Double Dumbbell Overhead Lateral Lunge
+  - `2955` — Single Arm Dumbbell Suitcase Contralateral Lateral Lunge
+  - `2956` — Single Arm Dumbbell Front Rack Contralateral Lateral Lunge
+  - `2957` — Single Arm Dumbbell Overhead Contralateral Lateral Lunge
+  - `2958` — Double Kettlebell Overhead Lateral Lunge
+  - `2959` — Dumbbell Goblet Lateral Lunge
+  - `2960` — Clubbell Order Lateral Lunge
+  - `2961` — Double Clubbell Order Lateral Lunge
+  - `2962` — Single Arm Clubbell Order Contralateral Lateral Lunge
+  - `2963` — Macebell Order Lateral Lunge
+  - `2964` — Double Kettlebell Bottoms Up Overhead Lateral Lunge
+  - `2965` — Single Arm Kettlebell Suitcase Contralateral Lateral Lunge
+  - `2966` — Bodyweight Lateral Lunge
+  - `2967` — Bulgarian Bag Back Rack Lateral Lunge
+  - `2968` — Sandbag Front Rack Lateral Lunge
+  - `2969` — Plate Overhead Lateral Lunge
+  - `2970` — Single Arm Kettlebell Front Rack Contralateral Lateral Lunge
+  - `2971` — Single Arm Kettlebell Bottoms Up Front Rack Contralateral Lateral Lunge
+  - `2972` — Single Arm Kettlebell Overhead Contralateral Lateral Lunge
+  - `2973` — Single Arm Kettlebell Bottoms Up Overhead Contralateral Lateral Lunge
+  - `2974` — Kettlebell Goblet Lateral Lunge
+  - `2975` — Kettlebell Horn Grip Lateral Lunge
+  - `2976` — Barbell Zercher Lateral Lunge
+  - `2977` — Single Arm Dumbbell Front Rack Ipsilateral Lateral Lunge
+  - `2978` — Single Arm Dumbbell Overhead Ipsilateral Lateral Lunge
+  - `2979` — Single Arm Clubbell Order Ipsilateral Lateral Lunge
+  - `2980` — Single Arm Kettlebell Front Rack Ipsilateral Lateral Lunge
+  - `2981` — Single Arm Kettlebell Bottoms Up Front Rack Ipsilateral Lateral Lunge
+  - `2982` — Single Arm Kettlebell Overhead Ipsilateral Lateral Lunge
+  - `2983` — Single Arm Kettlebell Bottoms Up Overhead Ipsilateral Lateral Lunge
+  - `2984` — Heavy Sandbag Shoulder Ipsilateral Lateral Lunge
+  - `2985` — Single Arm Macebell Order Contralateral Lateral Lunge
+  - `2986` — Single Arm Macebell Order Ipsilateral Lateral Lunge
+  - `3075` — Slider Bulgarian Bag Back Rack Reverse Lunge
+  - `3238` — Slider Sandbag Front Rack Reverse Lunge
+  - `3239` — Slider Sandbag Back Rack Reverse Lunge
+
+### mountain climber
+- Confidence: **high**
+- Reason: The canonical movement phrase is mountain climber.
+- Members:
+  - `7` — Parallette Mountain Climber
+  - `57` — Bodyweight Feet On Wall Mountain Climber
+  - `70` — Slider Mountain Climber
+  - `73` — Slider Wide Mountain Climber
+  - `1598` — Bodyweight Mountain Climber
+  - `1599` — Suspension Feet Elevated Mountain Climber
+  - `1614` — Ring Mountain Climber
+  - `1615` — Ring Feet Elevated Mountain Climber
+  - `1727` — Tire Mountain Climber
+  - `1793` — Double Kettlebell Mountain Climber
+  - `2994` — Stability Ball Mountain Climber
+  - `3134` — Slider Parallette Mountain Climber
+
+### overhead carry
+- Confidence: **high**
+- Reason: Overhead carry variants share loaded overhead locomotion.
+- Members:
+  - `139` — Single Arm Dumbbell Overhead Carry
+  - `1251` — Double Dumbbell Overhead Carry
+  - `1262` — Barbell Overhead Carry
+  - `1263` — Single Arm Barbell Overhead Carry
+  - `1343` — Double Kettlebell Overhead Carry
+  - `1344` — Double Kettlebell Bottoms Up Overhead Carry
+  - `1345` — Single Arm Kettlebell Overhead Carry
+  - `1346` — Single Arm Kettlebell Bottoms Up Overhead Carry
+  - `3232` — Plate Overhead Carry
+
+### overhead press
+- Confidence: **medium**
+- Reason: Overhead and shoulder press variants share vertical pressing mechanics.
+- Members:
+  - `110` — Single Arm Dumbbell Half Kneeling Contralateral Overhead Press
+  - `151` — Barbell Overhead Press
+  - `173` — Single Arm Kettlebell Overhead Press
+  - `182` — Double Kettlebell Tall Kneeling Overhead Press
+  - `191` — Double Kettlebell Half Kneeling Overhead Press
+  - `195` — Double Kettlebell Seesaw Overhead Press
+  - `209` — Barbell Seated Overhead Press
+  - `211` — Barbell Half Kneeling Overhead Press
+  - `212` — Barbell Tall Kneeling Overhead Press
+  - `218` — Alternating Double Kettlebell Rotational Overhead Press
+  - `344` — Single Arm Kettlebell Tall Kneeling Overhead Press
+  - `345` — Alternating Double Kettlebell Tall Kneeling Overhead Press
+  - `346` — Alternating Double Kettlebell Half Kneeling Overhead Press
+  - `357` — Double Kettlebell Tall Kneeling Seesaw Overhead Press
+  - `387` — EZ Bar Overhead Press
+  - `410` — EZ Bar Seated Overhead Press
+  - `412` — EZ Bar Reverse Grip Overhead Press
+  - `414` — EZ Bar Reverse Grip Seated Overhead Press
+  - `426` — Barbell Reverse Grip Overhead Press
+  - `427` — Barbell Seated Reverse Grip Overhead Press
+  - `444` — Alternating Double Kettlebell Overhead Press
+  - `466` — Trap Bar Overhead Press
+  - `479` — Trap Bar Tall Kneeling Overhead Press
+  - `482` — Single Arm Dumbbell Half Kneeling Ipsilateral Overhead Press
+  - `483` — Double Dumbbell Half Kneeling Overhead Press
+  - `484` — Double Dumbbell Tall Kneeling Overhead Press
+  - `485` — Alternating Double Dumbbell Tall Kneeling Overhead Press
+  - `486` — Alternating Double Dumbbell Half Kneeling Overhead Press
+  - `487` — Single Arm Dumbbell Tall Kneeling Overhead Press
+  - `674` — Double Kettlebell Seesaw Overhead Press
+  - `675` — Double Kettlebell Half Kneeling Seesaw Overhead Press
+  - `680` — Double Dumbbell Tall Kneeling Seesaw Overhead Press
+  - `681` — Double Dumbbell Half Kneeling Seesaw Overhead Press
+  - `835` — Single Arm Landmine Shoulder Press
+  - `836` — Alternating Single Arm Landmine Shoulder Press
+  - `845` — Single Arm Landmine Half Kneeling Contralateral Shoulder Press
+  - `853` — Single Arm Landmine Tall Kneeling Shoulder Press
+  - `881` — Single Arm Kettlebell Bottoms Up Half Kneeling Contralateral Overhead Press
+  - `906` — Single Arm Kettlebell Rotational Overhead Press
+  - `917` — Single Arm Kettlebell Half Kneeling Contralateral Overhead Press
+  - `926` — Double Kettlebell Bottoms Up Seesaw Overhead Press
+  - `946` — Double Kettlebell Single Leg Standing Bent Knee Overhead Press
+  - `951` — Single Arm Kettlebell Single Leg Standing Bent Knee Contralateral Overhead Press
+  - `986` — Barbell Staggered Stance Overhead Press
+  - `987` — Double Kettlebell Front Rack 90/90 Hip Shift to Alternating Overhead Press
+  - `1001` — Double Kettlebell Bottoms Up Overhead Press
+  - `1119` — Single Arm Kettlebell Bottoms Up Tall Kneeling Overhead Press
+  - `1125` — Double Kettlebell Bottoms Up Tall Kneeling Overhead Press
+  - `1126` — Alternating Double Kettlebell Bottoms Up Tall Kneeling Overhead Press
+  - `1127` — Double Kettlebell Bottoms Up Half Kneeling Overhead Press
+  - `1128` — Alternating Double Kettlebell Bottoms Up Half Kneeling Overhead Press
+  - `1134` — Double Kettlebell Bottoms Up Tall Kneeling Seesaw Overhead Press
+  - `1153` — Single Arm Kettlebell Bottoms Up Overhead Press
+  - `1156` — Single Arm Kettlebell Bottoms Up Half Kneeling Ipsilateral Overhead Press
+  - `1158` — Trap Bar Bottoms Up Tall Kneeling Overhead Press
+  - `1321` — Double Kettlebell Bottoms Up Seated Overhead Press
+  - `1322` — Alternating Double Kettlebell Bottoms Up Seated Overhead Press
+  - `1323` — Single Arm Kettlebell Bottoms Up Seated Overhead Press
+  - `1324` — Macebell Offset Overhead Press
+  - `1378` — Single Arm Kettlebell Half Kneeling Ipsilateral Overhead Press
+  - `1389` — Alternating Double Kettlebell Bottoms Up Overhead Press
+  - `1391` — Double Kettlebell Bottoms Up Seesaw Overhead Press
+  - `1393` — Double Kettlebell Bottoms Up Half Kneeling Seesaw Overhead Press
+  - `1399` — Single Arm Barbell Overhead Press
+  - `1556` — Barbell Single Leg Standing Bent Knee Overhead Press
+  - `1557` — Single Arm Barbell Single Leg Standing Bent Knee Contralateral Overhead Press
+  - `1559` — Single Arm Barbell Single Leg Standing Bent Knee Ipsilateral Overhead Press
+  - `1639` — Double Dumbbell Seated Overhead Press
+  - `1640` — Double Dumbbell Overhead Press
+  - `1812` — Dumbbell Crush Grip Overhead Press
+  - `1842` — Double Kettlebell Overhead Press
+  - `1935` — Resistance Band Overhead Press
+  - `1936` — Resistance Band Alternating Overhead Press
+  - `1937` — Alternating Double Dumbbell Overhead Press
+  - `2002` — Single Arm Dumbbell Overhead Press
+  - `2003` — Single Arm Dumbbell Seated Overhead Press
+  - `2007` — Alternating Double Dumbbell Seated Overhead Press
+  - `2096` — Single Arm Kettlebell Seated Overhead Press
+  - `2101` — Double Kettlebell Seated Overhead Press
+  - `2104` — Alternating Double Kettlebell Seated Overhead Press
+  - `2247` — Double Dumbbell Seesaw Overhead Press
+  - `2551` — Double Kettlebell Bottoms Up Single Leg Standing Bent Knee Overhead Press
+  - `2552` — Single Arm Kettlebell Bottoms Up Single Leg Standing Bent Knee Contralateral Overhead Press
+  - `2560` — Single Arm Kettlebell Bottoms Up Single Leg Standing Bent Knee Ipsilateral Overhead Press
+  - `2568` — Single Arm Landmine Single Leg Standing Bent Knee Ipsilateral Shoulder Press
+  - `2569` — Single Arm Landmine Single Leg Standing Bent Knee Contralateral Shoulder Press
+  - `2570` — Alternating Single Arm Landmine Single Leg Standing Bent Knee Shoulder Press
+  - `2826` — Alternating Single Arm Landmine Tall Kneeling Shoulder Press
+  - `2990` — Single Arm Landmine Half Kneeling Ipsilateral Shoulder Press
+  - `3099` — Single Arm Kettlebell Single Leg Standing Bent Knee Ipsilateral Overhead Press
+  - `3151` — Sandbag Overhead Press
+  - `3152` — Sandbag Half Kneeling Overhead Press
+  - `3153` — Sandbag Tall Kneeling Overhead Press
+
+### pallof press
+- Confidence: **high**
+- Reason: Pallof press is a distinct anti-rotation family.
+- Members:
+  - `418` — Cable Half Kneeling Pallof Press
+  - `428` — Cable Tall Kneeling Pallof Press
+  - `608` — Superband Pallof Press
+  - `609` — Superband Half Kneeling Pallof Press
+  - `618` — Superband Tall Kneeling Pallof Press
+  - `2916` — Cable Pallof Press
+  - `2917` — Single Ring Pallof Press
+  - `3103` — Suspension Pallof Press
+
+### pike
+- Confidence: **medium**
+- Reason: Pike variations share the pike trunk/hip-flexion pattern.
+- Members:
+  - `71` — Slider Pike
+  - `72` — Stability Ball Pike
+  - `78` — Stability Ball Single Leg Pike
+  - `377` — Suspension Pike
+  - `738` — Ring Straight Arm Pike Press Handstand
+  - `1411` — Bodyweight Pike Press Handstand
+  - `1591` — Parallette V Sit to Pike Press Handstand
+
+### plank
+- Confidence: **high**
+- Reason: All plank variations share the plank isometric family.
+- Members:
+  - `14` — Bodyweight Kneeling Forearm Plank
+  - `22` — Single Arm Dumbbell Side Plank Reach Through
+  - `35` — Bodyweight Standing Walkout Plank
+  - `39` — Bodyweight Copenhagen Plank Knee to Elbow
+  - `47` — Bodyweight Side Plank
+  - `67` — Bodyweight Side Plank Reach Through
+  - `82` — Single Arm Dumbbell Side Plank
+  - `163` — Parallette Side Plank
+  - `347` — Stability Ball Single Arm Forearm Plank
+  - `348` — Stability Ball Feet Elevated Single Arm Forearm Plank
+  - `378` — Suspension Side Plank Reach Through
+  - `393` — Stability Ball Forearm Plank
+  - `491` — Ring Plank
+  - `492` — Single Arm Ring Plank
+  - `496` — Ring Side Plank
+  - `522` — Ring Side Plank Reach Through
+  - `542` — Alternating Single Arm Kettlebell Plank Pull Through
+  - `589` — Single Arm Parallette Plank
+  - `590` — Single Arm Suspension Plank
+  - `596` — Bodyweight Forearm Plank Alternating Knee to Elbow
+  - `647` — Bodyweight Kneeling Side Plank
+  - `657` — Bodyweight Copenhagen Plank
+  - `658` — Bodyweight Bent Knee Copenhagen Plank
+  - `1123` — Alternating Single Arm Kettlebell Feet Elevated Plank Pull Through
+  - `1773` — Bodyweight Forearm Plank
+  - `1774` — Parallette Plank
+  - `1804` — Bodyweight Copenhagen Plank with Leg Lift
+  - `2031` — Single Arm Kettlebell Bottoms Up Copenhagen Plank
+  - `2255` — Bodyweight Reverse Plank
+  - `2812` — Alternating Single Arm Dumbbell Plank Pull Through
+  - `2813` — Alternating Single Arm Dumbbell Feet Elevated Plank Pull Through
+  - `2991` — Stability Ball Copenhagen Plank
+  - `2993` — Stability Ball Side Plank
+  - `2998` — Single Arm Kettlebell Copenhagen Plank
+  - `2999` — Suspension Copenhagen Plank
+  - `3000` — Single Arm Kettlebell Bent Knee Copenhagen Plank
+  - `3001` — Single Arm Kettlebell Bottoms Up Bent Knee Copenhagen Plank
+  - `3067` — Single Arm Dumbbell Bent Knee Copenhagen Plank
+  - `3068` — Single Arm Dumbbell Copenhagen Plank
+  - `3233` — Slider Plank Jack
+  - `3234` — Suspension Feet Elevated Plank
+  - `3235` — Suspension Feet Elevated Forearm Plank
+  - `3236` — Suspension Feet Elevated Side Plank
+  - `3237` — Stability Ball Feet Elevated Plank
+
+### prone cobra
+- Confidence: **high**
+- Reason: The canonical movement phrase is prone cobra.
+- Members:
+  - `138` — Stability Ball Prone Cobra
+  - `1761` — Bodyweight Prone Cobra
+
+### pull-up
+- Confidence: **high**
+- Reason: All pull-up variations share the vertical pulling family.
+- Members:
+  - `36` — Ring Eccentric Pull Up
+  - `137` — Superband Assisted Bar Pull Up
+  - `341` — Bar Eccentric Pull Up
+  - `755` — Ring Full Front Lever Pull Up
+  - `766` — Bar Full Front Lever Pull Up
+  - `777` — Ring Pull Up
+  - `900` — Ring Scapular Pull Up
+  - `1102` — Bar Pull Up
+  - `1108` — Bar Scapular Pull Up
+  - `1415` — Ring Tuck Front Lever Pull Up
+  - `1416` — Ring Advanced Tuck Front Lever Pull Up
+  - `1420` — Ring Straddle Front Lever Pull Up
+  - `1573` — Bar Advanced Tuck Front Lever Pull Up
+  - `1576` — Bar Straddle Front Lever Pull Up
+  - `1578` — Bar Tuck Front Lever Pull Up
+  - `2490` — Ring Archer Pull Up
+  - `2515` — Ring Bulgarian Pull Up
+  - `2520` — Ring False Grip Pull Up
+  - `2588` — Bar Archer Pull Up
+  - `2589` — Bar False Grip Pull Up
+  - `3086` — Bar Commando Pull Up
+  - `3088` — Superband Assisted Bar Commando Pull Up
+  - `3201` — Climbing Rope Pull Up
+
+### pulldown
+- Confidence: **high**
+- Reason: All pulldown variations share vertical pulling mechanics.
+- Members:
+  - `142` — Single Arm Cable Half Kneeling Lat Pulldown
+  - `186` — Single Arm Cable Seated Floor Lat Pulldown
+  - `1768` — Cable Wide Grip Lat Pulldown
+  - `1769` — Cable Reverse Grip Lat Pulldown
+  - `1770` — Cable V Grip Lat Pulldown
+  - `1821` — Cable V Grip Seated Floor Lat Pulldown
+
+### pullover
+- Confidence: **medium**
+- Reason: Pullover variants share shoulder-extension mechanics.
+- Members:
+  - `141` — Cable Straight Bar Pullover
+  - `223` — Single Arm Clubbell Pullover
+  - `224` — Double Clubbell Pullover
+  - `225` — Clubbell Pullover
+  - `659` — Single Arm Clubbell Inside Pullover
+  - `662` — Single Arm Clubbell Outside Pullover
+  - `1135` — Clubbell Inside Pendulum to Inside Pullover
+  - `1140` — Clubbell Alternating Inside Pendulum to Inside Pullover
+  - `1697` — Stability Ball Dumbbell Pullover
+  - `1970` — Dumbbell Pullover
+  - `1972` — Dumbbell Incline Bench Pullover
+  - `2833` — Alternating Double Clubbell Pullover
+  - `2908` — Cable Rope Pullover
+
+### push jerk
+- Confidence: **high**
+- Reason: The canonical movement phrase is push jerk.
+- Members:
+  - `180` — Single Arm Kettlebell Push Jerk
+  - `193` — Double Kettlebell Push Jerk
+  - `440` — Single Arm Kettlebell Bottoms Up Push Jerk
+  - `442` — Alternating Double Kettlebell Push Jerk
+  - `443` — Double Dumbbell Push Jerk
+  - `445` — Single Arm Dumbbell Push Jerk
+  - `446` — Alternating Double Dumbbell Push Jerk
+  - `1151` — Double Kettlebell Bottoms Up Push Jerk
+  - `1152` — Alternating Double Kettlebell Bottoms Up Push Jerk
+  - `1834` — Barbell Push Jerk
+
+### push press
+- Confidence: **medium**
+- Reason: Push press is separated because it adds a lower-body drive to pressing.
+- Members:
+  - `152` — Barbell Push Press
+  - `177` — Double Kettlebell Push Press
+  - `192` — Single Arm Kettlebell Push Press
+  - `219` — Alternating Double Kettlebell Push Press
+  - `437` — Double Dumbbell Push Press
+  - `438` — Single Arm Dumbbell Push Press
+  - `439` — Alternating Double Dumbbell Push Press
+  - `891` — Barbell Staggered Stance Push Press
+  - `1154` — Single Arm Kettlebell Bottoms Up Push Press
+  - `1385` — Double Kettlebell Bottoms Up Push Press
+  - `1388` — Alternating Double Kettlebell Bottoms Up Push Press
+
+### push-up
+- Confidence: **high**
+- Reason: All push-up variations share the horizontal pressing family.
+- Members:
+  - `8` — Parallette Push Up
+  - `126` — Bodyweight Diamond Push Up
+  - `159` — Parallette Close Grip Push Up
+  - `160` — Parallette Wide Push Up
+  - `434` — Bodyweight Push Up
+  - `622` — Slider Kneeling Reach Push Up
+  - `654` — Slider Kneeling Alternating Reach Push Up
+  - `690` — Parallette Freestanding Handstand Push Up
+  - `692` — Bodyweight Freestanding Handstand Push Up
+  - `693` — Single Arm Ring Grip Push Up
+  - `695` — Ring Strap Bulgarian Handstand Push Up
+  - `696` — Ring Freestanding Handstand Push Up
+  - `763` — Parallette Full Planche Push Up
+  - `764` — Parallette Straddle Planche Push Up
+  - `770` — Bodyweight Full Planche Push Up
+  - `771` — Bodyweight Straddle Planche Push Up
+  - `772` — Ring Grip Full Planche Push Up
+  - `773` — Bodyweight Two Finger Full Planche Push Up
+  - `774` — Ring Grip Straddle Planche Push Up
+  - `775` — Bodyweight Push Up to Alternating Kick Through
+  - `776` — Bodyweight Standing Walkout Push Up
+  - `789` — Parallette Feet Elevated Push Up
+  - `790` — Stability Ball Feet Elevated Diamond Push Up
+  - `819` — Bodyweight Plate Plyometric Push Up
+  - `857` — Suspension Atomic Push Up
+  - `858` — Parallette Feet Elevated Close Grip Push Up
+  - `860` — Bodyweight Archer Push Up
+  - `861` — Parallette Archer Push Up
+  - `862` — Single Arm Suspension Push Up
+  - `878` — Ring Push Up
+  - `880` — Double Kettlebell Feet Elevated Push Up
+  - `882` — Parallette Alternating Shoulder Tap Push Up
+  - `883` — Parallette Dive Bomber Push Up
+  - `890` — Bodyweight Dive Bomber Push Up
+  - `899` — Alternating Single Arm Parallette Push Up
+  - `1143` — Double Kettlebell Push Up
+  - `1146` — Tire Feet Elevated Decline Push Up
+  - `1147` — Bodyweight Bench Feet Elevated Decline Push Up
+  - `1148` — Bodyweight Box Feet Elevated Decline Push Up
+  - `1362` — Suspension Feet Elevated Decline Push Up
+  - `1366` — Slider Atomic Push Up
+  - `1367` — Slider Reach Push Up
+  - `1380` — Slider Alternating Reach Push Up
+  - `1394` — Ring Full Planche Push Up
+  - `1395` — Ring Straddle Planche Push Up
+  - `1396` — Bodyweight Fingertip Full Planche Push Up
+  - `1397` — Parallette Wall Supported Handstand Push Up
+  - `1398` — Ring Grip Push Up
+  - `1403` — Ring Strap Handstand Push Up
+  - `1421` — Single Arm Ring Push Up
+  - `1567` — Bodyweight Single Arm Contralateral Single Leg Push Up
+  - `1568` — Parallette Tuck Planche Push Up
+  - `1569` — Ring Maltese Push Up
+  - `1570` — Ring Tuck Planche Push Up
+  - `1579` — Bodyweight Tuck Planche Push Up
+  - `1592` — Ring Pseudo Planche Push Up
+  - `1603` — Bodyweight Wall Facing Handstand Push Up
+  - `1604` — Ring Pelican Push Up
+  - `1607` — Ring Feet Elevated Pelican Push Up
+  - `1608` — Suspension Pelican Push Up
+  - `1618` — Parallette Kneeling Push Up
+  - `1692` — Barbell Incline Push Up
+  - `1693` — Bodyweight Kneeling Push Up
+  - `1694` — Suspension Push Up
+  - `1788` — Parallette Kneeling Close Grip Push Up
+  - `1976` — Tire Incline Push Up
+  - `1978` — Bodyweight Eccentric Push Up
+  - `2183` — Barbell Reverse Grip Incline Push Up
+  - `2397` — Bodyweight Single Arm Push Up
+  - `2398` — Bodyweight Aztec Push Up
+  - `2535` — Ring Archer Push Up
+  - `2546` — Ring Alternating Reach Push Up
+  - `2563` — Bodyweight Pseudo Planche Push Up
+  - `2564` — Parallette Pseudo Planche Push Up
+  - `2565` — Parallette Single Leg Close Grip Push Up
+  - `2610` — Slider Archer Push Up
+  - `2611` — Suspension Archer Push Up
+  - `2612` — Superband Chaos Push Up
+  - `2829` — Bodyweight Push Up to Alternating Lateral Kick Through
+  - `2909` — Kettlebell Close Grip Push Up
+  - `2910` — Kettlebell Kneeling Close Grip Push Up
+  - `2911` — Kettlebell Feet Elevated Close Grip Push Up
+  - `2912` — Barbell Close Grip Incline Push Up
+  - `3039` — Double Kettlebell Kneeling Push Up
+  - `3081` — Double Kettlebell Dive Bomber Push Up
+  - `3083` — Double Kettlebell Pseudo Planche Push Up
+
+### reverse nordic
+- Confidence: **high**
+- Reason: The canonical movement phrase is reverse Nordic.
+- Members:
+  - `304` — Bodyweight Reverse Nordic
+  - `2671` — Superband Assisted Reverse Nordic
+
+### rotation
+- Confidence: **medium**
+- Reason: Rotation variants share shoulder or trunk rotation; compound names remain reviewable.
+- Members:
+  - `41` — Single Arm Dumbbell Seated Shoulder External Rotation
+  - `42` — Double Dumbbell Seated Cuban Rotation
+  - `43` — Double Dumbbell Cuban Rotation
+  - `44` — Single Arm Cable Half Kneeling Contralateral Shoulder External Rotation 90 Degrees
+  - `148` — Cable Single Leg Standing Bent Knee Hip External Rotation
+  - `149` — Cable Hip Rotation
+  - `269` — Double Indian Club Lateral Internal and External Rotations
+  - `271` — Single Arm Indian Club Lateral Internal and External Rotation
+  - `610` — Superband Single Leg Standing Bent Knee Hip External Rotation
+  - `1142` — Single Arm Kettlebell Bottoms Up Arm Bar Rotation
+  - `1632` — Single Arm Resistance Band Standing Shoulder External Rotation
+  - `1634` — Single Arm Dumbbell Side Lying Shoulder External Rotation
+  - `1635` — Miniband Standing Shoulder External Rotation
+  - `1636` — Single Arm Dumbbell Side Lying Shoulder Internal Rotation
+  - `2824` — Barbell Tall Kneeling Cuban Rotation
+  - `2825` — Barbell Cuban Rotation
+  - `2840` — Double Dumbbell Tall Kneeling Cuban Rotation
+  - `2907` — Barbell Seated Cuban Rotation
+  - `2927` — Cable Rope Half Kneeling Rotation
+
+### row
+- Confidence: **high**
+- Reason: All row variations share horizontal pulling mechanics.
+- Members:
+  - `29` — Suspension Archer Row
+  - `133` — Landmine V Grip Row
+  - `136` — Single Arm Landmine Row
+  - `140` — Double Dumbbell Pendlay Row
+  - `143` — Single Arm Cable Half Kneeling Low Row
+  - `144` — Single Arm Suspension Low Row
+  - `145` — Double Dumbbell Incline Bench Prone Row
+  - `146` — Barbell Pendlay Row
+  - `153` — Barbell Bent Over Row
+  - `154` — Single Arm Landmine Meadows Row
+  - `167` — Single Arm Cable Shotgun Row
+  - `170` — Single Arm Kettlebell Bent Over Row
+  - `171` — Double Kettlebell Gorilla Row
+  - `175` — Double Dumbbell Prone Row
+  - `178` — Barbell Prone Row
+  - `190` — Double Kettlebell Pendlay Row
+  - `213` — Barbell Inverted Row
+  - `214` — Ring Row
+  - `217` — Ring Bulgarian Row
+  - `360` — Single Arm Suspension Mid Row
+  - `451` — Trap Bar Bent Over Row
+  - `452` — Trap Bar Pendlay Row
+  - `489` — Single Arm Kettlebell Pendlay Row
+  - `497` — Barbell Reverse Grip Bent Over Row
+  - `498` — Macebell Offset Bent Over Row
+  - `499` — Macebell Reverse Grip Offset Bent Over Row
+  - `500` — Alternating Single Arm Kettlebell Pendlay Row
+  - `510` — Double Kettlebell Incline Bench Prone Row
+  - `511` — Single Arm Dumbbell Incline Bench Prone Row
+  - `520` — Alternating Double Kettlebell Incline Bench Prone Row
+  - `521` — Single Arm Kettlebell Incline Bench Prone Row
+  - `551` — Alternating Single Arm Dumbbell Pendlay Row
+  - `571` — Double Kettlebell Prone Row
+  - `576` — Alternating Double Kettlebell Prone Row
+  - `581` — Single Arm Kettlebell Prone Row
+  - `595` — Alternating Double Dumbbell Prone Row
+  - `598` — Single Arm Dumbbell Prone Row
+  - `604` — Single Arm Dumbbell Pendlay Row
+  - `612` — Ring Archer Row
+  - `687` — Alternating Double Dumbbell Incline Bench Prone Row
+  - `820` — Single Arm Dumbbell Single Leg Contralateral Bent Over Row
+  - `821` — Double Dumbbell Single Leg Bent Over Row
+  - `829` — Double Dumbbell Renegade Row
+  - `874` — Ring Feet Elevated Row
+  - `876` — Ring Feet Elevated Bulgarian Row
+  - `877` — Ring Feet Elevated Archer Row
+  - `911` — Double Kettlebell Renegade Row
+  - `982` — Barbell Feet Elevated Inverted Row
+  - `1000` — Alternating Single Arm Kettlebell Ballistic Row
+  - `1157` — Single Ring Rotational Row
+  - `1310` — Macebell Single Leg Offset Bent Over Row
+  - `1356` — Suspension Single Leg Standing Bent Knee Mid Row
+  - `1358` — Suspension Single Leg Standing Bent Knee Low Row
+  - `1359` — Single Arm Suspension Rotational Row
+  - `1379` — Suspension Rotational Row
+  - `1700` — Suspension Low Row
+  - `1706` — Suspension Mid Row
+  - `1759` — Cable V Grip Seated Low Row
+  - `1786` — Double Kettlebell Bent Over Row
+  - `1809` — Dumbbell Crush Grip Bent Over Row
+  - `1896` — Resistance Band Low Row
+  - `1906` — Resistance Band Mid Row
+  - `1909` — Single Arm Resistance Band Low Row
+  - `1910` — Single Arm Resistance Band Mid Row
+  - `1948` — Double Dumbbell Bent Over Row
+  - `1949` — EZ Bar Reverse Grip Bent Over Row
+  - `1963` — Single Arm Dumbbell Bent Over Row
+  - `1964` — Single Arm Dumbbell Knee Supported Row
+  - `2014` — Alternating Double Kettlebell Bent Over Row
+  - `2050` — Alternating Double Dumbbell Bent Over Row
+  - `2097` — Single Arm Kettlebell Knee Supported Row
+  - `2139` — Sandbag Bent Over Row
+  - `2497` — Single Arm Ring Feet Elevated Row
+  - `2554` — Single Arm Suspension Single Leg Standing Bent Knee Contralateral Low Row
+  - `2555` — Single Arm Suspension Single Leg Standing Bent Knee Ipsilateral Low Row
+  - `2578` — Double Kettlebell Feet Elevated Renegade Row
+  - `2768` — Double Dumbbell Feet Elevated Renegade Row
+  - `2899` — Double Kettlebell Seesaw Bent Over Row
+  - `2900` — Double Dumbbell Seesaw Bent Over Row
+  - `3084` — Sled Low Row
+
+### russian twist
+- Confidence: **high**
+- Reason: All Russian twist variations share the seated trunk-rotation pattern.
+- Members:
+  - `4` — Stability Ball Russian Twist
+  - `20` — Slam Ball Russian Twist
+  - `46` — Medicine Ball Russian Twist
+  - `355` — Landmine Feet Elevated Russian Twist
+  - `541` — Kettlebell Russian Twist
+  - `591` — Battle Rope Russian Twist
+  - `593` — Slam Ball Feet Elevated Russian Twist
+  - `594` — Medicine Ball Feet Elevated Russian Twist
+  - `601` — Battle Rope Feet Elevated Russian Twist
+  - `639` — Stability Ball Cable Russian Twist
+  - `733` — Kettlebell Feet Elevated Russian Twist
+  - `2084` — Plate Russian Twist
+  - `2085` — Plate Feet Elevated Russian Twist
+  - `2086` — Bodyweight Feet Elevated Russian Twist
+  - `2087` — Bodyweight Russian Twist
+  - `2088` — Landmine Russian Twist
+  - `2193` — Stability Ball Feet Elevated Russian Twist
+  - `2257` — Wall Ball Feet Elevated Russian Twist Lateral Toss
+  - `2258` — Wall Ball Russian Twist Lateral Toss
+  - `2351` — Wall Ball Feet Elevated Russian Twist
+  - `2352` — Wall Ball Russian Twist
+
+### shrug
+- Confidence: **high**
+- Reason: All shrug variants share scapular-elevation mechanics.
+- Members:
+  - `111` — Barbell Shrug
+  - `453` — Trap Bar Shrug
+  - `668` — Single Arm Landmine Shrug
+  - `1641` — Double Dumbbell Shrug
+  - `1789` — Double Kettlebell Shrug
+  - `2049` — Double Kettlebell Tall Kneeling Shrug
+  - `2113` — Double Dumbbell Tall Kneeling Shrug
+  - `2152` — Double Dumbbell Seated Shrug
+  - `2153` — Double Kettlebell Seated Shrug
+  - `2184` — Single Arm Dumbbell Shrug
+  - `2185` — Single Arm Dumbbell Tall Kneeling Shrug
+  - `2186` — Single Arm Dumbbell Seated Shrug
+  - `2187` — Single Arm Kettlebell Shrug
+  - `2196` — Single Arm Kettlebell Tall Kneeling Shrug
+  - `2197` — Single Arm Kettlebell Seated Shrug
+  - `2199` — Double Dumbbell Incline Bench Prone Shrug
+  - `2202` — Double Kettlebell Incline Bench Prone Shrug
+  - `2204` — Single Arm Dumbbell Incline Bench Prone Shrug
+  - `2205` — Single Arm Kettlebell Incline Bench Prone Shrug
+
+### sit-up
+- Confidence: **high**
+- Reason: All sit-up variations share the sit-up movement family.
+- Members:
+  - `68` — Bodyweight Sit Up
+  - `69` — Bodyweight Butterfly Sit Up
+  - `396` — Single Arm Dumbbell Turkish Sit Up
+  - `397` — Single Arm Landmine Turkish Sit Up
+  - `399` — Double Dumbbell Turkish Sit Up
+  - `560` — Single Arm Kettlebell Turkish Sit Up
+  - `561` — Double Kettlebell Turkish Sit Up
+  - `633` — Gravity Boots Inverted Sit Up
+  - `683` — Stability Ball Sit Up
+  - `912` — Barbell Turkish Sit Up
+  - `913` — Plate Turkish Sit Up
+  - `915` — Single Arm Barbell Turkish Sit Up
+  - `960` — Single Arm Kettlebell Bottoms Up Turkish Sit Up
+  - `963` — Double Kettlebell Bottoms Up Turkish Sit Up
+  - `2260` — Wall Ball Sit Up Toss
+  - `3200` — Single Arm Plate Turkish Sit Up
+
+### snatch
+- Confidence: **high**
+- Reason: All snatch variants share the Olympic lifting snatch pattern.
+- Members:
+  - `268` — Barbell Power Snatch
+  - `502` — Single Arm Dumbbell Power Snatch
+  - `503` — Alternating Single Arm Dumbbell Power Snatch
+  - `553` — Single Arm Kettlebell Snatch
+  - `600` — Double Kettlebell Snatch
+  - `723` — Alternating Single Arm Kettlebell Snatch
+  - `730` — Double Kettlebell Outside Half Snatch
+  - `750` — Single Arm Kettlebell Tactical Snatch
+  - `783` — Double Kettlebell Bottoms Up Snatch
+  - `784` — Alternating Single Arm Kettlebell Bottoms Up Snatch
+  - `801` — Single Arm Kettlebell Waiter Snatch
+  - `802` — Alternating Single Arm Kettlebell Waiter Snatch
+  - `806` — Single Arm Kettlebell Tactical Waiter Snatch
+  - `810` — Double Kettlebell Waiter Snatch
+  - `938` — Single Arm Kettlebell Half Kneeling Snatch
+  - `947` — Single Arm Kettlebell Dead Snatch
+  - `948` — Alternating Single Arm Kettlebell Dead Snatch
+  - `949` — Double Kettlebell Dead Half Snatch
+  - `1019` — Single Arm Kettlebell Rotational Half Snatch
+  - `1167` — Bulgarian Bag Snatch
+  - `1168` — Bulgarian Bag Alternating Rotational Snatch
+  - `1270` — Double Kettlebell Half Snatch
+  - `1271` — Alternating Single Arm Kettlebell Half Snatch
+  - `1272` — Single Arm Kettlebell Half Snatch
+  - `1437` — Barbell Snatch Balance
+  - `1762` — Barbell Hang Power Snatch
+  - `1802` — Single Arm Kettlebell Bottoms Up Snatch
+  - `2188` — Double Dumbbell Hang Snatch
+  - `2189` — Single Arm Dumbbell Hang Snatch
+  - `2190` — Alternating Single Arm Dumbbell Hang Snatch
+  - `2498` — Double Kettlebell Dead Snatch
+  - `2499` — Single Arm Kettlebell Dead Half Snatch
+  - `2500` — Alternating Single Arm Kettlebell Dead Half Snatch
+  - `2501` — Alternating Single Arm Kettlebell Start Stop Snatch
+  - `2502` — Single Arm Kettlebell Start Stop Snatch
+  - `2503` — Double Kettlebell Start Stop Snatch
+  - `2517` — Single Arm Landmine Split Snatch
+  - `2545` — Single Arm Kettlebell Half Kneeling Half Snatch
+  - `2547` — Double Kettlebell Outside Snatch
+  - `2548` — Single Arm Kettlebell Outside Half Snatch
+  - `2549` — Single Arm Kettlebell Outside Snatch
+  - `2822` — Single Arm Kettlebell Tactical Half Snatch
+  - `3036` — Double Kettlebell Start Stop Half Snatch
+  - `3037` — Alternating Single Arm Kettlebell Start Stop Half Snatch
+  - `3038` — Single Arm Kettlebell Start Stop Half Snatch
+  - `3102` — Single Arm Kettlebell Rotational Snatch
+
+### squat
+- Confidence: **high**
+- Reason: All squat variations share the squat movement family.
+- Members:
+  - `243` — Bodyweight Wall Slide Squat
+  - `244` — Stability Ball Wall Slide Squat
+  - `245` — Suspension Squat
+  - `247` — Bodyweight Squat to Bench
+  - `248` — Bodyweight Squat
+  - `251` — Dumbbell Goblet Squat
+  - `259` — Barbell Box Back Squat
+  - `261` — Barbell Front Rack Squat
+  - `264` — Barbell High Bar Back Squat
+  - `265` — Barbell Low Bar Back Squat
+  - `274` — Barbell Sumo Back Squat
+  - `275` — Bodyweight Pistol Squat
+  - `276` — Bodyweight Skater Squat
+  - `286` — Bodyweight Face the Wall Squat
+  - `297` — Suspension Pistol Squat
+  - `298` — Suspension Skater Squat
+  - `306` — Single Arm Dumbbell Front Rack Squat
+  - `313` — Superband Assisted Pistol Squat
+  - `315` — Double Dumbbell Front Rack Squat
+  - `318` — Bodyweight Box Pistol Squat
+  - `319` — Barbell Overhead Squat
+  - `321` — Landmine Goblet Squat
+  - `326` — Bodyweight Dragon Squat
+  - `334` — Single Arm Landmine Hack Squat
+  - `349` — Landmine Zercher Skater Squat
+  - `362` — Barbell Back Rack Alternating Cossack Squat
+  - `363` — Barbell Front Rack Alternating Cossack Squat
+  - `365` — Dumbbell Goblet Alternating Cossack Squat
+  - `366` — Bodyweight Alternating Cossack Squat
+  - `398` — Double Kettlebell Front Rack Cyclist Squat
+  - `400` — Single Arm Kettlebell Front Rack Cyclist Squat
+  - `401` — Single Arm Kettlebell Overhead Cyclist Squat
+  - `402` — Double Dumbbell Front Rack Alternating Cossack Squat
+  - `403` — Kettlebell Horn Grip Cyclist Squat
+  - `404` — Kettlebell Bottoms Up Horn Grip Cyclist Squat
+  - `405` — Single Arm Kettlebell Bottoms Up Front Rack Cyclist Squat
+  - `406` — Double Kettlebell Overhead Cyclist Squat
+  - `407` — Double Kettlebell Bottoms Up Overhead Cyclist Squat
+  - `408` — Double Kettlebell Bottoms Up Front Rack Cyclist Squat
+  - `409` — Single Arm Kettlebell Bottoms Up Overhead Cyclist Squat
+  - `432` — Landmine Goblet Alternating Cossack Squat
+  - `433` — Landmine Low Hold Alternating Cossack Squat
+  - `507` — Double Kettlebell Suitcase Cyclist Squat
+  - `508` — Single Arm Kettlebell Suitcase Cyclist Squat
+  - `517` — Double Kettlebell Front Rack Box Pistol Squat
+  - `556` — Kettlebell Goblet Squat
+  - `557` — Single Arm Kettlebell Overhead Squat
+  - `558` — Double Kettlebell Front Rack Alternating Cossack Squat
+  - `563` — Double Kettlebell Bottoms Up Front Rack Alternating Cossack Squat
+  - `565` — Double Kettlebell Front Rack Squat
+  - `566` — Single Arm Kettlebell Front Rack Squat
+  - `569` — Double Kettlebell Bottoms Up Overhead Alternating Cossack Squat
+  - `580` — Single Arm Kettlebell Bottoms Up Overhead Squat
+  - `614` — Bodyweight Hand Assisted Skater Squat
+  - `631` — Double Kettlebell Bottoms Up Front Rack Squat
+  - `632` — Barbell Back Rack Cyclist Squat
+  - `650` — Barbell Zercher Squat
+  - `699` — Barbell Overhead Cyclist Squat
+  - `700` — Barbell Front Rack Cyclist Squat
+  - `708` — Barbell Low Bar Cyclist Squat
+  - `711` — Double Kettlebell Overhead Squat
+  - `735` — Double Kettlebell Front Rack Skater Squat
+  - `736` — Kettlebell Horn Grip Skater Squat
+  - `737` — Double Kettlebell Front Rack Pistol Squat
+  - `760` — Double Kettlebell Bottoms Up Overhead Squat
+  - `803` — Barbell Overhead Pistol Squat
+  - `830` — Single Arm Barbell Overhead Toe Balance Squat
+  - `831` — Barbell Overhead Toe Balance Squat
+  - `838` — Alternating Single Arm Kettlebell Around the World High Catch to Squat
+  - `839` — Double Kettlebell Overhead Alternating Cossack Squat
+  - `840` — Double Kettlebell Front Rack Cossack Squat
+  - `841` — Double Kettlebell Front Rack Low Switch Cossack Squat
+  - `848` — Double Kettlebell Overhead Pistol Squat
+  - `849` — Double Kettlebell Bottoms Up Front Rack Pistol Squat
+  - `850` — Double Kettlebell Bottoms Up Overhead Pistol Squat
+  - `886` — Single Arm Suspension Contralateral Pistol Squat
+  - `941` — Kettlebell Bottoms Up Horn Grip Toe Balance Squat
+  - `971` — Double Kettlebell Bottoms Up Front Rack Low Switch Cossack Squat
+  - `977` — Bodyweight Foot Elevated Cossack Squat
+  - `978` — Barbell Overhead Foot Elevated Cossack Squat
+  - `980` — Barbell Back Rack Foot Elevated Cossack Squat
+  - `981` — Barbell Front Rack Foot Elevated Cossack Squat
+  - `983` — Barbell Overhead Low Switch Cossack Squat
+  - `996` — Suspension Alternating Cossack Squat
+  - `1004` — Suspension Cyclist Squat
+  - `1006` — Single Arm Suspension Contralateral Skater Squat
+  - `1011` — Bodyweight Cyclist Squat
+  - `1026` — Single Arm Suspension Cyclist Squat
+  - `1028` — Barbell Low Bar Pause Back Squat
+  - `1029` — Barbell Front Rack Pause Squat
+  - `1030` — Barbell High Bar Pause Back Squat
+  - `1031` — Barbell Overhead Pause Squat
+  - `1036` — Dumbbell Goblet Cyclist Squat
+  - `1039` — Barbell Overhead Alternating Cossack Squat
+  - `1044` — Double Kettlebell Bottoms Up Front Rack Cossack Squat
+  - `1060` — Macebell Barbarian Squat
+  - `1061` — Single Arm Macebell Barbarian Squat
+  - `1110` — Clubbell Barbarian Squat
+  - `1113` — Double Clubbell Barbarian Squat
+  - `1129` — Single Arm Clubbell Barbarian Squat
+  - `1131` — Clubbell Order Cyclist Squat
+  - `1136` — Clubbell Order Squat
+  - `1138` — Single Arm Clubbell Order Squat
+  - `1139` — Double Clubbell Order Squat
+  - `1165` — Bulgarian Bag Alternating Spin to Side Swing Squat
+  - `1169` — Bulgarian Bag Alternating Side Swing Squat
+  - `1172` — Bulgarian Bag Front Rack Squat
+  - `1173` — Bulgarian Bag Back Rack Squat
+  - `1174` — Bulgarian Bag Swing Squat
+  - `1180` — Double Clubbell Order Cyclist Squat
+  - `1181` — Single Arm Clubbell Order Cyclist Squat
+  - `1185` — Dumbbell Goblet Low Switch Cossack Squat
+  - `1193` — Double Dumbbell Front Rack Cossack Squat
+  - `1194` — Double Dumbbell Overhead Alternating Cossack Squat
+  - `1195` — Double Dumbbell Overhead Cossack Squat
+  - `1196` — Double Dumbbell Low Hold Alternating Cossack Squat
+  - `1197` — Double Dumbbell Low Hold Cossack Squat
+  - `1200` — Suspension Low Switch Cossack Squat
+  - `1201` — Suspension Cossack Squat
+  - `1202` — Single Arm Suspension Alternating Cossack Squat
+  - `1203` — Single Arm Suspension Contralateral Cossack Squat
+  - `1204` — Single Arm Suspension Low Switch Cossack Squat
+  - `1205` — Suspension Foot Elevated Cossack Squat
+  - `1206` — Single Arm Suspension Foot Elevated Contralateral Cossack Squat
+  - `1207` — Barbell Overhead Cossack Squat
+  - `1208` — Barbell Front Rack Low Switch Cossack Squat
+  - `1209` — Barbell Back Rack Low Switch Cossack Squat
+  - `1210` — Barbell Back Rack Cossack Squat
+  - `1211` — Barbell Front Rack Cossack Squat
+  - `1212` — Landmine Goblet Cossack Squat
+  - `1213` — Landmine Goblet Low Switch Cossack Squat
+  - `1214` — Landmine Goblet Foot Elevated Cossack Squat
+  - `1215` — Landmine Low Hold Cossack Squat
+  - `1216` — Landmine Low Hold Low Switch Cossack Squat
+  - `1217` — Landmine Low Hold Foot Elevated Cossack Squat
+  - `1218` — Dumbbell Goblet Cossack Squat
+  - `1219` — Single Arm Dumbbell Front Rack Contralateral Cossack Squat
+  - `1220` — Double Dumbbell Overhead Low Switch Cossack Squat
+  - `1221` — Double Dumbbell Overhead Foot Elevated Cossack Squat
+  - `1222` — Double Dumbbell Front Rack Low Switch Cossack Squat
+  - `1223` — Double Dumbbell Front Rack Foot Elevated Cossack Squat
+  - `1224` — Single Arm Dumbbell Front Rack Alternating Cossack Squat
+  - `1225` — Single Arm Dumbbell Front Rack Low Switch Cossack Squat
+  - `1226` — Dumbbell Low Hold Cossack Squat
+  - `1227` — Dumbbell Low Hold Alternating Cossack Squat
+  - `1228` — Double Dumbbell Low Hold Low Switch Cossack Squat
+  - `1229` — Double Dumbbell Low Hold Foot Elevated Cossack Squat
+  - `1230` — Dumbbell Low Hold Low Switch Cossack Squat
+  - `1231` — Dumbbell Low Hold Foot Elevated Cossack Squat
+  - `1232` — Single Arm Dumbbell Overhead Contralateral Cossack Squat
+  - `1233` — Single Arm Dumbbell Overhead Ipsilateral Cossack Squat
+  - `1237` — Clubbell Order Alternating Cossack Squat
+  - `1238` — Clubbell Order Cossack Squat
+  - `1239` — Clubbell Order Low Switch Cossack Squat
+  - `1240` — Clubbell Order Foot Elevated Cossack Squat
+  - `1241` — Double Clubbell Order Alternating Cossack Squat
+  - `1242` — Double Clubbell Order Cossack Squat
+  - `1243` — Double Clubbell Order Low Switch Cossack Squat
+  - `1244` — Double Clubbell Order Foot Elevated Cossack Squat
+  - `1245` — Single Arm Clubbell Order Contralateral Cossack Squat
+  - `1246` — Single Arm Clubbell Order Alternating Cossack Squat
+  - `1247` — Single Arm Clubbell Order Low Switch Cossack Squat
+  - `1248` — Single Arm Clubbell Order Foot Elevated Contralateral Cossack Squat
+  - `1274` — Double Kettlebell Overhead Cossack Squat
+  - `1275` — Heavy Sandbag Bear Hug Squat
+  - `1276` — Heavy Sandbag Shoulder Squat
+  - `1290` — Bodyweight Hand Assisted Sissy Squat
+  - `1291` — Bodyweight Sissy Squat
+  - `1293` — Superband Sissy Squat
+  - `1299` — Kettlebell Goblet Horse Stance Squat
+  - `1313` — Single Arm Suspension Ipsilateral Pistol Squat
+  - `1315` — Double Kettlebell Bottoms Up Overhead Cossack Squat
+  - `1317` — Double Kettlebell Low Hold Cossack Squat
+  - `1318` — Double Kettlebell Low Hold Alternating Cossack Squat
+  - `1319` — Kettlebell Goblet Alternating Cossack Squat
+  - `1327` — Single Arm Kettlebell Front Rack Alternating Cossack Squat
+  - `1329` — Kettlebell Goblet Foot Elevated Cossack Squat
+  - `1337` — Single Arm Kettlebell Bottoms Up Overhead Alternating Cossack Squat
+  - `1338` — Kettlebell Goblet Low Switch Cossack Squat
+  - `1339` — Kettlebell Low Hold Cossack Squat
+  - `1340` — Kettlebell Low Hold Alternating Cossack Squat
+  - `1341` — Single Arm Kettlebell Front Rack Ipsilateral Cossack Squat
+  - `1407` — Macebell Order Cossack Squat
+  - `1408` — Macebell Order Alternating Cossack Squat
+  - `1409` — Macebell Order Low Switch Cossack Squat
+  - `1410` — Macebell Order Foot Elevated Cossack Squat
+  - `1435` — Single Arm Kettlebell Bottoms Up Front Rack Squat
+  - `1456` — Single Arm Kettlebell Front Rack Contralateral Pistol Squat
+  - `1457` — Single Arm Kettlebell Front Rack Ipsilateral Pistol Squat
+  - `1458` — Single Arm Kettlebell Bottoms Up Front Rack Contralateral Pistol Squat
+  - `1459` — Single Arm Kettlebell Bottoms Up Front Rack Ipsilateral Pistol Squat
+  - `1460` — Kettlebell Horn Grip Pistol Squat
+  - `1461` — Single Arm Kettlebell Overhead Contralateral Pistol Squat
+  - `1462` — Single Arm Kettlebell Overhead Ipsilateral Pistol Squat
+  - `1463` — Single Arm Kettlebell Bottoms Up Overhead Contralateral Pistol Squat
+  - `1464` — Single Arm Kettlebell Bottoms Up Overhead Ipsilateral Pistol Squat
+  - `1522` — Double Dumbbell Front Rack Cyclist Squat
+  - `1523` — Double Dumbbell Overhead Cyclist Squat
+  - `1524` — Single Arm Dumbbell Front Rack Cyclist Squat
+  - `1525` — Single Arm Dumbbell Overhead Cyclist Squat
+  - `1529` — Macebell Order Cyclist Squat
+  - `1530` — Double Dumbbell Overhead Squat
+  - `1531` — Single Arm Dumbbell Overhead Squat
+  - `1532` — Macebell Order Squat
+  - `1593` — Single Arm Macebell Order Contralateral Cossack Squat
+  - `1594` — Single Arm Macebell Order Low Switch Cossack Squat
+  - `1595` — Single Arm Macebell Order Alternating Cossack Squat
+  - `1596` — Single Arm Macebell Order Foot Elevated Contralateral Cossack Squat
+  - `1602` — Bodyweight Cossack Squat
+  - `1754` — Single Arm Kettlebell Front Rack Low Switch Cossack Squat
+  - `1755` — Single Arm Kettlebell Front Rack Foot Elevated Contralateral Cossack Squat
+  - `1776` — Clubbell Shoulder Park Squat
+  - `1777` — Single Arm Clubbell Shoulder Park Squat
+  - `1778` — Clubbell Swing to Alternating Shoulder Park Squat
+  - `1785` — Barbell Squat Jerk
+  - `1904` — Barbell Zercher Cyclist Squat
+  - `1929` — Single Arm Kettlebell Front Rack Contralateral Cossack Squat
+  - `1931` — Single Arm Kettlebell Overhead Contralateral Cossack Squat
+  - `1950` — Single Arm Kettlebell Overhead Ipsilateral Cossack Squat
+  - `1951` — Single Arm Kettlebell Bottoms Up Overhead Contralateral Cossack Squat
+  - `1952` — Single Arm Kettlebell Bottoms Up Overhead Ipsilateral Cossack Squat
+  - `1953` — Single Arm Kettlebell Bottoms Up Front Rack Contralateral Cossack Squat
+  - `1954` — Single Arm Kettlebell Bottoms Up Front Rack Ipsilateral Cossack Squat
+  - `1955` — Single Arm Kettlebell Front Rack Foot Elevated Ipsilateral Cossack Squat
+  - `1956` — Single Arm Kettlebell Bottoms Up Front Rack Foot Elevated Contralateral Cossack Squat
+  - `1957` — Single Arm Kettlebell Bottoms Up Front Rack Foot Elevated Ipsilateral Cossack Squat
+  - `1958` — Single Arm Kettlebell Bottoms Up Overhead Foot Elevated Contralateral Cossack Squat
+  - `1959` — Single Arm Kettlebell Bottoms Up Overhead Foot Elevated Ipsilateral Cossack Squat
+  - `1960` — Single Arm Kettlebell Overhead Foot Elevated Contralateral Cossack Squat
+  - `1961` — Single Arm Kettlebell Overhead Foot Elevated Ipsilateral Cossack Squat
+  - `1962` — Double Kettlebell Bottoms Up Front Rack Foot Elevated Cossack Squat
+  - `1965` — Double Kettlebell Bottoms Up Overhead Low Switch Cossack Squat
+  - `1966` — Double Kettlebell Bottoms Up Overhead Foot Elevated Cossack Squat
+  - `1967` — Double Kettlebell Front Rack Foot Elevated Cossack Squat
+  - `1968` — Double Kettlebell Overhead Low Switch Cossack Squat
+  - `1969` — Double Kettlebell Overhead Foot Elevated Cossack Squat
+  - `1971` — Single Arm Kettlebell Bottoms Up Front Rack Alternating Cossack Squat
+  - `1973` — Single Arm Kettlebell Bottoms Up Front Rack Low Switch Cossack Squat
+  - `1974` — Single Arm Kettlebell Overhead Alternating Cossack Squat
+  - `1975` — Single Arm Kettlebell Overhead Low Switch Cossack Squat
+  - `1989` — Single Arm Kettlebell Bottoms Up Overhead Low Switch Cossack Squat
+  - `1991` — Kettlebell Goblet Alternating Pistol Squat
+  - `1992` — Kettlebell Goblet Pistol Squat
+  - `1993` — Kettlebell Horn Grip Alternating Pistol Squat
+  - `2011` — Single Arm Dumbbell Front Rack Ipsilateral Cossack Squat
+  - `2012` — Single Arm Dumbbell Overhead Alternating Cossack Squat
+  - `2020` — Single Arm Dumbbell Overhead Low Switch Cossack Squat
+  - `2021` — Dumbbell Goblet Foot Elevated Cossack Squat
+  - `2022` — Single Arm Clubbell Order Ipsilateral Cossack Squat
+  - `2023` — Single Arm Clubbell Order Foot Elevated Ipsilateral Cossack Squat
+  - `2024` — Single Arm Macebell Order Ipsilateral Cossack Squat
+  - `2025` — Single Arm Macebell Order Foot Elevated Ipsilateral Cossack Squat
+  - `2026` — Single Arm Dummbell Front Rack Foot Elevated Contralateral Cossack Squat
+  - `2027` — Single Arm Dumbbell Front Rack Foot Elevated Ipsilateral Cossack Squat
+  - `2051` — Battle Rope Alternating Cossack Squat Alternating Wave
+  - `2052` — Bodyweight Low Switch Cossack Squat
+  - `2053` — Barbell Zercher Alternating Cossack Squat
+  - `2054` — Barbell Zercher Cossack Squat
+  - `2055` — Barbell Zercher Low Switch Cossack Squat
+  - `2056` — Barbell Zercher Foot Elevated Cossack Squat
+  - `2057` — Barbell Zombie Squat
+  - `2059` — Heavy Sandbag Bear Hug Cossack Squat
+  - `2060` — Heavy Sandbag Bear Hug Alternating Cossack Squat
+  - `2061` — Heavy Sandbag Shoulder Contralateral Cossack Squat
+  - `2062` — Heavy Sandbag Shoulder Alternating Cossack Squat
+  - `2063` — Heavy Sandbag Shoulder Ipsilateral Cossack Squat
+  - `2064` — Barbell Zombie Cyclist Squat
+  - `2065` — Single Arm Suspension Foot Elevated Ipsilateral Cossack Squat
+  - `2066` — Single Arm Suspension Ipsilateral Cossack Squat
+  - `2067` — Battle Rope Low Switch Cossack Squat Alternating Wave
+  - `2068` — Plate Overhead Cossack Squat
+  - `2069` — Plate Overhead Alternating Cossack Squat
+  - `2070` — Plate Overhead Low Switch Cossack Squat
+  - `2071` — Plate Overhead Foot Elevated Cossack Squat
+  - `2072` — Bulgarian Bag Back Rack Cossack Squat
+  - `2073` — Bulgarian Bag Back Rack Alternating Cossack Squat
+  - `2074` — Bulgarian Bag Back Rack Low Switch Cossack Squat
+  - `2075` — Bulgarian Bag Back Rack Foot Elevated Cossack Squat
+  - `2076` — Sandbag Front Rack Cossack Squat
+  - `2077` — Sandbag Front Rack Alternating Cossack Squat
+  - `2078` — Sandbag Front Rack Low Switch Cossack Squat
+  - `2079` — Sandbag Front Rack Foot Elevated Cossack Squat
+  - `2089` — Bodyweight Alternating Hawaiian Squat
+  - `2090` — Bodyweight Hawaiian Squat
+  - `2091` — Suspension Hawaiian Squat
+  - `2092` — Bodyweight Hand Assisted Hawaiian Squat
+  - `2099` — Single Arm Dummbell Overhead Foot Elevated Contralateral Cossack Squat
+  - `2100` — Single Arm Dummbell Overhead Foot Elevated Ipsilateral Cossack Squat
+  - `2102` — Double Dumbbell Suitcase Cyclist Squat
+  - `2103` — Single Arm Dumbbell Suitcase Cyclist Squat
+  - `2106` — Single Arm Macebell Order Cyclist Squat
+  - `2107` — Plate Overhead Cyclist Squat
+  - `2108` — Bulgarian Bag Back Rack Cyclist Squat
+  - `2109` — Sandbag Front Rack Cyclist Squat
+  - `2110` — Heavy Sandbag Bear Hug Cyclist Squat
+  - `2111` — Heavy Sandbag Shoulder Cyclist Squat
+  - `2112` — Landmine Goblet Cyclist Squat
+  - `2115` — Dumbbell Goblet Pistol Squat
+  - `2116` — Dumbbell Goblet Alternating Pistol Squat
+  - `2118` — Bodyweight Alternating Pistol Squat
+  - `2119` — Barbell Zombie Pistol Squat
+  - `2120` — Barbell Front Rack Pistol Squat
+  - `2121` — Barbell Back Rack Pistol Squat
+  - `2122` — Barbell Zercher Pistol Squat
+  - `2123` — Dumbbell Crush Grip Front Rack Squat
+  - `2126` — Single Arm Macebell Order Squat
+  - `2127` — Sandbag Front Rack Squat
+  - `2128` — Sandbag Back Rack Squat
+  - `2129` — Sandbag Back Rack Alternating Cossack Squat
+  - `2130` — Sandbag Back Rack Cossack Squat
+  - `2131` — Sandbag Back Rack Low Switch Cossack Squat
+  - `2132` — Sandbag Back Rack Foot Elevated Cossack Squat
+  - `2136` — Single Arm Suspension Ipsilateral Skater Squat
+  - `2203` — Suspension Sissy Squat
+  - `2210` — Bodyweight Hand Assisted Pistol Squat
+  - `2444` — Kettlebell Goblet Cyclist Squat
+  - `2659` — Suspension Alternating Hawaiian Squat
+  - `2767` — Heavy Sandbag Bear Hug Kang Squat
+  - `2918` — Kettlebell Low Hold Foot Elevated Cossack Squat
+  - `2936` — Kettlebell Goblet Cossack Squat
+  - `2937` — Kettlebell Horn Grip Alternating Cossack Squat
+  - `2938` — Kettlebell Horn Grip Foot Elevated Cossack Squat
+  - `2939` — Kettlebell Horn Grip Low Switch Cossack Squat
+  - `2940` — Kettlebell Horn Grip Cossack Squat
+  - `2941` — Kettlebell Horn Grip Squat
+  - `3089` — Bodyweight Toe Balance Squat
+  - `3112` — Bodyweight Shrimp Squat
+  - `3113` — Bodyweight Hand Assisted Shrimp Squat
+
+### step-up
+- Confidence: **high**
+- Reason: All step-up variations share unilateral knee/hip extension mechanics.
+- Members:
+  - `279` — Double Dumbbell Suitcase Step Up
+  - `285` — Double Dumbbell Front Rack Alternating Step Up
+  - `509` — Double Kettlebell Front Rack Step Up
+  - `525` — Double Kettlebell Suitcase Step Up
+  - `526` — Single Arm Kettlebell Suitcase Contralateral Step Up
+  - `527` — Single Arm Kettlebell Suitcase Ipsilateral Step Up
+  - `528` — Single Arm Kettlebell Front Rack Contralateral Step Up
+  - `529` — Single Arm Kettlebell Front Rack Ipsilateral Step Up
+  - `530` — Double Kettlebell Overhead Step Up
+  - `531` — Single Arm Kettlebell Overhead Contralateral Step Up
+  - `532` — Single Arm Kettlebell Overhead Ipsilateral Step Up
+  - `533` — Double Kettlebell Bottoms Up Front Rack Step Up
+  - `534` — Single Arm Kettlebell Bottoms Up Front Rack Contralateral Step Up
+  - `535` — Single Arm Kettlebell Bottoms Up Front Rack Ipsilateral Step Up
+  - `536` — Double Kettlebell Bottoms Up Overhead Step Up
+  - `537` — Single Arm Kettlebell Bottoms Up Overhead Contralateral Step Up
+  - `538` — Single Arm Kettlebell Bottoms Up Overhead Ipsilateral Step Up
+  - `636` — Barbell Back Rack Step Up
+  - `637` — Barbell Front Rack Step Up
+  - `1330` — Double Dumbbell Overhead Alternating Step Up
+  - `1331` — Single Arm Dumbbell Overhead Contralateral Step Up
+  - `1332` — Barbell Overhead Alternating Step Up
+  - `1333` — Barbell Overhead Step Up
+  - `1334` — Single Arm Dumbbell Suitcase Contralateral Step Up
+  - `1335` — Single Arm Dumbbell Suitcase Ipsilateral Step Up
+  - `1336` — Single Arm Dumbbell Overhead Ipsilateral Step Up
+  - `1348` — Double Clubbell Order Step Up
+  - `1349` — Double Clubbell Order Alternating Step Up
+  - `1350` — Single Arm Clubbell Order Contralateral Step Up
+  - `1351` — Single Arm Clubbell Order Ipsilateral Step Up
+  - `1405` — Bodyweight Alternating Step Up
+  - `1406` — Bodyweight Step Up
+  - `1581` — Clubbell Order Step Up
+  - `1582` — Clubbell Order Alternating Step Up
+  - `1605` — Barbell Back Rack Alternating Step Up
+  - `1606` — Barbell Front Rack Alternating Step Up
+  - `1663` — Tire Step Up
+  - `1664` — Tire Alternating Step Up
+  - `1757` — Double Dumbbell Suitcase Alternating Step Up
+  - `1758` — Double Dumbbell Front Rack Step Up
+  - `2638` — Double Dumbbell Overhead Step Up
+  - `2639` — Single Arm Dumbbell Front Rack Contralateral Step Up
+  - `2640` — Single Arm Dumbbell Front Rack Ipsilateral Step Up
+  - `2641` — Single Arm Macebell Order Contralateral Step Up
+  - `2642` — Single Arm Macebell Order Ipsilateral Step Up
+  - `2643` — Macebell Order Step Up
+  - `2644` — Macebell Order Alternating Step Up
+  - `2645` — Barbell Zercher Step Up
+  - `2646` — Barbell Zercher Alternating Step Up
+  - `2647` — Bulgarian Bag Back Rack Step Up
+  - `2648` — Bulgarian Bag Back Rack Alternating Step Up
+  - `2649` — Sandbag Back Rack Step Up
+  - `2650` — Sandbag Back Rack Alternating Step Up
+  - `2651` — Sandbag Front Rack Step Up
+  - `2652` — Sandbag Front Rack Alternating Step Up
+  - `2653` — Plate Overhead Step Up
+  - `2654` — Plate Overhead Alternating Step Up
+  - `2655` — Double Kettlebell Front Rack Alternating Step Up
+  - `2656` — Double Kettlebell Bottoms Up Front Rack Alternating Step Up
+  - `2657` — Double Kettlebell Overhead Alternating Step Up
+  - `2658` — Double Kettlebell Bottoms Up Overhead Alternating Step Up
+  - `2660` — Double Kettlebell Suitcase Alternating Step Up
+  - `2661` — Kettlebell Goblet Step Up
+  - `2662` — Kettlebell Goblet Alternating Step Up
+  - `2663` — Dumbbell Goblet Step Up
+  - `2664` — Dumbbell Goblet Alternating Step Up
+  - `2665` — Tire Russian Step Up
+  - `2666` — Tire Alternating Russian Step Up
+  - `2669` — Kettlebell Horn Grip Step Up
+  - `2670` — Kettlebell Horn Grip Alternating Step Up
+  - `2677` — Double Dumbbell Suitcase Russian Step Up
+  - `2678` — Double Dumbbell Front Rack Alternating Russian Step Up
+  - `2679` — Double Kettlebell Front Rack Russian Step Up
+  - `2680` — Double Kettlebell Suitcase Russian Step Up
+  - `2681` — Single Arm Kettlebell Suitcase Contralateral Russian Step Up
+  - `2682` — Single Arm Kettlebell Suitcase Ipsilateral Russian Step Up
+  - `2683` — Single Arm Kettlebell Front Rack Contralateral Russian Step Up
+  - `2684` — Single Arm Kettlebell Front Rack Ipsilateral Russian Step Up
+  - `2685` — Double Kettlebell Overhead Russian Step Up
+  - `2686` — Single Arm Kettlebell Overhead Contralateral Russian Step Up
+  - `2687` — Single Arm Kettlebell Overhead Ipsilateral Russian Step Up
+  - `2688` — Double Kettlebell Bottoms Up Front Rack Russian Step Up
+  - `2689` — Single Arm Kettlebell Bottoms Up Front Rack Contralateral Russian Step Up
+  - `2690` — Single Arm Kettlebell Bottoms Up Front Rack Ipsilateral Russian Step Up
+  - `2691` — Double Kettlebell Bottoms Up Overhead Russian Step Up
+  - `2692` — Single Arm Kettlebell Bottoms Up Overhead Contralateral Russian Step Up
+  - `2693` — Single Arm Kettlebell Bottoms Up Overhead Ipsilateral Russian Step Up
+  - `2694` — Barbell Back Rack Russian Step Up
+  - `2695` — Barbell Front Rack Russian Step Up
+  - `2696` — Double Dumbbell Overhead Alternating Russian Step Up
+  - `2697` — Single Arm Dumbbell Overhead Contralateral Russian Step Up
+  - `2698` — Barbell Overhead Alternating Russian Step Up
+  - `2699` — Barbell Overhead Russian Step Up
+  - `2700` — Single Arm Dumbbell Suitcase Contralateral Russian Step Up
+  - `2701` — Single Arm Dumbbell Suitcase Ipsilateral Russian Step Up
+  - `2702` — Single Arm Dumbbell Overhead Ipsilateral Russian Step Up
+  - `2703` — Double Clubbell Order Russian Step Up
+  - `2704` — Double Clubbell Order Alternating Russian Step Up
+  - `2705` — Single Arm Clubbell Order Contralateral Russian Step Up
+  - `2706` — Single Arm Clubbell Order Ipsilateral Russian Step Up
+  - `2707` — Bodyweight Alternating Russian Step Up
+  - `2708` — Bodyweight Russian Step Up
+  - `2709` — Clubbell Order Russian Step Up
+  - `2710` — Clubbell Order Alternating Russian Step Up
+  - `2711` — Barbell Back Rack Alternating Russian Step Up
+  - `2712` — Barbell Front Rack Alternating Russian Step Up
+  - `2713` — Double Dumbbell Suitcase Alternating Russian Step Up
+  - `2714` — Double Dumbbell Front Rack Russian Step Up
+  - `2715` — Double Dumbbell Overhead Russian Step Up
+  - `2716` — Single Arm Dumbbell Front Rack Contralateral Russian Step Up
+  - `2717` — Single Arm Dumbbell Front Rack Ipsilateral Russian Step Up
+  - `2718` — Single Arm Macebell Order Contralateral Russian Step Up
+  - `2719` — Single Arm Macebell Order Ipsilateral Russian Step Up
+  - `2720` — Macebell Order Russian Step Up
+  - `2721` — Macebell Order Alternating Russian Step Up
+  - `2722` — Barbell Zercher Russian Step Up
+  - `2723` — Barbell Zercher Alternating Russian Step Up
+  - `2724` — Bulgarian Bag Back Rack Russian Step Up
+  - `2725` — Bulgarian Bag Back Rack Alternating Russian Step Up
+  - `2726` — Sandbag Back Rack Russian Step Up
+  - `2727` — Sandbag Back Rack Alternating Russian Step Up
+  - `2728` — Sandbag Front Rack Russian Step Up
+  - `2729` — Sandbag Front Rack Alternating Russian Step Up
+  - `2730` — Plate Overhead Russian Step Up
+  - `2731` — Plate Overhead Alternating Russian Step Up
+  - `2732` — Double Kettlebell Front Rack Alternating Russian Step Up
+  - `2733` — Double Kettlebell Bottoms Up Front Rack Alternating Russian Step Up
+  - `2734` — Double Kettlebell Overhead Alternating Russian Step Up
+  - `2735` — Double Kettlebell Bottoms Up Overhead Alternating Russian Step Up
+  - `2736` — Double Kettlebell Suitcase Alternating Russian Step Up
+  - `2737` — Kettlebell Goblet Russian Step Up
+  - `2738` — Kettlebell Goblet Alternating Russian Step Up
+  - `2739` — Dumbbell Goblet Russian Step Up
+  - `2740` — Dumbbell Goblet Alternating Russian Step Up
+  - `2741` — Kettlebell Horn Grip Russian Step Up
+  - `2742` — Kettlebell Horn Grip Alternating Russian Step Up
+  - `2744` — Heavy Sandbag Bear Hug Step Up
+  - `2745` — Heavy Sandbag Bear Hug Alternating Step Up
+  - `2746` — Heavy Sandbag Bear Hug Russian Step Up
+  - `2747` — Heavy Sandbag Bear Hug Alternating Russian Step Up
+
+### stir the pot
+- Confidence: **high**
+- Reason: The canonical movement phrase is stir the pot.
+- Members:
+  - `17` — Stability Ball Stir the Pot
+  - `3188` — Stability Ball Kneeling Stir the Pot
+
+### suitcase carry
+- Confidence: **high**
+- Reason: Suitcase carry variants share unilateral loaded-carry mechanics.
+- Members:
+  - `187` — Double Dumbbell Suitcase Carry
+  - `973` — Single Arm Dumbbell Suitcase Carry
+  - `1042` — Double Kettlebell Suitcase Carry
+  - `1043` — Single Arm Kettlebell Suitcase Carry
+  - `1672` — Single Arm Barbell Suitcase Carry
+  - `1886` — Trap Bar Suitcase Carry
+
+### thruster
+- Confidence: **high**
+- Reason: Thruster variants combine a squat and press and are a distinct family.
+- Members:
+  - `125` — Barbell Thruster
+  - `134` — Double Dumbbell Thruster
+  - `135` — Single Arm Dumbbell Thruster
+  - `351` — Landmine Thruster
+  - `356` — Single Arm Landmine Thruster
+  - `419` — Single Arm Kettlebell Cyclist Thruster
+  - `420` — Double Kettlebell Cyclist Thruster
+  - `421` — Alternating Double Kettlebell Cyclist Thruster
+  - `422` — Single Arm Kettlebell Bottoms Up Cyclist Thruster
+  - `423` — Double Kettlebell Bottoms Up Cyclist Thruster
+  - `424` — Alternating Double Kettlebell Bottoms Up Cyclist Thruster
+  - `665` — Double Kettlebell Thruster
+  - `703` — Barbell Cyclist Thruster
+  - `705` — Alternating Single Arm Landmine Thruster
+  - `706` — Single Arm Dumbbell Cyclist Thruster
+  - `707` — Alternating Single Arm Landmine Cyclist Thruster
+  - `747` — Single Arm Kettlebell Thruster
+  - `748` — Alternating Double Kettlebell Thruster
+  - `761` — Double Kettlebell Bottoms Up Thruster
+  - `822` — Single Arm Kettlebell Bottoms Up Thruster
+  - `823` — Alternating Double Kettlebell Bottoms Up Thruster
+  - `970` — Single Arm Kettlebell Rotational Thruster
+  - `1048` — Alternating Single Arm Kettlebell Thruster
+  - `1988` — Double Dumbbell Cyclist Thruster
+  - `1990` — Alternating Double Dumbbell Cyclist Thruster
+  - `2038` — Alternating Double Dumbbell Thruster
+  - `2098` — Macebell Offset Thruster
+  - `2814` — Landmine Cyclist Thruster
+  - `2815` — Single Arm Landmine Cyclist Thruster
+  - `3149` — Bulgarian Bag Thruster
+  - `3150` — Sandbag Thruster
+
+### triceps extension
+- Confidence: **high**
+- Reason: Triceps-extension and skull-crusher variants share elbow-extension mechanics.
+- Members:
+  - `123` — EZ Bar Seated Overhead Tricep Extension
+  - `124` — EZ Bar Overhead Tricep Extension
+  - `127` — EZ Bar Lying Tricep Extension
+  - `128` — Cable Rope Overhead Tricep Extension
+  - `156` — Cable Rope Skull Crusher
+  - `371` — EZ Bar Incline Bench Lying Tricep Extension
+  - `372` — EZ Bar Skull Crusher
+  - `374` — EZ Bar Incline Bench Skull Crusher
+  - `375` — EZ Bar Decline Bench Skull Crusher
+  - `411` — EZ Bar Tall Kneeling Overhead Tricep Extension
+  - `441` — Cable Rope Tall Kneeling Overhead Tricep Extension
+  - `791` — Bodyweight Tricep Extension
+  - `1666` — Dumbbell Seated Overhead Tricep Extension
+  - `1669` — Dumbbell Overhead Tricep Extension
+  - `1814` — Dumbbell Crush Grip Overhead Tricep Extension
+  - `1938` — Suspension Skull Crusher
+  - `1942` — Double Dumbbell Skull Crusher
+  - `1943` — Double Dumbbell Incline Bench Skull Crusher
+  - `1944` — Double Dumbbell Decline Bench Skull Crusher
+  - `1945` — Dumbbell Crush Grip Skull Crusher
+  - `1946` — Dumbbell Crush Grip Incline Bench Skull Crusher
+  - `1947` — Dumbbell Crush Grip Decline Bench Skull Crusher
+  - `2001` — Dumbbell Crush Grip Tall Kneeling Overhead Tricep Extension
+  - `2013` — Dumbbell Crush Grip Seated Overhead Tricep Extension
+  - `2835` — Dumbbell Tall Kneeling Overhead Tricep Extension
+  - `2919` — Barbell Seated Overhead Tricep Extension
+  - `2920` — Barbell Standing Overhead Tricep Extension
+  - `2921` — Barbell Tall Kneeling Overhead Tricep Extension
+  - `3071` — Kettlebell Seated Overhead Tricep Extension
+  - `3072` — Kettlebell Overhead Tricep Extension
+  - `3073` — Kettlebell Tall Kneeling Overhead Tricep Extension
+  - `3159` — Barbell Skull Crusher
+  - `3160` — Barbell Incline Bench Skull Crusher
+  - `3161` — Barbell Decline Bench Skull Crusher
+  - `3162` — EZ Bar Floor Skull Crusher
+  - `3163` — Barbell Floor Skull Crusher
+  - `3164` — Cable Straight Bar Skull Crusher
+  - `3165` — Cable Straight Bar Incline Bench Skull Crusher
+  - `3166` — Cable Rope Incline Bench Skull Crusher
+  - `3167` — Cable Straight Bar Decline Bench Skull Crusher
+  - `3168` — Double Dumbbell Floor Skull Crusher
+  - `3169` — Dumbbell Crush Grip Floor Skull Crusher
+  - `3170` — Cable Rope Decline Bench Skull Crusher
+  - `3171` — Cable Rope Floor Skull Crusher
+  - `3172` — Cable Straight Bar Floor Skull Crusher
+  - `3173` — Single Arm Dumbbell Skull Crusher
+  - `3174` — Single Arm Dumbbell Incline Bench Skull Crusher
+  - `3175` — Single Arm Dumbbell Decline Bench Skull Crusher
+  - `3176` — Single Arm Dumbbell Floor Skull Crusher
+  - `3177` — Single Arm Dumbbell Seated Overhead Tricep Extension
+  - `3178` — Single Arm Dumbbell Overhead Tricep Extension
+  - `3179` — Single Arm Dumbbell Tall Kneeling Overhead Tricep Extension
+
+### triceps kickback
+- Confidence: **medium**
+- Reason: Kickback variants share triceps elbow-extension mechanics.
+- Members:
+  - `94` — Cable Glute Kickback
+  - `100` — Miniband Standing Glute Kickback
+  - `1659` — Double Dumbbell Tricep Kickback
+  - `2141` — Single Arm Dumbbell Knee Supported Tricep Kickback
+  - `2142` — Double Dumbbell Incline Bench Prone Tricep Kickback
+  - `2143` — Single Arm Cable Tricep Kickback
+  - `2144` — Single Arm Dumbbell Tricep Kickback
+
+### triceps pushdown
+- Confidence: **high**
+- Reason: Pushdown variants share cable elbow-extension mechanics.
+- Members:
+  - `129` — Single Arm Cable Reverse Grip Tricep Pushdown
+  - `1691` — Cable Rope Tricep Pushdown
+  - `1824` — Cable Rope Tall Kneeling Tricep Pushdown
+  - `1997` — Cable Straight Bar Tricep Pushdown
+  - `1998` — Cable Straight Bar Reverse Grip Tricep Pushdown
+  - `3031` — Cable Straight Bar Incline Bench Tricep Pushdown
+  - `3033` — Cable Straight Bar Tall Kneeling Tricep Pushdown
+  - `3035` — Cable Rope Incline Bench Tricep Pushdown
+
+### turkish get-up
+- Confidence: **high**
+- Reason: The canonical movement phrase is Turkish get-up.
+- Members:
+  - `30` — Single Arm Dumbbell Turkish Get Up
+  - `555` — Single Arm Kettlebell Turkish Get Up
+  - `746` — Single Arm Kettlebell Bottoms Up Turkish Get Up
+  - `779` — Single Arm Plate Turkish Get Up
+  - `818` — Single Arm Barbell Turkish Get Up
+  - `905` — Double Kettlebell Turkish Get Up
+  - `1023` — Double Kettlebell Bottoms Up Turkish Get Up
+  - `1277` — Heavy Sandbag Turkish Get Up
+  - `1288` — Double Dumbbell Turkish Get Up
+
+### v-up
+- Confidence: **high**
+- Reason: All V-up variations share trunk-flexion mechanics.
+- Members:
+  - `10` — Stability Ball V Up Pass
+  - `26` — Medicine Ball V Up
+  - `1830` — Bodyweight V Up
+  - `2194` — Bodyweight Alternating Single Leg V Up
+  - `3182` — Medicine Ball Alternating Single Leg V Up
+  - `3183` — Medicine Ball Alternating Single Leg V Up Pass Through
+
+### wall sit
+- Confidence: **high**
+- Reason: The canonical movement phrase is wall sit.
+- Members:
+  - `242` — Bodyweight Wall Sit
+  - `300` — Bodyweight Alternating Single Leg Wall Sit
+
+### windmill
+- Confidence: **high**
+- Reason: The canonical movement phrase is windmill.
+- Members:
+  - `54` — Single Arm Dumbbell Windmill
+  - `540` — Single Arm Kettlebell Windmill
+  - `734` — Single Arm Kettlebell Half Kneeling Windmill
+  - `778` — Single Arm Plate Windmill
+  - `815` — Single Arm Barbell Windmill
+  - `816` — Bodyweight Windmill
+  - `827` — Single Arm Kettlebell Bottoms Up Half Kneeling Windmill
+  - `984` — Double Kettlebell Windmill
+  - `1467` — Single Arm Kettlebell Bottoms Up Windmill
+  - `1985` — Single Arm Dumbbell Half Kneeling Windmill
+  - `1986` — Double Dumbbell Windmill
+
+### wood chop
+- Confidence: **high**
+- Reason: All wood-chop variations share the diagonal rotational pattern.
+- Members:
+  - `49` — Cable Rope Half Kneeling High to Low Chop
+  - `50` — Cable Rope Half Kneeling Low to High Chop
+  - `52` — Cable Rope Staggered Stance High to Low Chop
+  - `53` — Cable Rope Staggered Stance Low to High Chop
+  - `539` — Kettlebell Half Kneeling Low to High Chop
+  - `588` — Cable Rope Tall Kneeling High to Low Chop
+  - `1829` — Cable Rope Tall Kneeling Low to High Chop
+  - `3189` — Medicine Ball Half Kneeling Low to High Chop
+  - `3191` — Wall Ball Half Kneeling Low to High Chop
+  - `3193` — Slam Ball Half Kneeling Low to High Chop
+  - `3195` — Dumbbell Half Kneeling Low to High Chop
+  - `3197` — Plate Half Kneeling Low to High Chop
+
+### z press
+- Confidence: **high**
+- Reason: The canonical movement phrase is Z press.
+- Members:
+  - `79` — Double Dumbbell Z Press
+  - `176` — Double Kettlebell Z Press
+  - `196` — Alternating Double Kettlebell Z Press
+  - `200` — Double Kettlebell Seesaw Z Press
+  - `210` — Dumbbell Crush Grip Z Press
+  - `481` — Alternating Double Dumbbell Z Press
+  - `682` — Double Dumbbell Seesaw Z Press
+  - `788` — Single Arm Dumbbell Z Press
+  - `854` — Single Arm Landmine Z Press
+  - `855` — Barbell Z Press
+  - `907` — Single Arm Kettlebell Z Press
+  - `920` — Single Arm Kettlebell Bottoms Up Z Press
+  - `921` — Double Kettlebell Bottoms Up Z Press
+  - `928` — Double Kettlebell Bottoms Up Seesaw Z Press
+  - `1162` — Trap Bar Z Press
+  - `1182` — Alternating Double Kettlebell Bottoms Up Z Press
+  - `1381` — Alternating Single Arm Landmine Z Press
+  - `2668` — Trap Bar Bottoms Up Z Press
+
+## Ambiguous Exercises
+
+- `19` — Ring Hanging L Sit Flutter Kicks — candidates: flutter kick, l-sit
+- `85` — Bodyweight Glute Bridge Isometric with Alternating Single Leg Extension — candidates: glute bridge, leg extension
+- `89` — Miniband Glute Bridge Hip Abduction — candidates: glute bridge, hip abduction
+- `108` — Miniband Wall Sit Hip Abduction — candidates: wall sit, hip abduction
+- `184` — Suspension Face Pull to Overhead Press — candidates: face pull, overhead press
+- `194` — Double Dumbbell Glute Bridge Isometric Floor Press — candidates: glute bridge, floor press
+- `207` — Bodyweight Rolling Squat Burpee — candidates: squat, burpee
+- `237` — Barbell Snatch Grip Deadlift — candidates: deadlift, snatch
+- `249` — Bodyweight Hand Assisted Split Squat — candidates: squat, split squat
+- `272` — Barbell Back Rack Split Squat — candidates: squat, split squat
+- `278` — Double Dumbbell Suitcase Bulgarian Split Squat — candidates: squat, split squat
+- `280` — Double Dumbbell Suitcase Deficit Split Squat — candidates: squat, split squat
+- `284` — Double Dumbbell Suitcase Split Squat — candidates: squat, split squat
+- `301` — Bodyweight Single Leg Romanian Deadlift Jump — candidates: deadlift, jump
+- `303` — Stability Ball Double Dumbbell Suitcase Bulgarian Split Squat — candidates: squat, split squat
+- `310` — Bodyweight Bulgarian Split Squat Jump — candidates: squat, split squat, jump
+- `332` — Barbell Squat Clean — candidates: squat, clean
+- `350` — Single Arm Landmine Front Rack Contralateral Reverse Lunge to Shoulder Press — candidates: overhead press, lunge
+- `359` — Barbell Power Clean to Overhead Press — candidates: overhead press, clean
+- `367` — Bodyweight Knee Over Toe Split Squat — candidates: squat, split squat
+- `368` — Barbell Back Rack Knee Over Toe Split Squat — candidates: squat, split squat
+- `369` — Barbell Front Rack Knee Over Toe Split Squat — candidates: squat, split squat
+- `370` — Barbell Overhead Knee Over Toe Split Squat — candidates: squat, split squat
+- `413` — Double Dumbbell Suitcase Knee Over Toe Split Squat — candidates: squat, split squat
+- `504` — Single Arm Dumbbell Squat Snatch — candidates: squat, snatch
+- `505` — Alternating Single Arm Dumbbell Squat Snatch — candidates: squat, snatch
+- `523` — Single Arm Dumbbell Overhead Contralateral Bulgarian Split Squat — candidates: squat, split squat
+- `524` — Single Arm Dumbbell Overhead Contralateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `550` — Single Arm Kettlebell Clean to Overhead Press — candidates: overhead press, clean
+- `562` — Double Kettlebell Turkish Sit Up to Z Press — candidates: sit-up, z press
+- `567` — Single Arm Kettlebell Front Rack Contralateral Split Squat — candidates: squat, split squat
+- `570` — Single Arm Kettlebell Squat Clean — candidates: squat, clean
+- `613` — Single Arm Landmine Row to Rotational Shoulder Press — candidates: row, overhead press
+- `634` — Double Kettlebell Front Rack Knee Over Toe Split Squat — candidates: squat, split squat
+- `635` — Double Kettlebell Overhead Knee Over Toe Split Squat — candidates: squat, split squat
+- `646` — Bodyweight Bent Knee Copenhagen Plank Side Raise — candidates: plank, lateral raise
+- `651` — Barbell Squat Snatch — candidates: squat, snatch
+- `653` — Barbell Squat Clean to Split Jerk — candidates: squat, clean
+- `655` — Barbell Hang Squat Clean to Thruster — candidates: squat, clean, thruster
+- `656` — Barbell Squat Clean to Thruster — candidates: squat, clean, thruster
+- `661` — Barbell Deficit Snatch Grip Deadlift — candidates: deadlift, snatch
+- `663` — Bodyweight Hand Assisted Foot Elevated Knee Over Toe Split Squat — candidates: squat, split squat
+- `664` — Bodyweight Foot Elevated Knee Over Toe Split Squat — candidates: squat, split squat
+- `666` — Double Kettlebell Cossack Squat Thruster — candidates: squat, thruster
+- `667` — Double Kettlebell Alternating Cossack Squat Thruster — candidates: squat, thruster
+- `685` — Double Kettlebell Squat Clean — candidates: squat, clean
+- `694` — Superband Side Plank Hanging Hip Adduction — candidates: plank, hip adduction
+- `698` — Double Kettlebell Hollow Body Flutter Kicks — candidates: flutter kick, hollow body
+- `701` — Double Kettlebell Dead Clean to Push Press — candidates: push press, clean
+- `709` — Double Kettlebell Front Rack Split Squat — candidates: squat, split squat
+- `710` — Double Kettlebell Front Rack Bulgarian Split Squat — candidates: squat, split squat
+- `713` — Single Arm Kettlebell Overhead Contralateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `716` — Single Arm Kettlebell Front Rack Contralateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `725` — Single Arm Kettlebell Bottoms Up Overhead Contralateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `739` — Single Arm Kettlebell Hollow Body Flutter Kicks — candidates: flutter kick, hollow body
+- `741` — Double Kettlebell Clean to Overhead Press — candidates: overhead press, clean
+- `742` — Kettlebell Alternating Halo to Horn Grip Bottoms Up Squat — candidates: halo, squat
+- `744` — Ring Dead Hang to Front Lever Pull Up — candidates: dead hang, pull-up
+- `749` — Single Arm Kettlebell Bottoms Up Dead Clean to Overhead Press — candidates: overhead press, clean
+- `751` — Single Arm Kettlebell Snatch to Overhead Contralateral Reverse Lunge — candidates: lunge, snatch
+- `752` — Double Kettlebell Snatch to Overhead Alternating Reverse Lunge — candidates: lunge, snatch
+- `753` — Single Arm Kettlebell Clean to Front Rack Contralateral Reverse Lunge — candidates: lunge, clean
+- `754` — Double Kettlebell Clean to Front Rack Alternating Reverse Lunge — candidates: lunge, clean
+- `758` — Double Kettlebell Bottoms Up Clean to Front Rack Squat — candidates: squat, clean
+- `765` — Bar Dead Hang to Front Lever Pull Up — candidates: dead hang, pull-up
+- `767` — Barbell Overhead Bulgarian Split Squat — candidates: squat, split squat
+- `768` — Barbell Bulgarian Split Squat Thruster — candidates: squat, split squat, thruster
+- `769` — Single Arm Barbell Overhead Bulgarian Split Squat — candidates: squat, split squat
+- `780` — Bodyweight Pike Push Up — candidates: pike, push-up
+- `781` — Parallette Feet Elevated Pike Push Up — candidates: pike, push-up
+- `798` — Double Kettlebell Waiter Clean to Overhead Press — candidates: overhead press, clean
+- `800` — Double Kettlebell Waiter Clean to Alternating Overhead Press — candidates: overhead press, clean
+- `805` — Single Arm Dumbbell Hollow Body Chest Press — candidates: hollow body, chest press
+- `807` — Single Arm Barbell Overhead Knee Over Toe Split Squat — candidates: squat, split squat
+- `808` — Single Arm Barbell Knee Over Toe Split Squat Thruster — candidates: squat, split squat, thruster
+- `809` — Barbell Knee Over Toe Split Squat Thruster — candidates: squat, split squat, thruster
+- `811` — Double Kettlebell Waiter Clean to Thruster — candidates: clean, thruster
+- `814` — Single Arm Barbell Bulgarian Split Squat Thruster — candidates: squat, split squat, thruster
+- `817` — Superband Isometric Split Squat Pallof Press — candidates: pallof press, squat, split squat
+- `826` — Single Arm Dumbbell Bird Dog Row — candidates: bird dog, row
+- `842` — Alternating Single Arm Kettlebell Bottoms Up Clean to Overhead Press — candidates: overhead press, clean
+- `843` — Double Kettlebell Bottoms Up Clean to Overhead Press — candidates: overhead press, clean
+- `844` — Double Kettlebell Bottoms Up Overhead Knee Over Toe Split Squat — candidates: squat, split squat
+- `846` — Bodyweight Bulgarian Split Squat — candidates: squat, split squat
+- `859` — Double Kettlebell Clean to Thruster — candidates: clean, thruster
+- `864` — Double Kettlebell Bottoms Up Overhead Bulgarian Split Squat — candidates: squat, split squat
+- `865` — Single Arm Kettlebell Bottoms Up Overhead Contralateral Bulgarian Split Squat — candidates: squat, split squat
+- `866` — Single Arm Kettlebell Suitcase Contralateral Bulgarian Split Squat — candidates: squat, split squat
+- `867` — Single Arm Kettlebell Suitcase Ipsilateral Bulgarian Split Squat — candidates: squat, split squat
+- `868` — Double Kettlebell Bottoms Up Front Rack Bulgarian Split Squat — candidates: squat, split squat
+- `869` — Double Kettlebell Suitcase Bulgarian Split Squat — candidates: squat, split squat
+- `870` — Double Kettlebell Bulgarian Split Squat Thruster — candidates: squat, split squat, thruster
+- `871` — Double Kettlebell Bottoms Up Bulgarian Split Squat Thruster — candidates: squat, split squat, thruster
+- `872` — Single Arm Kettlebell Bottoms Up Front Rack Contralateral Bulgarian Split Squat — candidates: squat, split squat
+- `873` — Single Arm Kettlebell Front Rack Contralateral Bulgarian Split Squat — candidates: squat, split squat
+- `875` — Single Arm Kettlebell Bottoms Up Front Rack Ipsilateral Bulgarian Split Squat — candidates: squat, split squat
+- `884` — Barbell Front Rack Bulgarian Split Squat — candidates: squat, split squat
+- `885` — Barbell Back Rack Bulgarian Split Squat — candidates: squat, split squat
+- `889` — Single Arm Kettlebell Front Rack Ipsilateral Bulgarian Split Squat — candidates: squat, split squat
+- `893` — Double Dumbbell Renegade Row to Push Up — candidates: push-up, row
+- `914` — Double Kettlebell Renegade Row to Push Up — candidates: push-up, row
+- `918` — Double Kettlebell Knee Over Toe Split Squat Thruster — candidates: squat, split squat, thruster
+- `919` — Double Kettlebell Bottoms Up Knee Over Toe Split Squat Thruster — candidates: squat, split squat, thruster
+- `925` — Dumbbell Crush Grip Hollow Body Flutter Kicks — candidates: flutter kick, hollow body
+- `930` — Kettlebell Bottoms Up Horn Grip Goblet Bulgarian Split Squat — candidates: squat, split squat
+- `931` — Double Kettlebell Snatch to Overhead Squat — candidates: squat, snatch
+- `942` — Double Kettlebell Dead Clean to Overhead Press — candidates: overhead press, clean
+- `943` — Double Kettlebell Dead Clean to Thruster — candidates: clean, thruster
+- `944` — Suspension Single Leg Standing Bent Knee Face Pull to Overhead Press — candidates: face pull, overhead press
+- `965` — Double Kettlebell Bottoms Up Turkish Sit Up to Z Press — candidates: sit-up, z press
+- `967` — Single Arm Kettlebell Turkish Sit Up to Z Press — candidates: sit-up, z press
+- `968` — Single Arm Kettlebell Bottoms Up Turkish Sit Up to Z Press — candidates: sit-up, z press
+- `974` — Double Dumbbell Glute Bridge Isometric Bench Press — candidates: glute bridge, bench press
+- `975` — Double Kettlebell Bottoms Up Dead Clean to Overhead Press — candidates: overhead press, clean
+- `976` — Double Kettlebell Bottoms Up Dead Clean to Thruster — candidates: clean, thruster
+- `979` — Landmine Isometric Split Squat Oblique Twist — candidates: squat, split squat
+- `989` — Battle Rope Isometric Split Squat Alternating Side Slam — candidates: squat, split squat
+- `993` — Kettlebell Dead Clean to Horn Grip Squat — candidates: squat, clean
+- `999` — Battle Rope Isometric Split Squat Alternating Wave — candidates: squat, split squat
+- `1002` — Suspension Split Squat — candidates: squat, split squat
+- `1008` — Double Kettlebell Front Rack Pivot Split Squat — candidates: squat, split squat
+- `1009` — Double Kettlebell Bottoms Up Front Rack Pivot Split Squat — candidates: squat, split squat
+- `1010` — Double Kettlebell Bottoms Up Overhead Pivot Split Squat — candidates: squat, split squat
+- `1013` — Double Kettlebell Clean to Push Jerk — candidates: push jerk, clean
+- `1014` — Alternating Single Arm Kettlebell Clean to Push Jerk — candidates: push jerk, clean
+- `1015` — Kettlebell Isometric Split Squat Low to High Chop — candidates: wood chop, squat, split squat
+- `1016` — Kettlebell Isometric Split Squat Alternating Halo — candidates: halo, squat, split squat
+- `1020` — Double Kettlebell Dead Clean to Front Rack Squat — candidates: squat, clean
+- `1049` — Double Kettlebell Suitcase Knee Over Toe Split Squat — candidates: squat, split squat
+- `1050` — Double Kettlebell Sumo Deadlift to Push Up — candidates: push-up, deadlift
+- `1051` — Alternating Single Arm Kettlebell Clean to Thruster — candidates: clean, thruster
+- `1064` — Macebell Isometric Split Squat Low to High Chop — candidates: wood chop, squat, split squat
+- `1073` — Single Arm Kettlebell Suitcase Foot Elevated Contralateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `1074` — Single Arm Kettlebell Suitcase Contralateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `1084` — Clubbell Clean to Barbarian Squat — candidates: squat, clean
+- `1088` — Clubbell Isometric Split Squat Shield Cast — candidates: squat, split squat
+- `1092` — Double Clubbell Isometric Split Squat Iron Cross — candidates: squat, split squat
+- `1098` — Clubbell Isometric Split Squat Gamma Cast — candidates: squat, split squat
+- `1121` — Double Clubbell Order Bulgarian Split Squat — candidates: squat, split squat
+- `1122` — Barbell Hang Squat Clean — candidates: squat, clean
+- `1132` — Single Arm Clubbell Order Contralateral Bulgarian Split Squat — candidates: squat, split squat
+- `1137` — Single Arm Clubbell Order Ipsilateral Bulgarian Split Squat — candidates: squat, split squat
+- `1149` — Bodyweight Feet Elevated Pike Push Up — candidates: pike, push-up
+- `1150` — Tire Feet Elevated Pike Push Up — candidates: pike, push-up
+- `1175` — Bulgarian Bag Alternating Forward Lunge with Rotation — candidates: rotation, lunge
+- `1186` — Double Kettlebell Clean to Alternating Thruster — candidates: clean, thruster
+- `1187` — Double Kettlebell Clean to Alternating Overhead Press — candidates: overhead press, clean
+- `1188` — Double Kettlebell Bottoms Up Clean to Thruster — candidates: clean, thruster
+- `1189` — Double Kettlebell Bottoms Up Clean to Alternating Thruster — candidates: clean, thruster
+- `1190` — Double Kettlebell Bottoms Up Clean to Alternating Overhead Press — candidates: overhead press, clean
+- `1255` — Alternating Single Arm Kettlebell Bottoms Up Clean to Thruster — candidates: clean, thruster
+- `1256` — Alternating Single Arm Kettlebell Bottoms Up Clean to Front Rack Squat — candidates: squat, clean
+- `1273` — Double Kettlebell Half Snatch to Thruster — candidates: snatch, thruster
+- `1292` — Bodyweight Hand Assisted Knee Over Toe Split Squat — candidates: squat, split squat
+- `1300` — Double Kettlebell Alternating Forward Lunge Snatch — candidates: lunge, snatch
+- `1311` — Single Arm Kettlebell Bird Dog Row — candidates: bird dog, row
+- `1312` — Double Kettlebell Half Snatch to Front Rack Squat — candidates: squat, snatch
+- `1328` — Single Arm Kettlebell Ipsilateral Cossack Squat Thruster — candidates: squat, thruster
+- `1377` — Bar Hanging L Sit Flutter Kicks — candidates: flutter kick, l-sit
+- `1413` — Parallette L Sit to Pike Press Handstand — candidates: pike, l-sit
+- `1414` — Heavy Sandbag Clean to Push Press — candidates: push press, clean
+- `1428` — Single Arm Landmine Isometric Split Squat Shoulder Press — candidates: overhead press, squat, split squat
+- `1470` — Ring L Sit Archer Pull Up — candidates: l-sit, pull-up
+- `1533` — Double Dumbbell Front Rack Bulgarian Split Squat — candidates: squat, split squat
+- `1534` — Double Dumbbell Overhead Bulgarian Split Squat — candidates: squat, split squat
+- `1535` — Single Arm Dumbbell Overhead Ipsilateral Bulgarian Split Squat — candidates: squat, split squat
+- `1536` — Single Arm Dumbbell Suitcase Contralateral Bulgarian Split Squat — candidates: squat, split squat
+- `1537` — Single Arm Dumbbell Suitcase Ipsilateral Bulgarian Split Squat — candidates: squat, split squat
+- `1538` — Single Arm Dumbbell Front Rack Contralateral Bulgarian Split Squat — candidates: squat, split squat
+- `1539` — Single Arm Dumbbell Front Rack Ipsilateral Bulgarian Split Squat — candidates: squat, split squat
+- `1560` — Double Kettlebell Push Up to L Sit — candidates: l-sit, push-up
+- `1566` — Parallette L Sit Flutter Kicks — candidates: flutter kick, l-sit
+- `1571` — Parallette L Sit to Tuck Planche Push Up — candidates: l-sit, push-up
+- `1572` — Ring L Sit to Tuck Planche Push Up — candidates: l-sit, push-up
+- `1575` — Bar L Sit Archer Pull Up — candidates: l-sit, pull-up
+- `1673` — Suspension Bulgarian Split Squat — candidates: squat, split squat
+- `1674` — Suspension Bulgarian Split Squat Jump — candidates: squat, split squat, jump
+- `1676` — Bodyweight Step Up Jump — candidates: step-up, jump
+- `1677` — Tire Step Up Jump — candidates: step-up, jump
+- `1678` — Bodyweight Alternating Step Up Jump — candidates: step-up, jump
+- `1679` — Tire Alternating Step Up Jump — candidates: step-up, jump
+- `1680` — Barbell Power Clean to Push Press — candidates: push press, clean
+- `1702` — Tire In and Out Squat Jump — candidates: squat, jump
+- `1723` — Double Kettlebell L Sit Flutter Kicks — candidates: flutter kick, l-sit
+- `1739` — Cable Isometric Split Squat Pallof Press — candidates: pallof press, squat, split squat
+- `1740` — Bodyweight Isometric Split Squat Calf Raise — candidates: squat, split squat, calf raise
+- `1741` — Bodyweight Isometric Split Squat Foot Elevated Calf Raise — candidates: squat, split squat, calf raise
+- `1742` — Double Dumbbell Suitcase Isometric Split Squat Calf Raise — candidates: squat, split squat, calf raise
+- `1743` — Double Dumbbell Suitcase Isometric Split Squat Foot Elevated Calf Raise — candidates: squat, split squat, calf raise
+- `1746` — Barbell Back Rack Isometric Split Squat Calf Raise — candidates: squat, split squat, calf raise
+- `1747` — Barbell Back Rack Isometric Split Squat Foot Elevated Calf Raise — candidates: squat, split squat, calf raise
+- `1748` — Barbell Front Rack Isometric Split Squat Calf Raise — candidates: squat, split squat, calf raise
+- `1749` — Barbell Front Rack Isometric Split Squat Foot Elevated Calf Raise — candidates: squat, split squat, calf raise
+- `1752` — Double Dumbbell Front Rack Isometric Split Squat Calf Raise — candidates: squat, split squat, calf raise
+- `1753` — Double Dumbbell Front Rack Isometric Split Squat Foot Elevated Calf Raise — candidates: squat, split squat, calf raise
+- `1756` — Bodyweight Squat Jump — candidates: squat, jump
+- `1763` — Barbell Hang Squat Snatch — candidates: squat, snatch
+- `1775` — Double Clubbell Clean to Shoulder Park Squat — candidates: squat, clean
+- `1790` — Bodyweight Alternating Split Squat Jump — candidates: squat, split squat, jump
+- `1794` — Bodyweight Split Squat Jump — candidates: squat, split squat, jump
+- `1796` — Barbell Front Rack Split Squat — candidates: squat, split squat
+- `1797` — Barbell Overhead Split Squat — candidates: squat, split squat
+- `1803` — Bodyweight Copenhagen Plank Side Raise — candidates: plank, lateral raise
+- `1811` — Dumbbell Crush Grip Bicep Curl to Overhead Press — candidates: overhead press, biceps curl
+- `1815` — Double Kettlebell Suitcase Isometric Split Squat Calf Raise — candidates: squat, split squat, calf raise
+- `1818` — Double Kettlebell Suitcase Isometric Split Squat Foot Elevated Calf Raise — candidates: squat, split squat, calf raise
+- `1820` — Double Kettlebell Front Rack Isometric Split Squat Calf Raise — candidates: squat, split squat, calf raise
+- `1822` — Double Kettlebell Front Rack Isometric Split Squat Foot Elevated Calf Raise — candidates: squat, split squat, calf raise
+- `1835` — Barbell Power Clean to Push Jerk — candidates: push jerk, clean
+- `1836` — Barbell Squat Clean to Push Jerk — candidates: push jerk, squat, clean
+- `1840` — Single Arm Kettlebell Contralateral Forward Lunge Snatch — candidates: lunge, snatch
+- `1841` — Single Arm Kettlebell Alternating Forward Lunge Snatch — candidates: lunge, snatch
+- `1844` — Double Kettlebell Glute Bridge Isometric Floor Press — candidates: glute bridge, floor press
+- `1870` — Suspension Squat Jump — candidates: squat, jump
+- `1892` — Trap Bar Bulgarian Split Squat — candidates: squat, split squat
+- `1893` — Trap Bar Squat Jump — candidates: squat, jump
+- `1898` — Bodyweight Isometric Split Squat Hold — candidates: squat, split squat
+- `1899` — Bodyweight Split Squat — candidates: squat, split squat
+- `1908` — Resistance Band Face Pull to Overhead Press — candidates: face pull, overhead press
+- `1916` — Battle Rope Squat Jump Power Slam — candidates: squat, jump
+- `1918` — Battle Rope Squat Jump Alternating Wave — candidates: squat, jump
+- `1919` — Battle Rope In and Out Squat Jump Power Slam — candidates: squat, jump
+- `1920` — Battle Rope In and Out Squat Jump Alternating Wave — candidates: squat, jump
+- `1921` — Bodyweight In and Out Squat Jump — candidates: squat, jump
+- `1922` — Miniband Thigh In and Out Squat Jump — candidates: squat, jump
+- `1923` — Miniband Ankle In and Out Squat Jump — candidates: squat, jump
+- `1926` — Battle Rope Isometric Split Squat Power Slam — candidates: squat, split squat
+- `1927` — Battle Rope Alternating Split Squat Jump Alternating Wave — candidates: squat, split squat, jump
+- `1928` — Battle Rope Alternating Split Squat Jump Power Slam — candidates: squat, split squat, jump
+- `2033` — Double Kettlebell Bottoms Up Glute Bridge Isometric Bench Press — candidates: glute bridge, bench press
+- `2058` — Barbell Zombie Split Squat — candidates: squat, split squat
+- `2080` — Bulgarian Bag Back Rack Bulgarian Split Squat — candidates: squat, split squat
+- `2082` — Sandbag Front Rack Bulgarian Split Squat — candidates: squat, split squat
+- `2083` — Sandbag Back Rack Bulgarian Split Squat — candidates: squat, split squat
+- `2163` — Stability Ball Bulgarian Split Squat — candidates: squat, split squat
+- `2164` — Double Dumbbell Suitcase Bulgarian Split Squat Jump — candidates: squat, split squat, jump
+- `2191` — Miniband Kneeling Side Plank Clamshell — candidates: plank, hip abduction
+- `2192` — Miniband Thigh Side Plank Hip Abduction — candidates: plank, hip abduction
+- `2207` — Bulgarian Bag Dead Squat Clean — candidates: squat, clean
+- `2245` — Bodyweight Hollow Body Flutter Kicks — candidates: flutter kick, hollow body
+- `2261` — Double Kettlebell Suitcase Bulgarian Split Squat Jump — candidates: squat, split squat, jump
+- `2263` — Barbell Zercher Bulgarian Split Squat — candidates: squat, split squat
+- `2264` — Dumbbell Goblet Bulgarian Split Squat — candidates: squat, split squat
+- `2265` — Single Arm Kettlebell Bottoms Up Overhead Ipsilateral Bulgarian Split Squat — candidates: squat, split squat
+- `2266` — Kettlebell Goblet Bulgarian Split Squat — candidates: squat, split squat
+- `2267` — Landmine Goblet Bulgarian Split Squat — candidates: squat, split squat
+- `2268` — Macebell Order Bulgarian Split Squat — candidates: squat, split squat
+- `2269` — Single Arm Macebell Order Contralateral Bulgarian Split Squat — candidates: squat, split squat
+- `2270` — Single Arm Macebell Order Ipsilateral Bulgarian Split Squat — candidates: squat, split squat
+- `2271` — Clubbell Order Bulgarian Split Squat — candidates: squat, split squat
+- `2272` — Plate Overhead Bulgarian Split Squat — candidates: squat, split squat
+- `2273` — Tire Bulgarian Split Squat — candidates: squat, split squat
+- `2274` — Tire Bulgarian Split Squat Jump — candidates: squat, split squat, jump
+- `2275` — Double Dumbbell Front Rack Knee Over Toe Split Squat — candidates: squat, split squat
+- `2276` — Double Dumbbell Front Rack Foot Elevated Knee Over Toe Split Squat — candidates: squat, split squat
+- `2277` — Double Dumbbell Overhead Knee Over Toe Split Squat — candidates: squat, split squat
+- `2278` — Double Dumbbell Overhead Foot Elevated Knee Over Toe Split Squat — candidates: squat, split squat
+- `2279` — Double Dumbbell Suitcase Foot Elevated Knee Over Toe Split Squat — candidates: squat, split squat
+- `2280` — Single Arm Dumbbell Overhead Ipsilateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2281` — Single Arm Dumbbell Front Rack Contralateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2282` — Single Arm Dumbbell Front Rack Ipsilateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2283` — Single Arm Dumbbell Suitcase Contralateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2284` — Single Arm Dumbbell Suitcase Ipsilateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2285` — Dumbbell Goblet Knee Over Toe Split Squat — candidates: squat, split squat
+- `2286` — Dumbbell Goblet Foot Elevated Knee Over Toe Split Squat — candidates: squat, split squat
+- `2287` — Single Arm Dumbbell Suitcase Foot Elevated Contralateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2288` — Single Arm Dumbbell Suitcase Foot Elevated Ipsilateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2289` — Single Arm Dumbbell Overhead Foot Elevated Contralateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2290` — Single Arm Dumbbell Overhead Foot Elevated Ipsilateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2291` — Single Arm Dumbbell Front Rack Foot Elevated Contralateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2292` — Single Arm Dumbbell Front Rack Foot Elevated Ipsilateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2293` — Barbell Zercher Knee Over Toe Split Squat — candidates: squat, split squat
+- `2294` — Barbell Zercher Foot Elevated Knee Over Toe Split Squat — candidates: squat, split squat
+- `2295` — Barbell Back Rack Foot Elevated Knee Over Toe Split Squat — candidates: squat, split squat
+- `2296` — Barbell Front Rack Foot Elevated Knee Over Toe Split Squat — candidates: squat, split squat
+- `2297` — Barbell Overhead Foot Elevated Knee Over Toe Split Squat — candidates: squat, split squat
+- `2298` — Single Arm Barbell Overhead Foot Elevated Knee Over Toe Split Squat — candidates: squat, split squat
+- `2299` — Bulgarian Bag Back Rack Knee Over Toe Split Squat — candidates: squat, split squat
+- `2300` — Bulgarian Bag Back Rack Foot Elevated Knee Over Toe Split Squat — candidates: squat, split squat
+- `2301` — Plate Overhead Knee Over Toe Split Squat — candidates: squat, split squat
+- `2302` — Plate Overhead Foot Elevated Knee Over Toe Split Squat — candidates: squat, split squat
+- `2303` — Double Clubbell Order Knee Over Toe Split Squat — candidates: squat, split squat
+- `2304` — Double Clubbell Order Foot Elevated Knee Over Toe Split Squat — candidates: squat, split squat
+- `2305` — Clubbell Order Knee Over Toe Split Squat — candidates: squat, split squat
+- `2306` — Clubbell Order Foot Elevated Knee Over Toe Split Squat — candidates: squat, split squat
+- `2307` — Single Arm Clubbell Order Contralateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2308` — Single Arm Clubbell Order Foot Elevated Contralateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2309` — Single Arm Clubbell Order Ipsilateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2310` — Single Arm Clubbell Order Foot Elevated Ipsilateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2311` — Macebell Order Knee Over Toe Split Squat — candidates: squat, split squat
+- `2312` — Macebell Order Foot Elevated Knee Over Toe Split Squat — candidates: squat, split squat
+- `2313` — Single Arm Macebell Order Contralateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2314` — Single Arm Macebell Order Foot Elevated Contralateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2315` — Single Arm Macebell Order Ipsilateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2316` — Single Arm Macebell Order Foot Elevated Ipsilateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2317` — Sandbag Front Rack Knee Over Toe Split Squat — candidates: squat, split squat
+- `2318` — Sandbag Front Rack Foot Elevated Knee Over Toe Split Squat — candidates: squat, split squat
+- `2319` — Single Arm Kettlebell Suitcase Foot Elevated Ipsilateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2320` — Single Arm Kettlebell Suitcase Ipsilateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2321` — Double Kettlebell Front Rack Foot Elevated Knee Over Toe Split Squat — candidates: squat, split squat
+- `2322` — Single Arm Kettlebell Front Rack Foot Elevated Contralateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2323` — Single Arm Kettlebell Front Rack Ipsilateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2324` — Single Arm Kettlebell Front Rack Foot Elevated Ipsilateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2325` — Double Kettlebell Bottoms Up Front Rack Knee Over Toe Split Squat — candidates: squat, split squat
+- `2326` — Double Kettlebell Bottoms Up Front Rack Foot Elevated Knee Over Toe Split Squat — candidates: squat, split squat
+- `2327` — Single Arm Kettlebell Bottoms Up Front Rack Contralateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2328` — Single Arm Kettlebell Bottoms Up Front Rack Foot Elevated Contralateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2329` — Single Arm Kettlebell Bottoms Up Front Rack Ipsilateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2330` — Single Arm Kettlebell Bottoms Up Front Rack Foot Elevated Ipsilateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2331` — Single Arm Kettlebell Overhead Ipsilateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2332` — Single Arm Kettlebell Bottoms Up Overhead Ipsilateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2333` — Double Kettlebell Overhead Foot Elevated Knee Over Toe Split Squat — candidates: squat, split squat
+- `2334` — Single Arm Kettlebell Overhead Foot Elevated Contralateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2335` — Single Arm Kettlebell Bottoms Up Overhead Foot Elevated Contralateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2336` — Double Kettlebell Bottoms Up Overhead Foot Elevated Knee Over Toe Split Squat — candidates: squat, split squat
+- `2337` — Single Arm Kettlebell Overhead Foot Elevated Ipsilateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2338` — Single Arm Kettlebell Bottoms Up Overhead Foot Elevated Ipsilateral Knee Over Toe Split Squat — candidates: squat, split squat
+- `2339` — Double Kettlebell Suitcase Foot Elevated Knee Over Toe Split Squat — candidates: squat, split squat
+- `2340` — Barbell Zercher Split Squat — candidates: squat, split squat
+- `2341` — Suspension Alternating Split Squat Jump — candidates: squat, split squat, jump
+- `2342` — Single Arm Dumbbell Suitcase Contralateral Split Squat — candidates: squat, split squat
+- `2343` — Single Arm Dumbbell Suitcase Ipsilateral Split Squat — candidates: squat, split squat
+- `2344` — Double Dumbbell Front Rack Split Squat — candidates: squat, split squat
+- `2345` — Single Arm Dumbbell Front Rack Contralateral Split Squat — candidates: squat, split squat
+- `2346` — Single Arm Dumbbell Front Rack Ipsilateral Split Squat — candidates: squat, split squat
+- `2347` — Double Dumbbell Overhead Split Squat — candidates: squat, split squat
+- `2348` — Single Arm Dumbbell Overhead Contralateral Split Squat — candidates: squat, split squat
+- `2349` — Single Arm Dumbbell Overhead Ipsilateral Split Squat — candidates: squat, split squat
+- `2350` — Dumbbell Goblet Split Squat — candidates: squat, split squat
+- `2353` — Bulgarian Bag Back Rack Split Squat — candidates: squat, split squat
+- `2354` — Double Clubbell Order Split Squat — candidates: squat, split squat
+- `2355` — Clubbell Order Split Squat — candidates: squat, split squat
+- `2356` — Single Arm Clubbell Order Contralateral Split Squat — candidates: squat, split squat
+- `2357` — Single Arm Clubbell Order Ipsilateral Split Squat — candidates: squat, split squat
+- `2358` — Macebell Order Split Squat — candidates: squat, split squat
+- `2359` — Single Arm Macebell Order Contralateral Split Squat — candidates: squat, split squat
+- `2360` — Single Arm Macebell Order Ipsilateral Split Squat — candidates: squat, split squat
+- `2361` — Plate Overhead Split Squat — candidates: squat, split squat
+- `2362` — Heavy Sandbag Bear Hug Split Squat — candidates: squat, split squat
+- `2363` — Heavy Sandbag Shoulder Contralateral Split Squat — candidates: squat, split squat
+- `2364` — Heavy Sandbag Shoulder Ipsilateral Split Squat — candidates: squat, split squat
+- `2365` — Sandbag Back Rack Split Squat — candidates: squat, split squat
+- `2366` — Sandbag Front Rack Split Squat — candidates: squat, split squat
+- `2368` — Landmine Goblet Split Squat — candidates: squat, split squat
+- `2369` — Single Arm Landmine Front Rack Contralateral Split Squat — candidates: squat, split squat
+- `2370` — Single Arm Landmine Front Rack Ipsilateral Split Squat — candidates: squat, split squat
+- `2371` — Single Arm Landmine Suitcase Contralateral Split Squat — candidates: squat, split squat
+- `2373` — Single Arm Kettlebell Front Rack Ipsilateral Split Squat — candidates: squat, split squat
+- `2374` — Double Kettlebell Bottoms Up Front Rack Split Squat — candidates: squat, split squat
+- `2375` — Single Arm Kettlebell Bottoms Up Front Rack Contralateral Split Squat — candidates: squat, split squat
+- `2376` — Single Arm Kettlebell Bottoms Up Front Rack Ipsilateral Split Squat — candidates: squat, split squat
+- `2377` — Double Kettlebell Overhead Split Squat — candidates: squat, split squat
+- `2378` — Single Arm Kettlebell Overhead Contralateral Split Squat — candidates: squat, split squat
+- `2379` — Single Arm Kettlebell Overhead Ipsilateral Split Squat — candidates: squat, split squat
+- `2380` — Single Arm Kettlebell Bottoms Up Overhead Contralateral Split Squat — candidates: squat, split squat
+- `2381` — Single Arm Kettlebell Bottoms Up Overhead Ipsilateral Split Squat — candidates: squat, split squat
+- `2382` — Double Kettlebell Suitcase Split Squat — candidates: squat, split squat
+- `2383` — Single Arm Kettlebell Suitcase Contralateral Split Squat — candidates: squat, split squat
+- `2384` — Single Arm Kettlebell Suitcase Ipsilateral Split Squat — candidates: squat, split squat
+- `2385` — Kettlebell Goblet Split Squat — candidates: squat, split squat
+- `2445` — Kettlebell Goblet Knee Over Toe Split Squat — candidates: squat, split squat
+- `2446` — Kettlebell Goblet Foot Elevated Knee Over Toe Split Squat — candidates: squat, split squat
+- `2507` — Ring L Sit Pull Up — candidates: l-sit, pull-up
+- `2514` — Clubbell Staggered Stance Rotational Clean to Forward Lunge — candidates: lunge, clean
+- `2516` — Ring Bulgarian L Sit Pull Up — candidates: l-sit, pull-up
+- `2522` — Ring Feet Elevated Pike Push Up — candidates: pike, push-up
+- `2524` — Double Dumbbell Squat Clean — candidates: squat, clean
+- `2525` — Double Dumbbell Hang Squat Clean — candidates: squat, clean
+- `2527` — Single Arm Kettlebell Ipsilateral Forward Lunge Snatch — candidates: lunge, snatch
+- `2537` — Wall Ball Isometric Split Squat Lateral Toss — candidates: squat, split squat
+- `2539` — Parallette Push Up to L Sit — candidates: l-sit, push-up
+- `2550` — Ring L Sit Dips — candidates: l-sit, dip
+- `2558` — Ring L Sit Chin Up — candidates: l-sit, chin-up
+- `2559` — Single Ring L Sit Chin Up — candidates: l-sit, chin-up
+- `2571` — Macebell Alternating 360 to Pivot Split Squat Uppercut — candidates: squat, split squat
+- `2579` — Double Kettlebell Feet Elevated Renegade Row to Push Up — candidates: push-up, row
+- `2580` — Single Arm Kettlebell Snatch to Overhead Squat — candidates: squat, snatch
+- `2590` — Bar L Sit Chin Up — candidates: l-sit, chin-up
+- `2591` — Bar L Sit Pull Up — candidates: l-sit, pull-up
+- `2594` — Barbell Squat Clean to Push Press — candidates: push press, squat, clean
+- `2595` — Barbell Squat Clean to Overhead Press — candidates: overhead press, squat, clean
+- `2596` — Barbell Power Clean to Front Rack Squat — candidates: squat, clean
+- `2597` — Barbell Hang Power Clean to Front Rack Squat — candidates: squat, clean
+- `2599` — Barbell Hang Power Clean to Push Jerk — candidates: push jerk, clean
+- `2600` — Barbell Hang Power Clean to Push Press — candidates: push press, clean
+- `2601` — Barbell Hang Power Clean to Overhead Press — candidates: overhead press, clean
+- `2602` — Barbell Hang Squat Clean to Split Jerk — candidates: squat, clean
+- `2603` — Barbell Hang Squat Clean to Push Jerk — candidates: push jerk, squat, clean
+- `2604` — Barbell Hang Squat Clean to Push Press — candidates: push press, squat, clean
+- `2605` — Barbell Hang Squat Clean to Overhead Press — candidates: overhead press, squat, clean
+- `2606` — Double Kettlebell Clean to Front Rack Squat — candidates: squat, clean
+- `2607` — Double Kettlebell Clean to Push Press — candidates: push press, clean
+- `2608` — Double Kettlebell Clean to Front Rack Alternating Forward Lunge — candidates: lunge, clean
+- `2609` — Double Kettlebell Glute Bridge Isometric Bench Press — candidates: glute bridge, bench press
+- `2613` — Bodyweight Pivot Split Squat — candidates: squat, split squat
+- `2614` — Single Arm Kettlebell Clean to Thruster — candidates: clean, thruster
+- `2615` — Single Arm Kettlebell Clean to Push Press — candidates: push press, clean
+- `2616` — Single Arm Kettlebell Clean to Push Jerk — candidates: push jerk, clean
+- `2617` — Single Arm Kettlebell Clean to Front Rack Contralateral Forward Lunge — candidates: lunge, clean
+- `2618` — Single Arm Kettlebell Clean to Front Rack Squat — candidates: squat, clean
+- `2619` — Landmine Pivot Split Squat — candidates: squat, split squat
+- `2620` — Double Kettlebell Overhead Pivot Split Squat — candidates: squat, split squat
+- `2621` — Single Arm Kettlebell Snatch to Overhead Ipsilateral Reverse Lunge — candidates: lunge, snatch
+- `2622` — Single Arm Kettlebell Outside Snatch to Overhead Contralateral Reverse Lunge — candidates: lunge, snatch
+- `2623` — Single Arm Kettlebell Outside Snatch to Overhead Ipsilateral Reverse Lunge — candidates: lunge, snatch
+- `2631` — Kettlebell Dead Clean to Horn Grip Alternating Reverse Lunge — candidates: lunge, clean
+- `2633` — Kettlebell Dead Clean to Overhead Press — candidates: overhead press, clean
+- `2750` — Single Arm Kettlebell Dead Clean to Overhead Press — candidates: overhead press, clean
+- `2751` — Single Arm Kettlebell Dead Clean to Push Press — candidates: push press, clean
+- `2752` — Single Arm Kettlebell Clean to Front Rack Ipsilateral Reverse Lunge — candidates: lunge, clean
+- `2753` — Single Arm Kettlebell Clean to Front Rack Ipsilateral Forward Lunge — candidates: lunge, clean
+- `2754` — Single Arm Kettlebell Dead Clean to Push Jerk — candidates: push jerk, clean
+- `2755` — Double Kettlebell Dead Clean to Push Jerk — candidates: push jerk, clean
+- `2758` — Single Arm Kettlebell Dead Clean to Front Rack Squat — candidates: squat, clean
+- `2759` — Single Arm Kettlebell Dead Clean to Thruster — candidates: clean, thruster
+- `2760` — Alternating Single Arm Kettlebell Dead Clean to Thruster — candidates: clean, thruster
+- `2761` — Alternating Single Arm Kettlebell Dead Clean to Overhead Press — candidates: overhead press, clean
+- `2762` — Alternating Single Arm Kettlebell Dead Clean to Push Press — candidates: push press, clean
+- `2763` — Alternating Single Arm Kettlebell Dead Clean to Push Jerk — candidates: push jerk, clean
+- `2764` — Alternating Single Arm Kettlebell Dead Clean to Front Rack Squat — candidates: squat, clean
+- `2766` — Double Kettlebell Bottoms Up Overhead Split Squat — candidates: squat, split squat
+- `2769` — Double Dumbbell Feet Elevated Renegade Row to Push Up — candidates: push-up, row
+- `2818` — Clubbell Order Pivot Split Squat — candidates: squat, split squat
+- `2819` — Macebell Order Pivot Split Squat — candidates: squat, split squat
+- `2828` — Single Arm Kettlebell Tactical Snatch to Overhead Squat — candidates: squat, snatch
+- `2838` — Alternating Single Arm Kettlebell Snatch to Overhead Squat — candidates: squat, snatch
+- `2922` — Miniband Thigh Kneeling Side Plank Hip Abduction — candidates: plank, hip abduction
+- `2928` — Cable Rope Isometric Split Squat Rotation — candidates: rotation, squat, split squat
+- `2931` — Heavy Sandbag Clean to Overhead Press — candidates: overhead press, clean
+- `2932` — Kettlebell Horn Grip Bulgarian Split Squat — candidates: squat, split squat
+- `2933` — Kettlebell Horn Grip Split Squat — candidates: squat, split squat
+- `2934` — Kettlebell Horn Grip Knee Over Toe Split Squat — candidates: squat, split squat
+- `2935` — Kettlebell Horn Grip Foot Elevated Knee Over Toe Split Squat — candidates: squat, split squat
+- `2942` — Single Arm Kettlebell Overhead Contralateral Bulgarian Split Squat — candidates: squat, split squat
+- `2943` — Single Arm Kettlebell Overhead Ipsilateral Bulgarian Split Squat — candidates: squat, split squat
+- `2987` — Alternating Single Arm Kettlebell Clean to Push Press — candidates: push press, clean
+- `2988` — Alternating Single Arm Kettlebell Clean to Overhead Press — candidates: overhead press, clean
+- `2989` — Alternating Single Arm Kettlebell Clean to Front Rack Squat — candidates: squat, clean
+- `3024` — Single Arm Kettlebell Tactical Clean to Push Jerk — candidates: push jerk, clean
+- `3025` — Single Arm Kettlebell Tactical Clean to Thruster — candidates: clean, thruster
+- `3027` — Single Arm Kettlebell Tactical Clean to Push Press — candidates: push press, clean
+- `3028` — Single Arm Kettlebell Tactical Clean to Overhead Press — candidates: overhead press, clean
+- `3029` — Single Arm Kettlebell Tactical Clean to Front Rack Squat — candidates: squat, clean
+- `3041` — Double Kettlebell Start Stop Clean to Overhead Press — candidates: overhead press, clean
+- `3042` — Double Kettlebell Start Stop Clean to Front Rack Alternating Reverse Lunge — candidates: lunge, clean
+- `3043` — Double Kettlebell Start Stop Clean to Thruster — candidates: clean, thruster
+- `3044` — Double Kettlebell Start Stop Clean to Push Jerk — candidates: push jerk, clean
+- `3046` — Double Kettlebell Start Stop Clean to Front Rack Squat — candidates: squat, clean
+- `3047` — Double Kettlebell Start Stop Clean to Push Press — candidates: push press, clean
+- `3048` — Double Kettlebell Start Stop Clean to Front Rack Alternating Forward Lunge — candidates: lunge, clean
+- `3049` — Single Arm Kettlebell Start Stop Clean to Overhead Press — candidates: overhead press, clean
+- `3050` — Single Arm Kettlebell Start Stop Clean to Front Rack Contralateral Reverse Lunge — candidates: lunge, clean
+- `3052` — Single Arm Kettlebell Start Stop Clean to Thruster — candidates: clean, thruster
+- `3053` — Single Arm Kettlebell Start Stop Clean to Push Press — candidates: push press, clean
+- `3054` — Single Arm Kettlebell Start Stop Clean to Push Jerk — candidates: push jerk, clean
+- `3055` — Single Arm Kettlebell Start Stop Clean to Front Rack Contralateral Forward Lunge — candidates: lunge, clean
+- `3056` — Single Arm Kettlebell Start Stop Clean to Front Rack Squat — candidates: squat, clean
+- `3057` — Single Arm Kettlebell Start Stop Clean to Front Rack Ipsilateral Reverse Lunge — candidates: lunge, clean
+- `3058` — Single Arm Kettlebell Start Stop Clean to Front Rack Ipsilateral Forward Lunge — candidates: lunge, clean
+- `3059` — Alternating Single Arm Kettlebell Start Stop Clean to Push Jerk — candidates: push jerk, clean
+- `3060` — Alternating Single Arm Kettlebell Start Stop Clean to Thruster — candidates: clean, thruster
+- `3062` — Alternating Single Arm Kettlebell Start Stop Clean to Push Press — candidates: push press, clean
+- `3063` — Alternating Single Arm Kettlebell Start Stop Clean to Overhead Press — candidates: overhead press, clean
+- `3064` — Alternating Single Arm Kettlebell Start Stop Clean to Front Rack Squat — candidates: squat, clean
+- `3082` — Double Kettlebell Feet Elevated Pike Push Up — candidates: pike, push-up
+- `3090` — Climbing Rope L Sit Pull Up — candidates: l-sit, pull-up
+- `3091` — Climbing Rope Seated L Sit Pull Up — candidates: l-sit, pull-up
+- `3093` — Climbing Rope Hanging L Sit Flutter Kicks — candidates: flutter kick, l-sit
+- `3110` — Slam Ball Squat Jump Overhead Slam — candidates: squat, jump
+- `3127` — Barbell Squat Clean to Squat Jerk — candidates: squat, clean
+- `3128` — Barbell Power Clean to Squat Jerk — candidates: squat, clean
+- `3129` — Barbell Hang Squat Clean to Squat Jerk — candidates: squat, clean
+- `3130` — Barbell Hang Power Clean to Squat Jerk — candidates: squat, clean
+- `3190` — Medicine Ball Isometric Split Squat Low to High Chop — candidates: wood chop, squat, split squat
+- `3192` — Wall Ball Isometric Split Squat Low to High Chop — candidates: wood chop, squat, split squat
+- `3194` — Slam Ball Isometric Split Squat Low to High Chop — candidates: wood chop, squat, split squat
+- `3196` — Dumbbell Isometric Split Squat Low to High Chop — candidates: wood chop, squat, split squat
+- `3198` — Plate Isometric Split Squat Low to High Chop — candidates: wood chop, squat, split squat
+- `3209` — Cable Rope Isometric Split Squat High to Low Chop — candidates: wood chop, squat, split squat
+- `3210` — Cable Rope Isometric Split Squat Low to High Chop — candidates: wood chop, squat, split squat
+- `3222` — Plate Hollow Body Flutter Kicks — candidates: flutter kick, hollow body
+- `3228` — Bodyweight Kneeling Side Plank Clamshell — candidates: plank, hip abduction
+
+## Unresolved Exercises
+
+- `15` — Bodyweight Seated Ab Circles
+- `18` — Bodyweight Alternating Lateral Kick Through
+- `21` — Dumbbell Crush Grip Otis Up
+- `23` — Ab Wheel Kneeling Rollout
+- `37` — Barbell Climb
+- `76` — Stability Ball Kneeling Rollout
+- `105` — Miniband 3 Way Cha Cha
+- `114` — Cable Guillotine Curl
+- `157` — Single Arm Dumbbell Seated Cuban Press
+- `158` — Bodyweight Wall Facing Handstand
+- `169` — Stability Ball Double Dumbbell W Raise
+- `179` — Single Arm Dumbbell Cuban Press
+- `183` — Double Dumbbell Incline Bench Prone Y Raise
+- `188` — Single Arm Resistance Band Half Kneeling Cuban Press
+- `189` — Double Dumbbell Cuban Press
+- `198` — Double Dumbbell Devil Press
+- `199` — Alternating Single Arm Dumbbell Devil Press
+- `201` — Double Plate Lu Raise
+- `202` — Plate Steering Wheel
+- `203` — Suspension Cuban Press
+- `221` — Macebell Ballistic Curl
+- `222` — Single Arm Indian Club Outer Heart Shaped Swing
+- `226` — Clubbell Front Flag Press
+- `227` — Single Arm Indian Club Inner Heart Shaped Swing
+- `231` — Clubbell Torch Press
+- `232` — Single Arm Clubbell Torch Press
+- `233` — Double Clubbell Torch Press
+- `236` — Barbell Rack Pull
+- `238` — Alternating Double Clubbell Torch Press
+- `256` — Single Arm Clubbell Front Flag Press
+- `257` — Double Clubbell Front Flag Press
+- `266` — Alternating Double Clubbell Front Flag Press
+- `277` — Cable Pull Through
+- `283` — Double Indian Club Overhead Arm Circles
+- `295` — Miniband Thigh Monster Walk
+- `296` — Bodyweight Quadruped Hip Extension
+- `335` — Double Indian Club Lateral Arm Circles
+- `336` — Resistance Band Shoulder Dislocates
+- `342` — Landmine Half Kneeling Oblique Twist
+- `354` — Landmine Tall Kneeling Oblique Twist
+- `358` — Single Arm Kettlebell Arm Bar
+- `380` — Ab Wheel Standing Rollout
+- `382` — Cable Tall Kneeling Pull Through
+- `389` — Stability Ball Bottoms Up
+- `390` — Stability Ball Windshield Wiper
+- `391` — Stability Ball Tall Kneeling Balance
+- `425` — Barbell Kneeling Rollout
+- `429` — Tire Sledge Hammer Staggered Stance Slam
+- `430` — Tire Macebell Staggered Stance Slam
+- `447` — Double Plate Seated Lu Raise
+- `457` — Battle Rope Power Slam
+- `458` — Bodyweight Manna
+- `459` — Ring Tuck Back Lever
+- `460` — Ring Advanced Tuck Back Lever
+- `461` — Ring Straddle Back Lever
+- `462` — Ring Half Lay Back Lever
+- `463` — Ring Single Leg Out Back Lever
+- `464` — Ring Full Back Lever
+- `467` — Ring Handstand Lower to Back Lever
+- `468` — Ring Tuck Front Lever
+- `469` — Ring Advanced Tuck Front Lever
+- `470` — Ring Straddle Front Lever
+- `471` — Ring Half Lay Front Lever
+- `472` — Ring Single Leg Out Front Lever
+- `473` — Ring Full Front Lever
+- `474` — Ring Front Lever Pull to Inverted Hang
+- `475` — Ring Inverted Hang
+- `476` — Single Arm Barbell Kneeling Rollout
+- `477` — Single Arm Barbell Standing Rollout
+- `478` — Ring Circle Front Lever
+- `488` — Double Plate Incline Bench Prone Y Raise
+- `493` — Battle Rope Alternating Outward Circle
+- `494` — Battle Rope Alternating Inward Circle
+- `495` — Ring Support Hold
+- `543` — Single Arm Kettlebell Single Leg Standing Bent Knee Around The World
+- `568` — Single Arm Kettlebell Front Rack Carry
+- `572` — Single Arm Kettlebell Bottoms Up Front Rack Carry
+- `573` — Double Kettlebell Bottoms Up Front Rack Carry
+- `582` — Parallette Tuck Planche
+- `587` — Landmine Standing Oblique Twist
+- `597` — Bodyweight Loaded Beast to Alternating Kick Through
+- `603` — Parallette V Sit
+- `606` — Double Kettlebell Split Jerk
+- `607` — Double Kettlebell High Pull
+- `615` — Superband Pull Through
+- `616` — Miniband Quadruped Hip Extension
+- `624` — Superband Shoulder Dislocates
+- `625` — Superband Alternating Shoulder Dislocates
+- `626` — Superband Prone Shoulder Dislocates
+- `628` — Resistance Band Prone Shoulder Dislocates
+- `629` — Resistance Band Alternating Shoulder Dislocates
+- `638` — Barbell Standing Rollout
+- `648` — Bodyweight Wall Assisted Hip Airplane
+- `649` — Superband Single Leg Tibialis Raise
+- `671` — Plate Seated Steering Wheel
+- `702` — Bodyweight Bent Arm Press Handstand
+- `712` — Bodyweight Chest Roll to Straight Body Press Handstand
+- `714` — Ring Bent Arm Bent Body Press Handstand
+- `718` — Ring Handstand to Elbow Lever to Handstand
+- `726` — Single Arm Kettlebell Staggered Stance Swing
+- `727` — Alternating Single Arm Kettlebell Alternating Staggered Stance Swing
+- `728` — Single Arm Kettlebell Half Kneeling Swing
+- `729` — Double Kettlebell Outside Swing
+- `732` — Single Arm Kettlebell Side Swing
+- `740` — Ring Back Lever Pullout
+- `743` — Ring German Hang Pullout
+- `745` — Single Arm Kettlebell Side to Side Swing
+- `756` — Single Arm Kettlebell Split Jerk
+- `757` — Parallette Stalder Press to Handstand
+- `762` — Ring Iron Cross
+- `782` — Barbell Sots Press
+- `785` — Alternating Single Arm Kettlebell Around the World High Catch
+- `786` — Alternating Single Arm Kettlebell Tall Kneeling Around the World High Catch
+- `787` — Single Arm Kettlebell Around the World
+- `792` — Alternating Single Arm Kettlebell Around the World
+- `793` — Single Arm Kettlebell Tall Kneeling Around the World
+- `794` — Alternating Single Arm Tall Kneeling Around the World
+- `804` — Barbell Seated Wrist Curl
+- `812` — Kettlebell Start Stop Swing
+- `828` — Alternating Single Arm Kettlebell Half Kneeling Around the World High Catch
+- `832` — Ring Kneeling Rollout
+- `833` — Single Arm Ring Kneeling Rollout
+- `834` — Ring Standing Rollout
+- `837` — Single Arm Kettlebell Bent Press
+- `847` — Plate Otis Up
+- `863` — Ring Skin the Cat
+- `888` — Bodyweight Dragon Flag
+- `892` — Parallette Full Planche
+- `894` — Ring Inverted Iron Cross
+- `896` — Ring Tuck Planche
+- `897` — Barbell Seated Reverse Grip Wrist Curl
+- `898` — Ring Full Planche
+- `901` — Ring Grip Full Planche
+- `902` — Bodyweight Full Planche
+- `908` — Parallette Straddle Planche
+- `909` — Single Arm Kettlebell Sots Press
+- `910` — Ring Straddle Planche
+- `922` — Double Kettlebell Sots Press
+- `923` — Alternating Double Kettlebell Sots Press
+- `924` — Double Kettlebell Seesaw Sots Press
+- `927` — Parallette Crow Pose
+- `932` — Suspension Single Leg Standing Bent Knee Y Raise
+- `935` — Barbell Overhead March
+- `936` — Single Arm Barbell Overhead March
+- `945` — Suspension Single Leg Standing Bent Knee Cuban Press
+- `953` — Double Kettlebell Otis Up
+- `954` — Single Arm Kettlebell Otis Up
+- `955` — Kettlebell Horn Grip Otis Up
+- `956` — Double Kettlebell Bottoms Up Otis Up
+- `957` — Single Arm Kettlebell Bottoms Up Otis Up
+- `961` — Ring Hanging Knees to Elbows
+- `962` — Single Arm Plate Teacup
+- `966` — Bodyweight Alternating Shin Box Hip Extension
+- `985` — Double Kettlebell Dragon Flag
+- `994` — Double Kettlebell Bottoms Up Front Rack March
+- `995` — Double Kettlebell Bottoms Up Overhead March
+- `997` — Battle Rope Single Leg Standing Alternating Wave
+- `1005` — Macebell 360
+- `1007` — Single Arm Macebell 360
+- `1012` — Kettlebell Half Kneeling Rotational Swing
+- `1017` — Double Kettlebell Front Rack March
+- `1018` — Double Kettlebell Suitcase March
+- `1021` — Double Kettlebell Front Rack Alternating Shin Box Hip Extension
+- `1022` — Double Kettlebell Overhead Alternating Shin Box Hip Extension
+- `1025` — Kettlebell Staggered Stance Rotational Swing
+- `1033` — Ring Hanging Knees to Wrists
+- `1035` — Macebell 10 to 2
+- `1041` — Macebell Single Leg Standing Bent Knee Ballistic Curl
+- `1045` — Alternating Single Arm Kettlebell Knee Hover Quadruped Pull Through
+- `1046` — Single Arm Kettlebell High Pull
+- `1047` — Double Indian Club Outer Heart Shaped Swing
+- `1053` — Single Arm Kettlebell Single Leg Balance Transfer
+- `1057` — Macebell Alternating 360
+- `1058` — Clubbell Shield Cast
+- `1059` — Single Arm Clubbell Shield Cast
+- `1062` — Alternating Double Clubbell Shield Cast
+- `1063` — Double Clubbell Side Shoulder Cast
+- `1065` — Double Clubbell Side Shoulder Cast to Side Flag Press
+- `1066` — Clubbell Mill
+- `1067` — Clubbell Half Kneeling Shield Cast
+- `1068` — Double Clubbell Iron Cross
+- `1069` — Double Clubbell Half Kneeling Iron Cross
+- `1070` — Clubbell Gamma Cast
+- `1071` — Clubbell Half Kneeling Gamma Cast
+- `1072` — Double Clubbell Side Flag Press
+- `1075` — Double Indian Club Inner Heart Shaped Swing
+- `1076` — Alternating Double Indian Club Inner Heart Shaped Swing
+- `1077` — Alternating Double Clubbell Side Flag Press
+- `1078` — Single Arm Clubbell Side Flag Press
+- `1079` — Single Arm Clubbell Inside Circle
+- `1080` — Alternating Double Clubbell Inside Circle
+- `1081` — Single Arm Clubbell Side Shoulder Cast
+- `1083` — Single Arm Clubbell Reverse Mill
+- `1085` — Clubbell Tall Kneeling Gamma Cast
+- `1086` — Clubbell Inside Circle
+- `1087` — Clubbell Tall Kneeling Shield Cast
+- `1089` — Clubbell Single Leg Standing Bent Knee Shield Cast
+- `1090` — Single Arm Clubbell Tall Kneeling Shield Cast
+- `1091` — Single Arm Clubbell Mill
+- `1093` — Double Clubbell Single Leg Standing Bent Knee Iron Cross
+- `1096` — Double Clubbell Mill
+- `1097` — Alternating Single Arm Clubbell Mill
+- `1099` — Clubbell Single Leg Standing Bent Knee Gamma Cast
+- `1100` — Macebell Alternating 360 to Ballistic Curl
+- `1103` — Single Arm Clubbell Side Swing
+- `1104` — Single Arm Clubbell Inside Pendulum
+- `1105` — Double Clubbell Swipe
+- `1106` — Single Arm Clubbell Swipe
+- `1107` — Single Arm Clubbell Cross Body Swipe
+- `1109` — Single Arm Clubbell Inside Circle to Shield Cast
+- `1111` — Single Arm Clubbell Inside Circle to Outside Circle
+- `1112` — Clubbell Inside Circle to Outside Circle
+- `1114` — Single Arm Clubbell Side to Side Swing
+- `1115` — Alternating Single Arm Clubbell Side to Side Swing
+- `1116` — Clubbell Alternating Inside Pendulum to Gamma Cast
+- `1117` — Single Arm Clubbell Single Leg Standing Bent Knee Contralateral Shield Cast
+- `1118` — Bar Skin the Cat
+- `1120` — Single Arm Clubbell Inside Circle to Front Flag Press
+- `1124` — Miniband Supine Alternating Hip Flexion
+- `1130` — Single Arm Clubbell Single Leg Standing Bent Knee Ipsilateral Shield Cast
+- `1133` — Alternating Single Arm Macebell 10 to 2
+- `1141` — Single Arm Kettlebell Bottoms Up Arm Bar
+- `1144` — Bodyweight Pseudo Planche Lean
+- `1145` — Macebell 360 to Single Arm 360
+- `1155` — Bulgarian Bag Side to Side Swing
+- `1166` — Bulgarian Bag Swipe
+- `1171` — Bulgarian Bag Swing
+- `1176` — Battle Rope Single Leg Standing Double Wave
+- `1177` — Battle Rope Single Leg Standing Power Slam
+- `1179` — Double Clubbell Swipe to Alternating Shield Cast
+- `1183` — Battle Rope Single Leg Standing Clap
+- `1184` — Single Arm Macebell Mill
+- `1236` — Double Kettlebell Bottoms Up Split Jerk
+- `1249` — Heavy Sandbag Bear Hug Carry
+- `1252` — Single Arm Kettlebell Bottoms Up Split Jerk
+- `1257` — Heavy Sandbag Shoulder Carry
+- `1258` — Double Dumbbell Front Rack Carry
+- `1259` — Single Arm Dumbbell Front Rack Carry
+- `1260` — Double Clubbell Order Carry
+- `1261` — Single Arm Clubbell Order Carry
+- `1264` — Barbell Front Rack Carry
+- `1267` — Single Arm Kettlebell Suitcase March
+- `1268` — Single Arm Kettlebell Bottoms Up Overhead March
+- `1269` — Single Arm Kettlebell Bottoms Up Front Rack March
+- `1284` — Heavy Sandbag Over the Shoulder
+- `1286` — Heavy Sandbag Alternating Over the Shoulder
+- `1289` — Single Arm Macebell Reverse Mill
+- `1301` — Alternating Single Arm Clubbell Reverse Mill
+- `1302` — Macebell Mill
+- `1309` — Bodyweight Straddle Planche
+- `1314` — Kettlebell Single Leg Standing Hip Flexion
+- `1316` — Alternating Single Arm Macebell 360
+- `1320` — Barbell Zercher Carry
+- `1325` — Single Arm Dumbbell Sots Press
+- `1326` — Double Dumbbell Sots Press
+- `1342` — Double Kettlebell Front Rack Carry
+- `1347` — Single Arm Kettlebell Half Kneeling Bent Press
+- `1352` — Bar Advanced Tuck Back Lever
+- `1353` — Bar Advanced Tuck Front Lever
+- `1354` — Alternating Double Dumbbell Sots Press
+- `1355` — Double Dumbbell Seesaw Sots Press
+- `1357` — Bar Circle Front Lever
+- `1360` — Alternating Double Indian Club Outer Heart Shaped Swing
+- `1361` — Double Indian Club Parallel Swing
+- `1363` — Bar Front Lever Pull to Inverted Hang
+- `1364` — Bar Full Back Lever
+- `1365` — Bar Full Front Lever
+- `1368` — Bar Half Lay Back Lever
+- `1369` — Bar Half Lay Front Lever
+- `1371` — Bar Hanging Knees to Elbows
+- `1372` — Bar Hanging Knees to Wrists
+- `1374` — Bar Hanging Toes to Bar
+- `1376` — Bar Inverted Hang
+- `1382` — Single Arm Macebell Bull Whip
+- `1383` — Bar Single Leg Out Back Lever
+- `1384` — Bar Single Leg Out Front Lever
+- `1386` — Bar Straddle Back Lever
+- `1387` — Bar Straddle Front Lever
+- `1390` — Bar Tuck Back Lever
+- `1392` — Bar Tuck Front Lever
+- `1400` — Ring Shoulder Stand
+- `1401` — Ring Strap Handstand
+- `1402` — Ring Handstand
+- `1404` — Bodyweight Straddle Press Handstand
+- `1418` — Double Clubbell Order March
+- `1419` — Single Arm Clubbell Order March
+- `1423` — Ring Strict Muscle Up
+- `1429` — Single Arm Clubbell Inside Pendulum to Outside Pendulum
+- `1430` — Clubbell Inside Pendulum
+- `1431` — Clubbell Inside Pendulum to Outside Pendulum
+- `1432` — Single Arm Clubbell Outside Circle
+- `1433` — Alternating Double Clubbell Outside Circle
+- `1434` — Double Clubbell Inside Circle to Outside Circle
+- `1438` — Parallette Straddle Press to Handstand
+- `1439` — Double Dumbbell Suitcase March
+- `1440` — Single Arm Dumbbell Suitcase March
+- `1441` — Double Dumbbell Front Rack March
+- `1442` — Single Arm Dumbbell Front Rack March
+- `1443` — Double Dumbbell Overhead March
+- `1444` — Single Arm Dumbbell Overhead March
+- `1445` — Barbell Front Rack March
+- `1446` — Barbell Back Rack March
+- `1454` — Parallette Freestanding Handstand
+- `1468` — Single Arm Kettlebell Bottoms Up Bent Press
+- `1469` — Single Arm Kettlebell Bottoms Up Half Kneeling Bent Press
+- `1471` — Double Kettlebell Overhead March
+- `1472` — Single Arm Kettlebell Overhead March
+- `1540` — Clubbell Order March
+- `1558` — Bodyweight Tuck Planche
+- `1577` — Bar Strict Muscle Up
+- `1580` — Double Clubbell Asynchronous Mill
+- `1619` — Clubbell Outside Circle
+- `1620` — Single Arm Macebell Order Carry
+- `1621` — Clubbell Order Carry
+- `1622` — Macebell Order Carry
+- `1623` — Macebell Order March
+- `1624` — Single Arm Macebell Order March
+- `1628` — Stability Ball T's Y's I's
+- `1637` — Stability Ball Double Dumbbell Seated Arnold Press
+- `1642` — Double Dumbbell Standing Scaption
+- `1643` — EZ Bar Kneeling Rollout
+- `1644` — EZ Bar Standing Rollout
+- `1645` — Double Dumbbell Seated Scaption
+- `1646` — Stability Ball Double Dumbbell Seated Scaption
+- `1654` — Dumbbell Waiter Curl
+- `1655` — Cable Straight Bar Drag Curl
+- `1665` — Tire Alternating Toe Taps Around the World
+- `1668` — Tire Carry
+- `1671` — Barbell Back Rack Carry
+- `1682` — Double Clubbell Inside Pendulum
+- `1683` — Single Arm Clubbell Outside Pendulum
+- `1684` — Double Clubbell Outside Pendulum
+- `1685` — Double Clubbell Inside Pendulum to Outside Pendulum
+- `1686` — Clubbell Outside Pendulum
+- `1687` — Double Clubbell Inside Circle
+- `1688` — Double Clubbell Outside Circle
+- `1689` — Clubbell Side to Side Swing
+- `1701` — Tire Flip
+- `1728` — Bodyweight Wall Supported Tibialis Raise
+- `1729` — Cable Seated Tibialis Raise
+- `1730` — Cable Seated Single Leg Tibialis Raise
+- `1732` — Dumbbell Seated Tibialis Raise
+- `1738` — Tire Leg Press
+- `1781` — Barbell Split Jerk
+- `1784` — Barbell Power Jerk
+- `1787` — Bodyweight Seated Wall Angels
+- `1791` — Suspension Y Raise
+- `1792` — Bodyweight Standing Wall Angels
+- `1795` — Bodyweight Duck Walk
+- `1798` — Double Dumbbell Split Jerk
+- `1801` — Single Arm Dumbbell Split Jerk
+- `1823` — Battle Rope Alternating Wave
+- `1837` — Single Arm Kettlebell Outside Swing
+- `1905` — Trap Bar Rack Pull
+- `1917` — Battle Rope Alternating Side Slam
+- `1925` — Resistance Band Y Raise
+- `1930` — Resistance Band Cuban Press
+- `1932` — Resistance Band Tall Kneeling Cuban Press
+- `1933` — Superband Pull Apart
+- `1994` — Single Arm Dumbbell Bent Press
+- `1995` — Single Arm Dumbbell Half Kneeling Bent Press
+- `2015` — Battle Rope Double Wave
+- `2035` — Kettlebell Seated Single Leg Tibialis Raise
+- `2040` — Single Arm Macebell Inside Circle
+- `2041` — Single Arm Macebell Outside Circle
+- `2042` — Single Arm Macebell Inside Circle to Outside Circle
+- `2043` — Macebell Inside Circle
+- `2044` — Macebell Outside Circle
+- `2045` — Macebell Inside Circle to Outside Circle
+- `2046` — Battle Rope Clap
+- `2047` — Battle Rope Inward Circle
+- `2048` — Battle Rope Outward Circle
+- `2138` — Resistance Band Pull Apart
+- `2169` — Miniband Ankle Monster Walk
+- `2248` — Double Dumbbell Arnold Press
+- `2249` — Alternating Double Dumbbell Arnold Press
+- `2250` — Double Dumbbell Seated Arnold Press
+- `2251` — Alternating Double Dumbbell Seated Arnold Press
+- `2256` — Wall Ball Toss
+- `2259` — Wall Ball Lateral Toss
+- `2262` — Double Dumbbell Tall Kneeling Arnold Press
+- `2367` — Alternating Double Dumbbell Tall Kneeling Arnold Press
+- `2372` — Double Kettlebell Gunslinger
+- `2386` — Kettlebell Horn Grip March
+- `2448` — Ring Maltese
+- `2492` — Bodyweight Freestanding Handstand
+- `2493` — Bodyweight Wall Eccentric Straddle Press Handstand
+- `2494` — Kettlebell Horn Grip Carry
+- `2495` — Kettlebell Goblet Carry
+- `2496` — Dumbbell Goblet Carry
+- `2504` — Single Arm Kettlebell Start Stop Swing
+- `2505` — Alternating Single Arm Kettlebell Start Stop Swing
+- `2506` — Double Kettlebell Start Stop Swing
+- `2512` — Clubbell Staggered Stance Rotational Swing
+- `2526` — Single Arm Landmine Split Jerk
+- `2528` — Clubbell Hammer Swing
+- `2529` — Single Arm Clubbell Hammer Swing
+- `2530` — Double Clubbell Hammer Swing
+- `2536` — Wall Ball Half Kneeling Lateral Toss
+- `2538` — Superband Assisted Bar Muscle Up
+- `2540` — Single Arm Barbell Bent Press
+- `2541` — Single Arm Kettlebell Bottoms Up Sots Press
+- `2542` — Double Kettlebell Bottoms Up Sots Press
+- `2543` — Alternating Double Kettlebell Bottoms Up Sots Press
+- `2544` — Double Kettlebell Bottoms Up Seesaw Sots Press
+- `2566` — Single Arm Macebell Single Leg Standing Bent Knee Contralateral 360
+- `2567` — Macebell Inside Circle to 360
+- `2572` — Double Clubbell Single Leg Standing Bent Knee Side Shoulder Cast to Side Flag Press
+- `2573` — Macebell Alternating 360 to Front Flag Press
+- `2574` — Double Indian Club Crescent Swing
+- `2575` — Single Arm Macebell Inside Circle to 360
+- `2576` — Bulgarian Bag Spin
+- `2577` — Bulgarian Bag Alternating Spin
+- `2624` — Alternating Single Arm Kettlebell Outside Swing
+- `2625` — Kettlebell Half Kneeling Swing
+- `2626` — Heavy Sandbag Shoulder March
+- `2627` — Heavy Sandbag Bear Hug March
+- `2628` — Heavy Sandbag Bear Hug Roll
+- `2672` — Single Arm Clubbell Mill to Reverse Mill
+- `2673` — Single Arm Macebell Mill to Reverse Mill
+- `2674` — Alternating Single Arm Macebell Mill
+- `2748` — Alternating Single Arm Macebell Reverse Mill
+- `2749` — Ring Grip Straddle Planche
+- `2765` — Single Arm Macebell Bull Whip to Mill
+- `2816` — Clubbell Swing
+- `2820` — Bodyweight Plate Assisted Hip Airplane
+- `2836` — Clubbell Inside Circle to Shield Cast
+- `2837` — Alternating Single Arm Clubbell Inside Circle to Shield Cast
+- `2841` — Macebell Single Leg Standing Bent Knee 360
+- `2842` — Single Arm Macebell Single Leg Standing Bent Knee Ipsilateral 360
+- `2843` — Alternating Single Arm Macebell 360 to Ballistic Curl
+- `2913` — Kettlebell Goblet March
+- `2914` — Dumbbell Goblet March
+- `2915` — Dumbbell Crush Grip Overhead March
+- `2926` — Single Arm Dumbbell Incline Bench Powell Raise
+- `2929` — Double Dumbbell Tall Kneeling Cuban Press
+- `3002` — Suspension Kneeling Rollout
+- `3019` — Sled Push
+- `3020` — Sled Rope Pull
+- `3021` — Sled Rope Seated Pull
+- `3022` — Sled Forward Drag
+- `3023` — Single Arm Kettlebell Front Rack March
+- `3034` — Single Arm Cable Bayesian Curl
+- `3070` — Sled Reverse Drag
+- `3080` — Double Dumbbell Seated Cuban Press
+- `3087` — Single Arm Barbell Half Kneeling Bent Press
+- `3095` — Climbing Rope Legless Climb
+- `3096` — Climbing Rope J Hook Climb
+- `3097` — Climbing Rope S Wrap Climb
+- `3100` — Barbell Zercher March
+- `3101` — Bodyweight March
+- `3105` — Single Arm Suspension Kneeling Rollout
+- `3107` — Slam Ball Overhead Slam
+- `3108` — Slam Ball Tall Kneeling Overhead Slam
+- `3109` — Slam Ball Alternating Rotational Overhead Slam
+- `3111` — Slam Ball Tall Kneeling Alternating Rotational Overhead Slam
+- `3114` — Double Cable Bayesian Curl
+- `3117` — Bar Windshield Wiper
+- `3118` — Ring Windshield Wiper
+- `3119` — Bodyweight Windshield Wiper
+- `3120` — Bodyweight Bent Knee Windshield Wiper
+- `3121` — Barbell Windshield Wiper
+- `3122` — Bar Bent Knee Windshield Wiper
+- `3123` — Ring Bent Knee Windshield Wiper
+- `3124` — Sled Lateral Drag
+- `3132` — Plate Overhead March
+- `3133` — Slider Body Saw
+- `3140` — Suspension Body Saw
+- `3142` — Miniband March
+- `3143` — Sandbag Front Rack March
+- `3144` — Sandbag Shoulder March
+- `3145` — Sandbag Overhead March
+- `3146` — Sandbag Back Rack March
+- `3147` — Dumbbell Crush Grip Front Rack March
+- `3148` — Bulgarian Bag Back Rack March
+- `3154` — Landmine Goblet March
+- `3155` — Landmine Overhead March
+- `3156` — Single Arm Landmine Suitcase March
+- `3157` — Bulgarian Bag Overhead March
+- `3158` — Superband Tall Kneeling Pull Through
+- `3181` — Stability Ball Body Saw
+- `3184` — Medicine Ball Otis Up
+- `3185` — Slam Ball Otis Up
+- `3186` — Ring Body Saw
+- `3187` — Stability Ball Kneeling Body Saw
+- `3199` — Wall Ball Body Saw
+- `3203` — Climbing Rope Hanging Toes to Rope
+- `3211` — Landmine Kneeling Rollout
+- `3212` — Single Arm Landmine Kneeling Rollout
+- `3213` — Slider Kneeling Rollout
+- `3214` — Slider Standing Rollout
+- `3215` — Single Arm Slider Kneeling Rollout
+- `3216` — Suspension Standing Rollout
+- `3217` — Single Arm Ring Standing Rollout
+- `3218` — Single Arm Slider Standing Rollout
+- `3219` — Single Arm Suspension Standing Rollout
+- `3220` — Landmine Standing Rollout
+- `3221` — Single Arm Landmine Standing Rollout
+- `3242` — Sled Sprint

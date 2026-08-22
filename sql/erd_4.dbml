@@ -1,0 +1,241 @@
+Project workout_logger_conceptual_erd_4 {
+  database_type: 'PostgreSQL'
+  Note: 'Lean operational ERD. Raw user words are retained, accepted workout data is canonical, and parser execution details live in external observability tooling.'
+}
+
+enum measurement_type {
+  reps
+  duration
+  both
+  unknown
+}
+
+enum movement_type {
+  push
+  pull
+  other
+  unknown
+}
+
+enum laterality_type {
+  bilateral
+  unilateral
+  contralateral
+  alternating
+  left
+  right
+  unknown
+}
+
+enum user_exercise_status {
+  active
+  archived
+}
+
+enum alias_kind {
+  alternate_name
+  abbreviation
+  translation
+  slang
+  user_term
+}
+
+enum parse_status {
+  unparsed
+  parsed
+  needs_review
+  confirmed
+  failed
+}
+
+enum rep_scope {
+  total
+  per_side
+  per_limb
+  alternating
+  unknown
+}
+
+enum side {
+  left
+  right
+  bilateral
+  alternating
+}
+
+Table users {
+  id uuid [pk, not null]
+  username varchar(100) [not null, unique]
+  user_status varchar(30) [not null, default: 'active']
+  created_at timestamptz [not null]
+
+  Note: 'Application users and ownership root.'
+}
+
+Table global_exercise {
+  id uuid [pk, not null]
+  canonical_name varchar(255) [not null, unique]
+  description text
+  measurement_type measurement_type [not null]
+  movement_type movement_type [not null]
+  body_region varchar(100)
+  equipment varchar(100)
+  laterality laterality_type [not null]
+  created_at timestamptz [not null]
+  updated_at timestamptz [not null]
+
+  indexes {
+    body_region
+    movement_type
+    equipment
+  }
+
+  Note: 'Curated global catalog. External exercise databases are maintained separately and added through an explicit migration and validation process.'
+}
+
+Table global_exercise_alias {
+  id uuid [pk, not null]
+  global_exercise_id uuid [not null]
+  alias varchar(255) [not null]
+  locale varchar(20)
+  alias_kind alias_kind [not null]
+  created_at timestamptz [not null]
+
+  indexes {
+    alias
+    (global_exercise_id, alias, locale) [unique]
+  }
+
+  Note: 'Global alternate names used during exercise identification.'
+}
+
+Table user_exercise {
+  id uuid [pk, not null]
+  user_id uuid [not null]
+  global_exercise_id uuid
+  name varchar(255) [not null]
+  measurement_type measurement_type [not null, default: 'unknown']
+  movement_type movement_type [not null, default: 'unknown']
+  laterality laterality_type [not null, default: 'unknown']
+  body_region varchar(100)
+  equipment varchar(100)
+  description text
+  notes text
+  status user_exercise_status [not null, default: 'active']
+  created_at timestamptz [not null]
+  updated_at timestamptz [not null]
+
+  indexes {
+    (user_id, name) [unique]
+    global_exercise_id
+    user_id
+    movement_type
+    body_region
+    equipment
+    status
+  }
+
+  Note: 'The user-facing exercise record. Details are strict user-layer columns, so custom exercises and weakly matched exercises remain useful without requiring global data.'
+}
+
+Table user_exercise_alias {
+  id uuid [pk, not null]
+  user_exercise_id uuid [not null]
+  alias varchar(255) [not null]
+  locale varchar(20)
+  alias_kind alias_kind [not null]
+  is_primary boolean [not null, default: false]
+  created_at timestamptz [not null]
+
+  indexes {
+    (user_exercise_id, alias, locale) [unique]
+    alias
+  }
+
+  Note: 'Names and shorthand that this specific user actually uses.'
+}
+
+Table workout_session {
+  id uuid [pk, not null]
+  user_id uuid [not null]
+  occurred_at timestamptz [not null]
+  session_name varchar(150)
+  raw_input_text text
+  raw_audio_uri varchar(500)
+  notes text
+  parse_status parse_status [not null, default: 'unparsed']
+  parser_run_id uuid
+  created_at timestamptz [not null]
+  updated_at timestamptz [not null]
+
+  indexes {
+    user_id
+    occurred_at
+    parse_status
+    parser_run_id
+  }
+
+  Note: 'Workout event and preserved human input. parser_run_id is an external observability lookup ID, not a foreign key in the operational database.'
+}
+
+Table workout_exercise {
+  id uuid [pk, not null]
+  workout_session_id uuid [not null]
+  user_exercise_id uuid [not null]
+  notes text
+  created_at timestamptz [not null]
+
+  indexes {
+    workout_session_id
+    user_exercise_id
+  }
+
+  Note: 'Exercise occurrence and parsing/correction boundary. It intentionally has no order; only sets are ordered.'
+}
+
+Table workout_set {
+  id uuid [pk, not null]
+  workout_exercise_id uuid [not null]
+  order_in_session integer [not null]
+  reps integer
+  duration_seconds integer
+  load_value decimal(10,3)
+  load_unit varchar(30)
+  rep_scope rep_scope [not null, default: 'unknown']
+  side side
+  rest_after_seconds integer
+  notes text
+  details_json jsonb
+  created_at timestamptz [not null]
+
+  indexes {
+    workout_exercise_id
+    order_in_session
+  }
+
+  checks {
+    `order_in_session > 0` [name: 'chk_workout_set_order_positive']
+    `reps IS NULL OR reps >= 0` [name: 'chk_workout_set_reps_nonnegative']
+    `duration_seconds IS NULL OR duration_seconds >= 0` [name: 'chk_workout_set_duration_nonnegative']
+    `load_value IS NULL OR load_value >= 0` [name: 'chk_workout_set_load_nonnegative']
+    `rest_after_seconds IS NULL OR rest_after_seconds >= 0` [name: 'chk_workout_set_rest_nonnegative']
+  }
+
+  Note: 'Canonical performed set. order_in_session is the only ordering mechanism, allowing supersets and interleaved exercises. notes preserves authentic human wording; details_json stores structured extensions.'
+}
+
+Ref: global_exercise_alias.global_exercise_id > global_exercise.id [delete: cascade]
+
+Ref: user_exercise.user_id > users.id [delete: cascade]
+Ref: user_exercise.global_exercise_id > global_exercise.id [delete: set null]
+Ref: user_exercise_alias.user_exercise_id > user_exercise.id [delete: cascade]
+
+Ref: workout_session.user_id > users.id [delete: cascade]
+Ref: workout_exercise.workout_session_id > workout_session.id [delete: cascade]
+Ref: workout_exercise.user_exercise_id > user_exercise.id [delete: restrict]
+Ref: workout_set.workout_exercise_id > workout_exercise.id [delete: cascade]
+
+// Parser execution logs, prompts, candidates, scores, and model metadata live in external observability tooling.
+// workout_session.parser_run_id is the single cross-system lookup handle.
+// order_in_session is unique within its workout session conceptually; the set reaches the session through workout_exercise.
+// If strict database enforcement is required later, it can be implemented with a trigger or a deliberate session-key design.

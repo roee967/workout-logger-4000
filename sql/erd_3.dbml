@@ -1,0 +1,423 @@
+Project workout_logger_conceptual_erd_3 {
+  database_type: 'PostgreSQL'
+  Note: 'Conceptual ERD v3. Raw user words are evidence, parser tables explain decisions, and workout tables are the current canonical interpretation.'
+}
+
+enum measurement_type {
+  reps
+  duration
+  both
+  unknown
+}
+
+enum movement_type {
+  push
+  pull
+  other
+  unknown
+}
+
+enum laterality_type {
+  bilateral
+  unilateral
+  contralateral
+  alternating
+  left
+  right
+  unknown
+}
+
+enum user_exercise_status {
+  active
+  archived
+  merged
+}
+
+enum alias_kind {
+  alternate_name
+  abbreviation
+  translation
+  slang
+  user_term
+}
+
+enum mapping_status {
+  proposed
+  confirmed
+  rejected
+  needs_review
+}
+
+enum mapping_method {
+  manual
+  alias
+  rule
+  similarity
+  model
+  other
+}
+
+enum detail_origin {
+  user
+  global_match
+  system_inference
+  user_confirmation
+}
+
+enum detail_status {
+  proposed
+  confirmed
+  superseded
+  rejected
+}
+
+enum parse_status {
+  unparsed
+  parsed
+  needs_review
+  confirmed
+  failed
+}
+
+enum parser_run_status {
+  running
+  completed
+  failed
+  partial
+}
+
+enum parser_stage {
+  workout_extraction
+  user_exercise_matching
+  global_exercise_matching
+  user_detail_inference
+}
+
+enum parser_target_type {
+  workout_session
+  workout_exercise
+  workout_set
+  user_exercise
+}
+
+enum parser_candidate_type {
+  parsed_field
+  user_exercise
+  global_exercise
+  user_exercise_detail
+}
+
+enum parser_decision {
+  accepted
+  needs_review
+  rejected
+}
+
+enum rep_scope {
+  total
+  per_side
+  per_limb
+  alternating
+  unknown
+}
+
+enum side {
+  left
+  right
+  bilateral
+  alternating
+}
+
+Table users {
+  id uuid [pk, not null]
+  username varchar(100) [not null, unique]
+  user_status varchar(30) [not null, default: 'active']
+  created_at timestamptz [not null]
+
+  Note: 'Application users and ownership root.'
+}
+
+Table global_exercise {
+  id uuid [pk, not null]
+  canonical_name varchar(255) [not null, unique]
+  description text
+  measurement_type measurement_type [not null]
+  movement_type movement_type [not null]
+  body_region varchar(100)
+  equipment varchar(100)
+  laterality laterality_type [not null]
+  created_at timestamptz [not null]
+  updated_at timestamptz [not null]
+
+  indexes {
+    body_region
+    movement_type
+    equipment
+  }
+
+  Note: 'Curated global catalog. External exercise databases are maintained separately and migrated into this table through an explicit process.'
+}
+
+Table global_exercise_alias {
+  id uuid [pk, not null]
+  global_exercise_id uuid [not null]
+  alias varchar(255) [not null]
+  locale varchar(20)
+  alias_kind alias_kind [not null]
+  created_at timestamptz [not null]
+
+  indexes {
+    alias
+    (global_exercise_id, alias, locale) [unique]
+  }
+
+  Note: 'Stable alternate names used to identify global exercises.'
+}
+
+Table user_exercise {
+  id uuid [pk, not null]
+  user_id uuid [not null]
+  name varchar(255) [not null]
+  notes text
+  status user_exercise_status [not null]
+  created_at timestamptz [not null]
+  updated_at timestamptz [not null]
+
+  indexes {
+    (user_id, name) [unique]
+    user_id
+    status
+  }
+
+  Note: 'The identity in the user\'s own vocabulary. It may exist without a global match.'
+}
+
+Table user_exercise_alias {
+  id uuid [pk, not null]
+  user_exercise_id uuid [not null]
+  alias varchar(255) [not null]
+  locale varchar(20)
+  alias_kind alias_kind [not null]
+  is_primary boolean [not null, default: false]
+  created_at timestamptz [not null]
+
+  indexes {
+    (user_exercise_id, alias, locale) [unique]
+    alias
+  }
+
+  Note: 'Names and shorthand that this specific user actually uses.'
+}
+
+Table user_exercise_detail {
+  id uuid [pk, not null]
+  user_exercise_id uuid [not null, unique]
+  measurement_type measurement_type [not null]
+  movement_type movement_type [not null]
+  laterality laterality_type [not null]
+  body_region varchar(100)
+  equipment varchar(100)
+  description text
+  origin detail_origin [not null]
+  status detail_status [not null]
+  parser_candidate_id uuid
+  created_at timestamptz [not null]
+  updated_at timestamptz [not null]
+
+  indexes {
+    movement_type
+    body_region
+    equipment
+    status
+  }
+
+  Note: 'Strict user-layer exercise details. Global data can suggest values, but values here become the user-facing details only through a recorded decision.'
+}
+
+Table user_exercise_global_match {
+  id uuid [pk, not null]
+  user_exercise_id uuid [not null]
+  global_exercise_id uuid [not null]
+  match_status mapping_status [not null]
+  confidence decimal(5,4)
+  match_method mapping_method [not null]
+  parser_candidate_id uuid
+  is_current boolean [not null]
+  created_at timestamptz [not null]
+  ended_at timestamptz
+  notes text
+
+  indexes {
+    user_exercise_id
+    global_exercise_id
+    parser_candidate_id
+    (user_exercise_id, is_current)
+  }
+
+  Note: 'The current or historical global interpretation of a user exercise. Confidence is system belief; status records acceptance separately.'
+}
+
+Table workout_session {
+  id uuid [pk, not null]
+  user_id uuid [not null]
+  occurred_at timestamptz [not null]
+  session_name varchar(150)
+  raw_input_text text
+  raw_audio_uri varchar(500)
+  notes text
+  parse_status parse_status [not null]
+  created_at timestamptz [not null]
+  updated_at timestamptz [not null]
+
+  indexes {
+    user_id
+    occurred_at
+    parse_status
+  }
+
+  Note: 'Workout event and immutable human-authored input evidence. The structured workout below is the current canonical interpretation.'
+}
+
+Table workout_exercise {
+  id uuid [pk, not null]
+  workout_session_id uuid [not null]
+  user_exercise_id uuid [not null]
+  notes text
+  created_at timestamptz [not null]
+
+  indexes {
+    workout_session_id
+    user_exercise_id
+  }
+
+  Note: 'Exercise occurrence and parsing/correction boundary. It has no order because only sets are ordered.'
+}
+
+Table workout_set {
+  id uuid [pk, not null]
+  workout_session_id uuid [not null]
+  workout_exercise_id uuid [not null]
+  order_in_session integer [not null]
+  reps integer
+  duration_seconds integer
+  load_value decimal(10,3)
+  load_unit varchar(30)
+  rep_scope rep_scope [not null]
+  side side
+  rest_after_seconds integer
+  notes text
+  details_json jsonb
+  created_at timestamptz [not null]
+
+  indexes {
+    (workout_session_id, order_in_session) [unique]
+    workout_exercise_id
+  }
+
+  checks {
+    `order_in_session > 0` [name: 'chk_workout_set_order_positive']
+    `reps IS NULL OR reps >= 0` [name: 'chk_workout_set_reps_nonnegative']
+    `duration_seconds IS NULL OR duration_seconds >= 0` [name: 'chk_workout_set_duration_nonnegative']
+    `load_value IS NULL OR load_value >= 0` [name: 'chk_workout_set_load_nonnegative']
+    `rest_after_seconds IS NULL OR rest_after_seconds >= 0` [name: 'chk_workout_set_rest_nonnegative']
+  }
+
+  Note: 'Canonical performed set. order_in_session is the only ordering mechanism, allowing supersets and interleaved exercises. notes preserves authentic human wording; details_json stores structured additional details.'
+}
+
+Table parser_run {
+  id uuid [pk, not null]
+  workout_session_id uuid
+  parser_name varchar(100) [not null]
+  parser_version varchar(100) [not null]
+  model_name varchar(150)
+  prompt_version varchar(100)
+  rules_version varchar(100)
+  started_at timestamptz [not null]
+  completed_at timestamptz
+  status parser_run_status [not null]
+  input_hash varchar(128)
+  created_at timestamptz [not null]
+
+  indexes {
+    workout_session_id
+    parser_name
+    (parser_name, parser_version)
+    status
+  }
+
+  Note: 'One execution of the unified pipeline. Metadata identifies the implementation, model, prompt, and rules without a parser registry table.'
+}
+
+Table parser_candidate {
+  id uuid [pk, not null]
+  parser_run_id uuid [not null]
+  stage parser_stage [not null]
+  target_type parser_target_type [not null]
+  target_id uuid [not null]
+  candidate_type parser_candidate_type [not null]
+  candidate_value_json jsonb [not null]
+  confidence decimal(5,4)
+  decision parser_decision [not null]
+  created_at timestamptz [not null]
+
+  indexes {
+    parser_run_id
+    (target_type, target_id)
+    stage
+    decision
+  }
+
+  checks {
+    `confidence IS NULL OR (confidence >= 0 AND confidence <= 1)` [name: 'chk_parser_candidate_confidence_range']
+  }
+
+  Note: 'Parser evidence for one decision. target_type is deliberately limited to the four entities the pipeline operates on; target_id is interpreted according to that type.'
+}
+
+Table parser_score_component {
+  id uuid [pk, not null]
+  parser_candidate_id uuid [not null]
+  component_name varchar(100) [not null]
+  raw_score decimal(5,4)
+  weight decimal(5,4)
+  weighted_contribution decimal(7,5)
+  evidence_json jsonb
+  created_at timestamptz [not null]
+
+  indexes {
+    parser_candidate_id
+    component_name
+  }
+
+  checks {
+    `raw_score IS NULL OR (raw_score >= 0 AND raw_score <= 1)` [name: 'chk_score_component_raw_score_range']
+    `weight IS NULL OR (weight >= 0 AND weight <= 1)` [name: 'chk_score_component_weight_range']
+  }
+
+  Note: 'Explains how a parser candidate confidence was produced, including evidence and weighted contributions.'
+}
+
+Ref: global_exercise_alias.global_exercise_id > global_exercise.id [delete: cascade]
+
+Ref: user_exercise.user_id > users.id [delete: cascade]
+Ref: user_exercise_alias.user_exercise_id > user_exercise.id [delete: cascade]
+Ref: user_exercise_detail.user_exercise_id > user_exercise.id [delete: cascade]
+Ref: user_exercise_detail.parser_candidate_id > parser_candidate.id [delete: set null]
+Ref: user_exercise_global_match.user_exercise_id > user_exercise.id [delete: cascade]
+Ref: user_exercise_global_match.global_exercise_id > global_exercise.id [delete: restrict]
+Ref: user_exercise_global_match.parser_candidate_id > parser_candidate.id [delete: set null]
+
+Ref: workout_session.user_id > users.id [delete: cascade]
+Ref: workout_exercise.workout_session_id > workout_session.id [delete: cascade]
+Ref: workout_exercise.user_exercise_id > user_exercise.id [delete: restrict]
+Ref: workout_set.workout_session_id > workout_session.id [delete: cascade]
+Ref: workout_set.workout_exercise_id > workout_exercise.id [delete: cascade]
+
+Ref: parser_run.workout_session_id > workout_session.id [delete: set null]
+Ref: parser_candidate.parser_run_id > parser_run.id [delete: cascade]
+Ref: parser_score_component.parser_candidate_id > parser_candidate.id [delete: cascade]
+
+// The parser tables preserve evidence and reasoning; workout tables hold the current accepted interpretation.
+// parser_candidate.target_id is constrained to a small, known target-type enum at the conceptual level.
+// A physical implementation may use separate target FK columns if strict referential integrity is required.
