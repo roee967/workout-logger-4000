@@ -1,0 +1,184 @@
+{
+  "session_date": null,
+  "session_name": "Workout session",
+  "session_place": null,
+  "session_template": null,
+  "exercises": [
+    {
+      "verbatim_raw_text": "pistol squat, 11 חזרות, שלושה סטים",
+      "exercise_name": "Pistol squat",
+      "sets": [
+        {
+          "rep_count": 11,
+          "duration_seconds": null,
+          "weight_kg": null
+        },
+        {
+          "rep_count": 11,
+          "duration_seconds": null,
+          "weight_kg": null
+        },
+        {
+          "rep_count": 11,
+          "duration_seconds": null,
+          "weight_kg": null
+        }
+      ],
+      "notes": "Superset with hip adduction."
+    },
+    {
+      "verbatim_raw_text": "מקרבי ירך, 65 או 60, 60 כאילו נראה לי, 12 חזרות, כפול 3",
+      "exercise_name": "Hip adduction",
+      "sets": [
+        {
+          "rep_count": 12,
+          "duration_seconds": null,
+          "weight_kg": 60.0
+        },
+        {
+          "rep_count": 12,
+          "duration_seconds": null,
+          "weight_kg": 60.0
+        },
+        {
+          "rep_count": 12,
+          "duration_seconds": null,
+          "weight_kg": 60.0
+        }
+      ],
+      "notes": "Weight uncertain: 65 or 60, chose 60. Superset with pistol squat."
+    },
+    {
+      "verbatim_raw_text": "single leg deadlift עם 14 קילו ל-12 חזרות",
+      "exercise_name": "Single leg deadlift",
+      "sets": [
+        {
+          "rep_count": 12,
+          "duration_seconds": null,
+          "weight_kg": 14.0
+        },
+        {
+          "rep_count": 12,
+          "duration_seconds": null,
+          "weight_kg": 14.0
+        },
+        {
+          "rep_count": 12,
+          "duration_seconds": null,
+          "weight_kg": 14.0
+        }
+      ],
+      "notes": "Superset with hip thrust."
+    },
+    {
+      "verbatim_raw_text": "hip thrust זה 12 חזרות על 30 קילו, שלושה סטים של זה, הסופרסט הזה",
+      "exercise_name": "Hip thrust",
+      "sets": [
+        {
+          "rep_count": 12,
+          "duration_seconds": null,
+          "weight_kg": 30.0
+        },
+        {
+          "rep_count": 12,
+          "duration_seconds": null,
+          "weight_kg": 30.0
+        },
+        {
+          "rep_count": 12,
+          "duration_seconds": null,
+          "weight_kg": 30.0
+        }
+      ],
+      "notes": "Superset with single leg deadlift."
+    },
+    {
+      "verbatim_raw_text": "מרחיקי ירך 65 קילו ל-15 חזרות",
+      "exercise_name": "Hip abduction",
+      "sets": [
+        {
+          "rep_count": 15,
+          "duration_seconds": null,
+          "weight_kg": 65.0
+        },
+        {
+          "rep_count": 15,
+          "duration_seconds": null,
+          "weight_kg": 65.0
+        },
+        {
+          "rep_count": 15,
+          "duration_seconds": null,
+          "weight_kg": 65.0
+        }
+      ],
+      "notes": "Superset with Copenhagen. Did 3 sets."
+    },
+    {
+      "verbatim_raw_text": "ב-copenhagen עשיתי שני סטים של 10 חזרות; בחזרה האחרונה החזקה של 13 שניות",
+      "exercise_name": "Copenhagen",
+      "sets": [
+        {
+          "rep_count": 10,
+          "duration_seconds": null,
+          "weight_kg": null
+        },
+        {
+          "rep_count": 10,
+          "duration_seconds": null,
+          "weight_kg": null
+        }
+      ],
+      "notes": "Last rep included a 13-second hold. Third set attempted but not held; stopped. Superset with hip abduction."
+    },
+    {
+      "verbatim_raw_text": "עשיתי גלגל בטן שלושה חזרות",
+      "exercise_name": "Ab wheel",
+      "sets": [
+        {
+          "rep_count": 3,
+          "duration_seconds": null,
+          "weight_kg": null
+        }
+      ],
+      "notes": "Set count not specified; treated as a single set. Part of ab circuit."
+    },
+    {
+      "verbatim_raw_text": "כפיפות בטן צידית, 12 חזרות כל צד",
+      "exercise_name": "Side crunches",
+      "sets": [
+        {
+          "rep_count": 12,
+          "duration_seconds": null,
+          "weight_kg": null
+        }
+      ],
+      "notes": "12 reps each side. Set count not specified; treated as a single set. Part of ab circuit."
+    },
+    {
+      "verbatim_raw_text": "hollow body ל-35 שניות",
+      "exercise_name": "Hollow body",
+      "sets": [
+        {
+          "rep_count": null,
+          "duration_seconds": 35,
+          "weight_kg": null
+        }
+      ],
+      "notes": "Set count not specified; treated as a single set. Part of ab circuit."
+    },
+    {
+      "verbatim_raw_text": "ואז סיימתי עם גלגל בטן לעוד 10 חזרות",
+      "exercise_name": "Ab wheel (finisher)",
+      "sets": [
+        {
+          "rep_count": 10,
+          "duration_seconds": null,
+          "weight_kg": null
+        }
+      ],
+      "notes": "Set count not specified; treated as a single set. Finisher after ab circuit."
+    }
+  ],
+  "session_notes": "Workout included three supersets: (1) pistol squat + hip adduction, (2) single leg deadlift + hip thrust, (3) hip abduction + Copenhagen. The third Copenhagen set was attempted but not held, so the user stopped. For abs, the user was short on time and did a quick circuit: ab wheel, side crunches, hollow body, then another set of ab wheel. User notes it was like four sets of these and finished."
+}

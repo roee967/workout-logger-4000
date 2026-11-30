@@ -1,0 +1,14 @@
+{
+  "sets": {
+    "my_combo": {
+      "description": "Initial combo based on the requested example IDs.",
+      "example_ids": [
+        "FS-001",
+        "FS-003",
+        "FS-004",
+        "FS-016",
+        "FS-019"
+      ]
+    }
+  }
+}

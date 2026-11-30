@@ -1,0 +1,62 @@
+{
+  "run_id": "20261129_035439_minimal1-all-fs",
+  "status": "completed",
+  "started_at": "2026-11-29T03:54:39+02:00",
+  "recording_id": null,
+  "input_source": "A_stt/transcripts/whisper_stt1_baseline/audio_12@21-08-2026_17-29-40.txt",
+  "input_sha256": "74a303f42c82d7b88cbb81c6edd792bfd59c3ab9c0a6be50c99ac73060aaa58a",
+  "model_id": "openai/gpt-4o-mini",
+  "provider": "OpenRouter",
+  "api_base_url": "https://openrouter.ai/api/v1",
+  "prompt_file": "B_transcript_refinement/prompts/refinement/minimal1.md",
+  "prompt_sha256": "6912d55cdcbed8e5829a6b57222c34ffd99da9b41ba6f788376ffd2db9833ea6",
+  "system_prompt_sha256": "eddcbb088a401c1b767ab125e418d9ffc4f82a14a2b58d113dbfa85b65762a8d",
+  "few_shot_example_ids": [
+    "FS-001",
+    "FS-002",
+    "FS-003",
+    "FS-004",
+    "FS-005",
+    "FS-006",
+    "FS-007",
+    "FS-008",
+    "FS-009",
+    "FS-010",
+    "FS-011",
+    "FS-012",
+    "FS-013",
+    "FS-014",
+    "FS-015",
+    "FS-016",
+    "FS-017",
+    "FS-018",
+    "FS-019",
+    "FS-020"
+  ],
+  "few_shot_bank_sha256": "b9c6ca5daa6f747954d07d7c9d34d789b708258e4f6ef7c8ea22c526c612fbb7",
+  "few_shot_selection": {
+    "mode": "all",
+    "set_name": null
+  },
+  "terminology_included": false,
+  "terminology_version": null,
+  "generation_parameters": {
+    "temperature": 0.0,
+    "top_p": null,
+    "max_tokens": null
+  },
+  "files": {
+    "input": "input.txt",
+    "system_prompt": "system_prompt.md",
+    "refined_output": "refined.txt"
+  },
+  "completed_at": "2026-11-29T03:54:44+02:00",
+  "response_id": "gen-1795917282-hxuzMAjO3ocleW2G1reN",
+  "response_model": "openai/gpt-4o-mini",
+  "usage": {
+    "prompt_tokens": 1150,
+    "completion_tokens": 282,
+    "total_tokens": 1432
+  },
+  "output_sha256": "d4d0507e8945966f7af82ce074bfd04544c00ae607d81beb17833dc3e2257bde"
+}

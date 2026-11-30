@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ground truth workout JSON builder">
+  <title>Ground Truth Workout Builder</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Workout logger / dataset lab</p>
+        <h1>Ground Truth Builder</h1>
+        <p class="subtitle">Review one natural-language workout at a time, then save the corrected dataset.</p>
+      </div>
+      <div class="dataset-controls">
+        <label class="button button-primary file-button" for="datasetFile"><span aria-hidden="true">↥</span> Load JSON list</label>
+        <input id="datasetFile" type="file" accept=".json,application/json" hidden>
+        <div class="record-badge" aria-label="Current record number">
+          <span class="record-dot"></span>
+          <span>Record <strong id="recordNumber">01</strong> of <strong id="recordTotal">1</strong></span>
+        </div>
+        <div class="record-nav" aria-label="Browse records">
+          <button id="previousRecord" class="nav-button" type="button" title="Previous record" aria-label="Previous record">←</button>
+          <button id="nextRecord" class="nav-button" type="button" title="Next record" aria-label="Next record">→</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="raw-input-panel panel">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">01 / source text</p>
+          <h2>Raw workout input</h2>
+        </div>
+        <span class="status-pill"><span class="status-dot"></span> Always visible</span>
+      </div>
+      <label class="sr-only" for="rawInput">Raw workout input</label>
+      <textarea id="rawInput" class="raw-input" rows="5" placeholder="Paste or write the workout exactly as a user might say it..."></textarea>
+      <div class="field-footnote"><span>Use the source wording here, including ambiguity and casual phrasing.</span><span id="rawCount">0 characters</span></div>
+    </section>
+
+    <section class="workspace-grid">
+      <div class="editor-column">
+        <section class="panel session-panel">
+          <div class="section-heading compact">
+            <div>
+              <p class="section-kicker">02 / workout level</p>
+              <h2>Session details</h2>
+            </div>
+          </div>
+          <div class="field-grid">
+            <label class="field">
+              <span>Session date <em>required</em></span>
+              <input id="sessionDate" type="text" placeholder="YYYY-MM-DD or relative date">
+            </label>
+            <label class="field">
+              <span>Session name <em>required</em></span>
+              <input id="sessionName" type="text" placeholder="e.g. Push Day">
+            </label>
+            <label class="field">
+              <span>Place</span>
+              <input id="sessionPlace" type="text" placeholder="e.g. gym">
+            </label>
+            <label class="field">
+              <span>Template</span>
+              <input id="sessionTemplate" type="text" placeholder="e.g. Push A">
+            </label>
+          </div>
+          <label class="field full-field">
+            <span>Session notes</span>
+            <textarea id="sessionNotes" rows="3" placeholder="Global reflections, energy, nutrition, timing..."></textarea>
+          </label>
+        </section>
+
+        <section class="panel exercises-panel">
+          <div class="section-heading compact">
+            <div>
+              <p class="section-kicker">03 / exercise level</p>
+              <h2>Exercises <span class="count-chip" id="exerciseCount">0</span></h2>
+            </div>
+            <button id="addExercise" class="button button-primary" type="button"><span aria-hidden="true">+</span> Add exercise</button>
+          </div>
+          <div id="exercisesList" class="exercises-list"></div>
+          <div id="emptyExercises" class="empty-state">
+            <span class="empty-mark">+</span>
+            <strong>No exercises yet</strong>
+            <span>Add the first exercise to start mapping the workout.</span>
+          </div>
+        </section>
+      </div>
+
+      <aside class="output-column">
+        <section class="panel output-panel">
+          <div class="section-heading compact">
+            <div>
+              <p class="section-kicker">04 / structured output</p>
+              <h2>Expected JSON</h2>
+            </div>
+            <button id="copyJson" class="icon-button" type="button" title="Copy JSON" aria-label="Copy JSON">⧉</button>
+          </div>
+          <p class="output-hint">Review the current object here. Saving exports the complete list with the same `raw_input` and `expected` shape.</p>
+          <textarea id="jsonOutput" class="json-output" readonly spellcheck="false" placeholder="Your generated JSON will appear here..."></textarea>
+          <div id="copyStatus" class="copy-status" role="status"></div>
+        </section>
+        <div class="action-row">
+          <button id="clearAll" class="button button-quiet" type="button">Clear all</button>
+          <button id="createJson" class="button button-create" type="button"><span aria-hidden="true">✦</span> Create JSON</button>
+        </div>
+        <button id="saveDataset" class="button button-save" type="button"><span aria-hidden="true">↓</span> Save full list as jlist_gpt.json</button>
+        <div id="datasetStatus" class="dataset-status" role="status">Sample record loaded. Use “Load JSON list” to review your file.</div>
+        <p class="keyboard-note"><kbd>Tab</kbd> through fields in order. Your source text stays pinned above while you build the expected data.</p>
+      </aside>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

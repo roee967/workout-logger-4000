@@ -1,0 +1,2 @@
+﻿refinement_version,model,prompt,components,score_100,status,wer_lower_is_better,numeric_exact_match,workout_terms_f1,unit_scope_f1,semantic_reviews,critical_rows
+whisper_input_baseline,existing Whisper transcript / whisper_stt1_baseline,—,Input baseline (not a refinement),—,BASELINE - input comparator,18.5%,0.0%,0.934,0.996,0/5,0

@@ -1,0 +1,40 @@
+{
+  "run_id": "20261130_215857_try1-deepseek-4-1-flash-1017",
+  "status": "completed",
+  "started_at": "2026-11-30T21:58:57+02:00",
+  "recording_id": null,
+  "input_source": "B_transcript_refinement/runs/20261129_165613_minimal-deepseek-4-1-flash-1017-fs/refined.txt",
+  "input_sha256": "561edfb3ef174fa50c22bb19c58a85fc4d8fc0e7d93a04f03b3c4235c2513c32",
+  "model_id": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "OpenRouter",
+  "api_base_url": "https://openrouter.ai/api/v1",
+  "prompt_file": "C_structuring/sys_prompts/sp_v1",
+  "prompt_sha256": "3b9be562f27824098d26b50d2a87e5d197a262fbafd97b4062e1899d2d953af6",
+  "system_prompt_sha256": "bb0ab78a2d6b95cefd3b7fc0f7bd569449e9e0c40e565e964f45af5525655ef3",
+  "config_file": "C_structuring/run_config.json",
+  "config_sha256": "5d226bdbb0c48b71c5ccd638c29ce9fb85cdbde0fb5cf6c051312c21aeb6f131",
+  "schema_name": "WorkoutSession",
+  "schema_file": "C_structuring/pydantic_schemas.py",
+  "schema_sha256": "4fdc5ee515b6695350080ea9947e795ad52ba45ee71904bfb930b0b2b86d2489",
+  "generation_parameters": {
+    "temperature": 0.0,
+    "top_p": null,
+    "max_tokens": null
+  },
+  "files": {
+    "input": "input.txt",
+    "system_prompt": "system_prompt.txt",
+    "raw_response": "raw_response.txt",
+    "structured_output": "structured_output.json"
+  },
+  "completed_at": "2026-11-30T21:59:43+02:00",
+  "response_id": "gen-1796068739-mtju7wKljQwtjeciZ94F",
+  "response_model": "deepseek/deepseek-v4.1-flash-1017",
+  "usage": {
+    "prompt_tokens": 869,
+    "completion_tokens": 16898,
+    "total_tokens": 17767
+  },
+  "raw_response_sha256": "efce1ea9e64d18bf19eadbf85e56e6259b04238f0363a2b0ee2d5049facddf76",
+  "structured_output_sha256": "3f9d59038b375c3c4d06e398fece746c3d4d71df8aea3a020088f8669353def1"
+}

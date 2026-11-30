@@ -1,0 +1,62 @@
+﻿term_id,canonical_term,aliases,category,notes,confidence,normalization_safety,source_recordings
+EX-001,bench press,בבנצ' פרס; בנצ' פרס; בנש פרס; בנג' פרוס; Bench press,exercise,The manual output uses both 'Bench press' and 'bench press'. The bare phrase בנצ' פרס is a clear mapping. Preserve a Hebrew prefix such as ב in בבנצ' פרס and do not enforce case.,high,contextual_only,audio_10; audio_14; audio_18; audio_23; audio_24; audio_28
+EX-002,מתח,,exercise,"Manual transcripts use מתח. Treat מתח משקל as a weighted variation, not as an interchangeable alias.",high,contextual_only,audio_4; audio_5; audio_14; audio_18; audio_23; audio_24
+EX-003,pistol squat,פיסטול סקוואט; פיסטול,exercise,פיסטול alone is only interpretable as the exercise in workout context.,high,contextual_only,audio_4; audio_12
+EX-004,good mornings,גוד מורינגס; גוד מורנינגס,exercise,Use the plural form shown in the manually corrected transcripts.,high,safe_deterministic,audio_2; audio_4; audio_5
+EX-005,step up,סטאפ אפ,exercise,The manual transcript uses the English exercise name.,medium,safe_deterministic,audio_2
+EX-006,bar leg raise,בר לג רייז,exercise,Do not infer a different leg-raise variation if the bar context is absent.,medium,contextual_only,audio_2
+EX-007,pike pushup,"פייק, פושאפ",exercise,The manual transcript joins the phonetic words into the English exercise name.,high,safe_deterministic,audio_3
+EX-008,side sit-up,"סייד, סיט-אפ",exercise,Retain the side qualifier; do not reduce this to a generic sit-up.,high,safe_deterministic,audio_3
+EX-009,,פייסבול; פייספול; face pull; facepull,exercise,"The manual transcripts use both 'face pull' and 'facepull'. The exercise identity is clear, but the preferred spacing is inconsistent.",high,review_required,audio_4; audio_14
+EX-010,חתירה יד אחת,חתירי הד אחת,exercise,The full phrase identifies a one-arm row. A bare חתירה is broader and should remain contextual.,high,contextual_only,audio_14; audio_24; audio_28
+EX-011,,הרמת כתף לטרליות; הרמות כתף לטרליות; הרמת כתף צידית; כתף לטרלית; shoulder raise,exercise,The manual transcripts vary between Hebrew descriptions and 'shoulder raise'. Keep the exact side/raise wording when present.,medium,review_required,audio_3; audio_10; audio_14; audio_24
+EX-012,single leg deadlift,סינגל לג דדליפט,exercise,Do not conflate with the explicitly named Romanian variation.,high,safe_deterministic,audio_12
+EX-013,single leg romanian deadlift,סינגל אג רומניאן דדליפט,exercise,The manual transcript retains the Romanian variation and mentions a straight rear leg in context.,medium,contextual_only,audio_26
+EX-014,hack squat,להק סקוט; הק סקוט; Hack Squat,exercise,The manual transcript uses both 'Hack Squat' and 'hack squat'; capitalization is not resolved.,high,safe_deterministic,audio_20; audio_22
+EX-015,spanish squat,ספאניש סקווט,exercise,The manual transcript uses the English name; retain mention of the band or load as separate context.,high,safe_deterministic,audio_20; audio_27
+EX-016,copenhagen,קופן אגן; קופנהגן,exercise,"The manual transcript consistently uses 'copenhagen'. A following hold/duration is additional detail, not part of the alias.",high,safe_deterministic,audio_12; audio_18; audio_20; audio_27
+EX-017,hip thrust,היפ טרוסט,exercise,The manual transcript uses 'hip thrust'.,high,safe_deterministic,audio_12; audio_25; audio_26
+EX-018,hollow body,הולו בדי,exercise,Keep any stated duration separate and unchanged.,high,safe_deterministic,audio_10; audio_12; audio_28
+EX-019,,וול סיט; וולסיט; wall sit; wall-sit,exercise,The manual transcript uses both 'wall sit' and 'wall-sit'. Preserve one-leg/two-leg and raised-heel qualifiers.,high,review_required,audio_20; audio_22; audio_27
+EX-020,,לג קרל; leg curl,exercise,The same manual transcript switches between 'leg curl' and the Hebrew phonetic form. Do not impose one spelling without a style decision.,high,review_required,audio_20
+EX-021,לאנג'ים,לנג'ים; lunging,exercise,Manual wording uses לאנג'ים. Preserve stated weight per hand and reps separately.,high,safe_deterministic,audio_25; audio_27
+EX-022,nordic,נורדיק,exercise,The manual transcript writes the exercise name in English and retains a repeated mention when spoken.,medium,safe_deterministic,audio_27
+EX-023,hinge הפוך,הינג'ה פוך,exercise_technique,Observed once in a description of a seated lower-back machine. Apply only when that context fits.,medium,contextual_only,audio_23
+EX-024,bicep curl,בייספ קרל,exercise,Do not infer a curl when the transcript mentions only bicep/יד קדמית.,medium,contextual_only,audio_14
+EX-025,כפיפות בטן,כיפות בטן; תפיפת בטן; קליפות בטן,exercise,Repeated phonetic misrecognitions of the Hebrew exercise name. Retain any side/direction qualifier.,high,safe_deterministic,audio_10; audio_12; audio_28
+EX-026,,פלנק; פלאנק,exercise,The manual transcripts contain both spellings. Do not change the stated duration or movement variation.,medium,review_required,audio_10; audio_28
+EQ-001,kettlebell,קטלבל,equipment,The manual transcript uses the English spelling.,medium,safe_deterministic,audio_10
+EQ-002,cable machine,קייבל משין; קבל משם,equipment,קבל משם is a phonetic STT error in a context explicitly referring to the machine.,high,contextual_only,audio_14; audio_23
+EQ-003,,משקולות יד; דאמבלים; דמבלים,equipment,"Both forms occur in the manual transcripts. They refer to dumbbells, but the user's preferred language varies by sentence.",high,review_required,audio_10; audio_14; audio_18; audio_23
+EQ-004,,כיסא רומי; הכיסא הרומי; ספסל רומי,equipment,Both names are used for the Roman-chair station in the manual transcripts. Keep the user's wording unless a preferred name is selected.,high,review_required,audio_14; audio_18; audio_23; audio_28
+EQ-005,מוט אולימפי,המוט האולימפי,equipment,A bare מוט is generic; do not expand it to מוט אולימפי without explicit context.,high,contextual_only,audio_24; audio_28
+EQ-006,גומיה,,equipment,Keep stated resistance and whether the band is behind the knee; do not infer band strength.,high,contextual_only,audio_20; audio_27
+EQ-007,סליידרים,,equipment,The manual transcript uses this term for the sliding exercise equipment.,medium,contextual_only,audio_22
+EQ-008,כדור כוח,,equipment,Preserve the distinction from a different ball or device if the speaker supplies one.,medium,contextual_only,audio_10
+EQ-009,גלגל בטן,,equipment,The term names the ab wheel; do not infer a rep count from unclear speech.,high,contextual_only,audio_12; audio_20; audio_22; audio_26
+MG-001,מקרבי ירך,מקרבי ערך,muscle_group,The phonetic alias is supported by a clear exercise context.,high,safe_deterministic,audio_12; audio_13
+MG-002,מרחיקי ירך,מרחיקי ערך,muscle_group,Keep distinct from מקרבי ירך; the two terms refer to opposing movement groups.,high,safe_deterministic,audio_12
+MG-003,hamstring,המסטרינג; האמסטרנג,muscle_group,The manual transcript uses the English singular form. Preserve plural/possessive grammar in context.,high,contextual_only,audio_20; audio_25; audio_26
+MG-004,hip flexors,היפ פלקסורס,muscle_group,The manual transcript uses the English term.,medium,safe_deterministic,audio_26
+MG-005,,quads; הקוד; הארבע ראשי,muscle_group,The manual text uses both English quads and Hebrew ארבע ראשי in one thought. The STT form הקוד is only interpretable from context; preserve bilingual wording rather than choosing a language.,medium,review_required,audio_13
+MG-006,glute,הגלות,muscle_group,The phonetic alias is supported by explicit glute-training context.,medium,contextual_only,audio_22
+MG-007,soleus,סולאוס; הסולאוס,muscle_group,The manual transcript code-switches to soleus; keep the knee-bent context if provided.,medium,contextual_only,audio_27
+MG-008,תאומים,,muscle_group,Keep distinct from soleus when the transcript specifies soleus.,high,contextual_only,audio_25; audio_27
+MG-009,גב תחתון,גב דחתון,muscle_group,The alias is a phonetic recognition error; preserve any stated side or machine context.,high,safe_deterministic,audio_14; audio_23; audio_28
+MG-010,,bicep; יד קדמית; בייסאפ,muscle_group,The manual text uses both English bicep and Hebrew יד קדמית. Do not infer a bicep curl unless curl/exercise context is present.,medium,review_required,audio_14; audio_23
+MG-011,Hips,להיפס,anatomical_term,The manual transcript uses capitalized Hips in one sentence. Do not normalize capitalization globally.,medium,contextual_only,audio_10
+TM-001,סופרסט,סופו סט; סופר סט; superset,training_method,The manual uses both סופרסט and סופר סט. Preserve set relationships; do not infer which exercises are paired from an incomplete phrase.,high,contextual_only,audio_12; audio_14; audio_18; audio_20; audio_22; audio_23; audio_25; audio_26
+TM-002,,סינגל סט; סט אחד,training_method,"The manual uses both סינגל סט and סט אחד. Preserve the wording rather than enforcing one form, and distinguish this from a superset.",medium,review_required,audio_14; audio_23
+TM-003,,מולטיסט; מולטי סט,training_method,Spacing differs in the manual transcript. Do not equate this automatically with סט משולש unless the described structure confirms it.,medium,review_required,audio_22; audio_26
+TM-004,איזומטרי,איזומטרים,training_method,Singular and plural forms occur; preserve Hebrew agreement and do not rewrite exercise details.,high,contextual_only,audio_18; audio_20; audio_22; audio_25; audio_26; audio_27
+TM-005,hold,הולד; החזקה; החזקות,training_method,These forms appear in different grammatical contexts. Preserve the user's chosen language and any duration.,medium,contextual_only,audio_12; audio_20; audio_27
+TM-006,full range of motion,,training_method,Appears as an English phrase; do not expand or abbreviate it.,medium,contextual_only,audio_10
+TM-007,bodyweight,בדי וייט,training_method,Use only when the text refers to an exercise/load without added weight; do not infer repetitions or sets.,medium,contextual_only,audio_18
+TM-008,rotational,רוטיישנר,training_method,This mapping is inferred from one manual correction and has not been audio-verified. Keep it provisional and use context.,low,review_required,audio_10
+QN-001,סט,סטים,workout_count,"Singular/plural forms are grammatical variants, not replacements for the stated number. Preserve every count.",high,contextual_only,audio_10; audio_12; audio_14; audio_20; audio_23; audio_24; audio_26; audio_28
+QN-002,חזרות,חזרה,workout_count,Never infer or alter a repetition count from a term mapping.,high,contextual_only,audio_10; audio_12; audio_14; audio_18; audio_20; audio_22; audio_23; audio_24; audio_25; audio_26; audio_27; audio_28
+QN-003,קילו,,weight_unit,Preserve the exact value and scope. Do not convert units or assume per-hand/per-side allocation.,high,contextual_only,audio_5; audio_10; audio_12; audio_14; audio_18; audio_20; audio_22; audio_23; audio_24; audio_25; audio_26
+QN-004,שניות,,duration_unit,Preserve the exact duration; do not resolve unclear number words using workout expectations.,high,contextual_only,audio_10; audio_12; audio_18; audio_20; audio_25; audio_26; audio_27; audio_28
+QN-005,כל יד,,load_scope,This specifies a per-hand load. Never add it if the transcript does not say it.,high,contextual_only,audio_10; audio_14; audio_23; audio_25; audio_26
+QN-006,כל רגל,,load_scope,Keep distinct from כל יד and כל צד; preserve which body part the count/load applies to.,high,contextual_only,audio_20; audio_22
+QN-007,טוטאל,טוטל,load_scope,The manual uses טוטאל; טוטל is the STT spelling. Preserve the stated total and never calculate or infer the load.,medium,contextual_only,audio_24; audio_28

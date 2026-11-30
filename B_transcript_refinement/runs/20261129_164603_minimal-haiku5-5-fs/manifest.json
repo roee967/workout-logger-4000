@@ -1,0 +1,62 @@
+{
+  "run_id": "20261129_164603_minimal-haiku5-5-fs",
+  "status": "completed",
+  "started_at": "2026-11-29T16:46:03+02:00",
+  "recording_id": null,
+  "input_source": "A_stt/transcripts/whisper_stt1_baseline/audio_12@21-08-2026_17-29-40.txt",
+  "input_sha256": "74a303f42c82d7b88cbb81c6edd792bfd59c3ab9c0a6be50c99ac73060aaa58a",
+  "model_id": "anthropic/claude-haiku-5.5",
+  "provider": "OpenRouter",
+  "api_base_url": "https://openrouter.ai/api/v1",
+  "prompt_file": "B_transcript_refinement/prompts/refinement/minimal2.md",
+  "prompt_sha256": "2cf6a33084b178b3e5e1324f6762fd54d12e558fa3602631c783b758c782bbb4",
+  "system_prompt_sha256": "8784e6286e21cbca9331a1b1910464aefb296062658e0e61ef80b0057dfa5945",
+  "few_shot_example_ids": [
+    "FS-001",
+    "FS-002",
+    "FS-003",
+    "FS-004",
+    "FS-005",
+    "FS-006",
+    "FS-007",
+    "FS-008",
+    "FS-009",
+    "FS-010",
+    "FS-011",
+    "FS-012",
+    "FS-013",
+    "FS-014",
+    "FS-015",
+    "FS-016",
+    "FS-017",
+    "FS-018",
+    "FS-019",
+    "FS-020"
+  ],
+  "few_shot_bank_sha256": "b9c6ca5daa6f747954d07d7c9d34d789b708258e4f6ef7c8ea22c526c612fbb7",
+  "few_shot_selection": {
+    "mode": "all",
+    "set_name": null
+  },
+  "terminology_included": false,
+  "terminology_version": null,
+  "generation_parameters": {
+    "temperature": 0.0,
+    "top_p": null,
+    "max_tokens": null
+  },
+  "files": {
+    "input": "input.txt",
+    "system_prompt": "system_prompt.md",
+    "refined_output": "refined.txt"
+  },
+  "completed_at": "2026-11-29T16:46:07+02:00",
+  "response_id": "gen-1795963565-ylKbb9kJ3OP62jkCMuyN",
+  "response_model": "anthropic/claude-haiku-5.5",
+  "usage": {
+    "prompt_tokens": 1901,
+    "completion_tokens": 496,
+    "total_tokens": 2397
+  },
+  "output_sha256": "1793981f844700b7ffda4e2904cb78f508e1b6ebacd0a01e22e9764b6898088a"
+}

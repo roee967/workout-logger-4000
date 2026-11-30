@@ -1,0 +1,37 @@
+{
+  "run_id": "20261129_032742_p2",
+  "status": "completed",
+  "started_at": "2026-11-29T03:27:42+02:00",
+  "recording_id": null,
+  "input_source": "A_stt/transcripts/whisper_stt1_baseline/audio_12@21-08-2026_17-29-40.txt",
+  "input_sha256": "74a303f42c82d7b88cbb81c6edd792bfd59c3ab9c0a6be50c99ac73060aaa58a",
+  "model_id": "openai/gpt-4o-mini",
+  "provider": "OpenRouter",
+  "api_base_url": "https://openrouter.ai/api/v1",
+  "prompt_file": "B_transcript_refinement/prompts/refinement/prompt2.md",
+  "prompt_sha256": "5c6e59113c2a3849fbb65d49b14fdeddddf19f9609cab3adcf445e86d7baac78",
+  "system_prompt_sha256": "a3d324217a0a22d6594dd957fb56896dbff17e63ce117943855e4359b23a3743",
+  "few_shot_example_ids": [],
+  "few_shot_bank_sha256": null,
+  "terminology_included": false,
+  "terminology_version": null,
+  "generation_parameters": {
+    "temperature": 0.0,
+    "top_p": null,
+    "max_tokens": null
+  },
+  "files": {
+    "input": "input.txt",
+    "system_prompt": "system_prompt.md",
+    "refined_output": "refined.txt"
+  },
+  "completed_at": "2026-11-29T03:27:48+02:00",
+  "response_id": "gen-1795915665-p4jx8aVAiAwQYvGAxOXd",
+  "response_model": "openai/gpt-4o-mini",
+  "usage": {
+    "prompt_tokens": 589,
+    "completion_tokens": 303,
+    "total_tokens": 892
+  },
+  "output_sha256": "f77bee700d485867e3613dfd71f3ff4a691de6c01dc810818204d574e163fb64"
+}

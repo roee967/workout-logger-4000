@@ -1,0 +1,868 @@
+{
+  "schema_version": 1,
+  "source_split_version": "initial_v1",
+  "scope": "Development-only terminology extracted from development transcript pairs; held-out test terms and notes are excluded.",
+  "entries": [
+    {
+      "term_id": "EX-001",
+      "canonical_term": "bench press",
+      "aliases": [
+        "בבנצ' פרס",
+        "בנצ' פרס",
+        "בנש פרס",
+        "Bench press"
+      ],
+      "category": "exercise",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_10",
+        "audio_14",
+        "audio_23"
+      ]
+    },
+    {
+      "term_id": "EX-002",
+      "canonical_term": "מתח",
+      "aliases": [],
+      "category": "exercise",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_4",
+        "audio_5",
+        "audio_14",
+        "audio_23"
+      ]
+    },
+    {
+      "term_id": "EX-003",
+      "canonical_term": "pistol squat",
+      "aliases": [
+        "פיסטול סקוואט",
+        "פיסטול"
+      ],
+      "category": "exercise",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_4",
+        "audio_12"
+      ]
+    },
+    {
+      "term_id": "EX-004",
+      "canonical_term": "good mornings",
+      "aliases": [
+        "גוד מורינגס"
+      ],
+      "category": "exercise",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": [
+        "audio_4",
+        "audio_5"
+      ]
+    },
+    {
+      "term_id": "EX-007",
+      "canonical_term": "pike pushup",
+      "aliases": [
+        "פייק, פושאפ"
+      ],
+      "category": "exercise",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": [
+        "audio_3"
+      ]
+    },
+    {
+      "term_id": "EX-008",
+      "canonical_term": "side sit-up",
+      "aliases": [
+        "סייד, סיט-אפ"
+      ],
+      "category": "exercise",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": [
+        "audio_3"
+      ]
+    },
+    {
+      "term_id": "EX-009",
+      "canonical_term": null,
+      "aliases": [
+        "פייסבול",
+        "פייספול",
+        "face pull",
+        "facepull"
+      ],
+      "category": "exercise",
+      "confidence": "high",
+      "normalization_safety": "review_required",
+      "source_recordings": [
+        "audio_4",
+        "audio_14"
+      ]
+    },
+    {
+      "term_id": "EX-010",
+      "canonical_term": "חתירה יד אחת",
+      "aliases": [],
+      "category": "exercise",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_14",
+        "audio_23"
+      ]
+    },
+    {
+      "term_id": "EX-011",
+      "canonical_term": null,
+      "aliases": [
+        "הרמות כתף לטרליות",
+        "הרמת כתף צידית",
+        "shoulder raise"
+      ],
+      "category": "exercise",
+      "confidence": "medium",
+      "normalization_safety": "review_required",
+      "source_recordings": [
+        "audio_3",
+        "audio_10",
+        "audio_14"
+      ]
+    },
+    {
+      "term_id": "EX-012",
+      "canonical_term": "single leg deadlift",
+      "aliases": [
+        "סינגל לג דדליפט"
+      ],
+      "category": "exercise",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": [
+        "audio_12",
+        "audio_22",
+        "audio_25"
+      ]
+    },
+    {
+      "term_id": "EX-013",
+      "canonical_term": "single leg romanian deadlift",
+      "aliases": [
+        "סינגל אג רומניאן דדליפט"
+      ],
+      "category": "exercise",
+      "confidence": "medium",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_26"
+      ]
+    },
+    {
+      "term_id": "EX-014",
+      "canonical_term": "hack squat",
+      "aliases": [
+        "להק סקוט",
+        "הק סקוט",
+        "Hack Squat"
+      ],
+      "category": "exercise",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": [
+        "audio_20",
+        "audio_22"
+      ]
+    },
+    {
+      "term_id": "EX-015",
+      "canonical_term": "spanish squat",
+      "aliases": [
+        "ספאניש סקווט"
+      ],
+      "category": "exercise",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": [
+        "audio_20",
+        "audio_27"
+      ]
+    },
+    {
+      "term_id": "EX-016",
+      "canonical_term": "copenhagen",
+      "aliases": [
+        "קופן אגן",
+        "קופנהגן"
+      ],
+      "category": "exercise",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": [
+        "audio_12",
+        "audio_20",
+        "audio_22",
+        "audio_25",
+        "audio_26",
+        "audio_27"
+      ]
+    },
+    {
+      "term_id": "EX-017",
+      "canonical_term": "hip thrust",
+      "aliases": [
+        "היפ טרוסט"
+      ],
+      "category": "exercise",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": [
+        "audio_12",
+        "audio_25",
+        "audio_26"
+      ]
+    },
+    {
+      "term_id": "EX-018",
+      "canonical_term": "hollow body",
+      "aliases": [
+        "הולו בדי"
+      ],
+      "category": "exercise",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": [
+        "audio_10",
+        "audio_12"
+      ]
+    },
+    {
+      "term_id": "EX-019",
+      "canonical_term": null,
+      "aliases": [
+        "וול סיט",
+        "וולסיט",
+        "wall sit",
+        "wall-sit"
+      ],
+      "category": "exercise",
+      "confidence": "high",
+      "normalization_safety": "review_required",
+      "source_recordings": [
+        "audio_20",
+        "audio_22",
+        "audio_26",
+        "audio_27"
+      ]
+    },
+    {
+      "term_id": "EX-020",
+      "canonical_term": null,
+      "aliases": [
+        "לג קרל",
+        "leg curl"
+      ],
+      "category": "exercise",
+      "confidence": "high",
+      "normalization_safety": "review_required",
+      "source_recordings": [
+        "audio_20"
+      ]
+    },
+    {
+      "term_id": "EX-021",
+      "canonical_term": "לאנג'ים",
+      "aliases": [
+        "לנג'ים",
+        "lunging"
+      ],
+      "category": "exercise",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": [
+        "audio_25",
+        "audio_26",
+        "audio_27"
+      ]
+    },
+    {
+      "term_id": "EX-022",
+      "canonical_term": "nordic",
+      "aliases": [
+        "נורדיק"
+      ],
+      "category": "exercise",
+      "confidence": "medium",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": [
+        "audio_27"
+      ]
+    },
+    {
+      "term_id": "EX-023",
+      "canonical_term": "hinge הפוך",
+      "aliases": [
+        "הינג'ה פוך"
+      ],
+      "category": "exercise_technique",
+      "confidence": "medium",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_23"
+      ]
+    },
+    {
+      "term_id": "EX-024",
+      "canonical_term": "bicep curl",
+      "aliases": [
+        "בייספ קרל"
+      ],
+      "category": "exercise",
+      "confidence": "medium",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_14"
+      ]
+    },
+    {
+      "term_id": "EX-025",
+      "canonical_term": "כפיפות בטן",
+      "aliases": [
+        "כיפות בטן",
+        "תפיפת בטן"
+      ],
+      "category": "exercise",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": [
+        "audio_3",
+        "audio_10",
+        "audio_12"
+      ]
+    },
+    {
+      "term_id": "EX-026",
+      "canonical_term": null,
+      "aliases": [
+        "פלנק",
+        "פלאנק"
+      ],
+      "category": "exercise",
+      "confidence": "medium",
+      "normalization_safety": "review_required",
+      "source_recordings": [
+        "audio_3",
+        "audio_5",
+        "audio_10"
+      ]
+    },
+    {
+      "term_id": "EQ-001",
+      "canonical_term": "kettlebell",
+      "aliases": [
+        "קטלבל"
+      ],
+      "category": "equipment",
+      "confidence": "medium",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": [
+        "audio_10"
+      ]
+    },
+    {
+      "term_id": "EQ-002",
+      "canonical_term": "cable machine",
+      "aliases": [
+        "קייבל משין",
+        "קבל משם"
+      ],
+      "category": "equipment",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_14",
+        "audio_23"
+      ]
+    },
+    {
+      "term_id": "EQ-003",
+      "canonical_term": null,
+      "aliases": [
+        "משקולות יד",
+        "דאמבלים",
+        "דמבלים"
+      ],
+      "category": "equipment",
+      "confidence": "high",
+      "normalization_safety": "review_required",
+      "source_recordings": [
+        "audio_10",
+        "audio_14",
+        "audio_23"
+      ]
+    },
+    {
+      "term_id": "EQ-004",
+      "canonical_term": null,
+      "aliases": [
+        "כיסא רומי",
+        "ספסל רומי"
+      ],
+      "category": "equipment",
+      "confidence": "high",
+      "normalization_safety": "review_required",
+      "source_recordings": [
+        "audio_14",
+        "audio_23"
+      ]
+    },
+    {
+      "term_id": "EQ-006",
+      "canonical_term": "גומיה",
+      "aliases": [],
+      "category": "equipment",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_20",
+        "audio_27"
+      ]
+    },
+    {
+      "term_id": "EQ-007",
+      "canonical_term": "סליידרים",
+      "aliases": [],
+      "category": "equipment",
+      "confidence": "medium",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_22"
+      ]
+    },
+    {
+      "term_id": "EQ-008",
+      "canonical_term": "כדור כוח",
+      "aliases": [],
+      "category": "equipment",
+      "confidence": "medium",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_10"
+      ]
+    },
+    {
+      "term_id": "EQ-009",
+      "canonical_term": "גלגל בטן",
+      "aliases": [],
+      "category": "equipment",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_12",
+        "audio_20",
+        "audio_22",
+        "audio_25",
+        "audio_26"
+      ]
+    },
+    {
+      "term_id": "MG-001",
+      "canonical_term": "מקרבי ירך",
+      "aliases": [
+        "מקרבי ערך"
+      ],
+      "category": "muscle_group",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": [
+        "audio_12"
+      ]
+    },
+    {
+      "term_id": "MG-002",
+      "canonical_term": "מרחיקי ירך",
+      "aliases": [
+        "מרחיקי ערך"
+      ],
+      "category": "muscle_group",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": [
+        "audio_12"
+      ]
+    },
+    {
+      "term_id": "MG-003",
+      "canonical_term": "hamstring",
+      "aliases": [
+        "המסטרינג",
+        "האמסטרנג"
+      ],
+      "category": "muscle_group",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_20",
+        "audio_22",
+        "audio_25",
+        "audio_26"
+      ]
+    },
+    {
+      "term_id": "MG-004",
+      "canonical_term": "hip flexors",
+      "aliases": [
+        "היפ פלקסורס"
+      ],
+      "category": "muscle_group",
+      "confidence": "medium",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": [
+        "audio_26"
+      ]
+    },
+    {
+      "term_id": "MG-005",
+      "canonical_term": null,
+      "aliases": [
+        "הארבע ראשי"
+      ],
+      "category": "muscle_group",
+      "confidence": "medium",
+      "normalization_safety": "review_required",
+      "source_recordings": [
+        "audio_14"
+      ]
+    },
+    {
+      "term_id": "MG-006",
+      "canonical_term": "glute",
+      "aliases": [
+        "הגלות"
+      ],
+      "category": "muscle_group",
+      "confidence": "medium",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_22"
+      ]
+    },
+    {
+      "term_id": "MG-007",
+      "canonical_term": "soleus",
+      "aliases": [
+        "סולאוס",
+        "הסולאוס"
+      ],
+      "category": "muscle_group",
+      "confidence": "medium",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_27"
+      ]
+    },
+    {
+      "term_id": "MG-008",
+      "canonical_term": "תאומים",
+      "aliases": [],
+      "category": "muscle_group",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_22",
+        "audio_25",
+        "audio_26",
+        "audio_27"
+      ]
+    },
+    {
+      "term_id": "MG-009",
+      "canonical_term": "גב תחתון",
+      "aliases": [
+        "גב דחתון"
+      ],
+      "category": "muscle_group",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": [
+        "audio_14",
+        "audio_23"
+      ]
+    },
+    {
+      "term_id": "MG-010",
+      "canonical_term": null,
+      "aliases": [
+        "bicep",
+        "יד קדמית",
+        "בייסאפ"
+      ],
+      "category": "muscle_group",
+      "confidence": "medium",
+      "normalization_safety": "review_required",
+      "source_recordings": [
+        "audio_5",
+        "audio_14",
+        "audio_23"
+      ]
+    },
+    {
+      "term_id": "MG-011",
+      "canonical_term": "Hips",
+      "aliases": [
+        "להיפס"
+      ],
+      "category": "anatomical_term",
+      "confidence": "medium",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_10"
+      ]
+    },
+    {
+      "term_id": "TM-001",
+      "canonical_term": "סופרסט",
+      "aliases": [
+        "סופו סט",
+        "סופר סט",
+        "superset"
+      ],
+      "category": "training_method",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_12",
+        "audio_14",
+        "audio_20",
+        "audio_22",
+        "audio_23",
+        "audio_25",
+        "audio_26",
+        "audio_27"
+      ]
+    },
+    {
+      "term_id": "TM-002",
+      "canonical_term": null,
+      "aliases": [
+        "סינגל סט",
+        "סט אחד"
+      ],
+      "category": "training_method",
+      "confidence": "medium",
+      "normalization_safety": "review_required",
+      "source_recordings": [
+        "audio_14",
+        "audio_23"
+      ]
+    },
+    {
+      "term_id": "TM-003",
+      "canonical_term": null,
+      "aliases": [
+        "מולטיסט",
+        "מולטי סט"
+      ],
+      "category": "training_method",
+      "confidence": "medium",
+      "normalization_safety": "review_required",
+      "source_recordings": [
+        "audio_22",
+        "audio_25",
+        "audio_26"
+      ]
+    },
+    {
+      "term_id": "TM-004",
+      "canonical_term": "איזומטרי",
+      "aliases": [
+        "איזומטרים"
+      ],
+      "category": "training_method",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_10",
+        "audio_20",
+        "audio_22",
+        "audio_25",
+        "audio_26",
+        "audio_27"
+      ]
+    },
+    {
+      "term_id": "TM-005",
+      "canonical_term": "hold",
+      "aliases": [
+        "הולד",
+        "החזקה",
+        "החזקות"
+      ],
+      "category": "training_method",
+      "confidence": "medium",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_12",
+        "audio_20",
+        "audio_25",
+        "audio_27"
+      ]
+    },
+    {
+      "term_id": "TM-006",
+      "canonical_term": "full range of motion",
+      "aliases": [],
+      "category": "training_method",
+      "confidence": "medium",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_10"
+      ]
+    },
+    {
+      "term_id": "TM-008",
+      "canonical_term": "rotational",
+      "aliases": [
+        "רוטיישנר"
+      ],
+      "category": "training_method",
+      "confidence": "low",
+      "normalization_safety": "review_required",
+      "source_recordings": [
+        "audio_10"
+      ]
+    },
+    {
+      "term_id": "QN-001",
+      "canonical_term": "סט",
+      "aliases": [
+        "סטים"
+      ],
+      "category": "workout_count",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_4",
+        "audio_5",
+        "audio_10",
+        "audio_12",
+        "audio_14",
+        "audio_20",
+        "audio_22",
+        "audio_23",
+        "audio_25",
+        "audio_26",
+        "audio_27"
+      ]
+    },
+    {
+      "term_id": "QN-002",
+      "canonical_term": "חזרות",
+      "aliases": [
+        "חזרה"
+      ],
+      "category": "workout_count",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_10",
+        "audio_12",
+        "audio_14",
+        "audio_20",
+        "audio_22",
+        "audio_23",
+        "audio_25",
+        "audio_26",
+        "audio_27"
+      ]
+    },
+    {
+      "term_id": "QN-003",
+      "canonical_term": "קילו",
+      "aliases": [],
+      "category": "weight_unit",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_3",
+        "audio_5",
+        "audio_10",
+        "audio_12",
+        "audio_14",
+        "audio_20",
+        "audio_22",
+        "audio_23",
+        "audio_25",
+        "audio_26",
+        "audio_27"
+      ]
+    },
+    {
+      "term_id": "QN-004",
+      "canonical_term": "שניות",
+      "aliases": [],
+      "category": "duration_unit",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_3",
+        "audio_10",
+        "audio_12",
+        "audio_20",
+        "audio_22",
+        "audio_25",
+        "audio_26",
+        "audio_27"
+      ]
+    },
+    {
+      "term_id": "QN-005",
+      "canonical_term": "כל יד",
+      "aliases": [],
+      "category": "load_scope",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_10",
+        "audio_14",
+        "audio_23",
+        "audio_25",
+        "audio_26",
+        "audio_27"
+      ]
+    },
+    {
+      "term_id": "QN-006",
+      "canonical_term": "כל רגל",
+      "aliases": [],
+      "category": "load_scope",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_20",
+        "audio_22",
+        "audio_26"
+      ]
+    },
+    {
+      "term_id": "QN-007",
+      "canonical_term": "טוטאל",
+      "aliases": [
+        "טוטל"
+      ],
+      "category": "load_scope",
+      "confidence": "medium",
+      "normalization_safety": "contextual_only",
+      "source_recordings": [
+        "audio_26"
+      ]
+    }
+  ],
+  "dictionary_version": "dev-0bbd60dc391e"
+}

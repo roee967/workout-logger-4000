@@ -1,0 +1,3017 @@
+[
+    {
+        "raw_input": "Mon 21/9, push day. Started around 18:30 at the gym. Bench was 20kg bar + 10 each side, 8 reps, then 30 each side for 6 and 5. Felt heavy today. Superset those with cable rows: 12 reps at 35, 12 at 40, then 10 at 40. After that OHP 25kg x 8 x 3. Last set was ugly but completed.",
+        "expected": {
+            "session_date": "2026-09-21",
+            "session_name": "Push Day",
+            "session_place": "gym",
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "Bench was 20kg bar + 10 each side, 8 reps, then 30 each side for 6 and 5. Felt heavy today.",
+                    "exercise_name": "Bench press",
+                    "sets": [
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 6,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 5,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "20 kg bar + 10 kg each side for the first set; 30 kg each side for the second and third sets. Total bar weight was not explicitly confirmed."
+                },
+                {
+                    "verbatim_raw_text": "cable rows: 12 reps at 35, 12 at 40, then 10 at 40.",
+                    "exercise_name": "Cable row",
+                    "sets": [
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 35.0
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 40.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 40.0
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "OHP 25kg x 8 x 3. Last set was ugly but completed.",
+                    "exercise_name": "Overhead press",
+                    "sets": [
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 25.0
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 25.0
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 25.0
+                        }
+                    ],
+                    "notes": "Last set was ugly but completed."
+                }
+            ],
+            "session_notes": "Started around 18:30 at the gym. Bench and cable rows were supersetted."
+        }
+    },
+    {
+        "raw_input": "22.9.26 — lower. Warmup doesn't count: 5 min bike + some bodyweight squats. Main stuff: hack squat 40 for 10, 45 for 8, same 45 again for 7. Then leg curl 20x12x3. I paired it with calf raises, which were BW 20, 18, 17. Finished with 3 x 30 sec wall sit.",
+        "expected": {
+            "session_date": "2026-09-22",
+            "session_name": "Lower",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "hack squat 40 for 10, 45 for 8, same 45 again for 7.",
+                    "exercise_name": "Hack squat",
+                    "sets": [
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 40.0
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 45.0
+                        },
+                        {
+                            "rep_count": 7,
+                            "duration_seconds": null,
+                            "weight_kg": 45.0
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "leg curl 20x12x3.",
+                    "exercise_name": "Leg curl",
+                    "sets": [
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 20.0
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 20.0
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 20.0
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "calf raises, which were BW 20, 18, 17.",
+                    "exercise_name": "Calf raise",
+                    "sets": [
+                        {
+                            "rep_count": 20,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 18,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 17,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Bodyweight only."
+                },
+                {
+                    "verbatim_raw_text": "3 x 30 sec wall sit.",
+                    "exercise_name": "Wall sit",
+                    "sets": [
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 30,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 30,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 30,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": null
+                }
+            ],
+            "session_notes": "Warmup: 5 min bike + bodyweight squats. Warmup not counted as main workout."
+        }
+    },
+    {
+        "raw_input": "Wednesday evening, pull. 1A pullups: 7 / 6 / 5, all BW. 1B face pulls 15kg 15x3. Then one-arm DB row, 22.5 in the right hand and 20 in the left, 10 each side for 3 rounds. Weirdly left felt stronger. Hammer curls 12.5 each hand: 10, 9, 8. Done.",
+        "expected": {
+            "session_date": "2026-09-23",
+            "session_name": "Evening Pull Session",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "1A pullups: 7 / 6 / 5, all BW.",
+                    "exercise_name": "Pull-up",
+                    "sets": [
+                        {
+                            "rep_count": 7,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 6,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 5,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "1B face pulls 15kg 15x3.",
+                    "exercise_name": "Face pull",
+                    "sets": [
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": 15.0
+                        },
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": 15.0
+                        },
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": 15.0
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "one-arm DB row, 22.5 in the right hand and 20 in the left, 10 each side for 3 rounds. Weirdly left felt stronger.",
+                    "exercise_name": "One-arm dumbbell row",
+                    "sets": [
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 22.5
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 22.5
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 22.5
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 20.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 20.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 20.0
+                        }
+                    ],
+                    "notes": "22.5 kg right hand; 20 kg left hand. 3 sets per side. Left felt stronger."
+                },
+                {
+                    "verbatim_raw_text": "Hammer curls 12.5 each hand: 10, 9, 8.",
+                    "exercise_name": "Hammer curl",
+                    "sets": [
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 12.5
+                        },
+                        {
+                            "rep_count": 9,
+                            "duration_seconds": null,
+                            "weight_kg": 12.5
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 12.5
+                        }
+                    ],
+                    "notes": "12.5 kg in each hand."
+                }
+            ],
+            "session_notes": "pullups and face pulls supersetted"
+        }
+    },
+    {
+        "raw_input": "24/9, Saturday actually. Full body at home. Did ring dips 8,8,7 (no added weight), then Bulgarian split squats holding 16s — 10 each leg x 3. The 16s are dumbbells, one in each hand. Plank after: 45 sec, 45, 60. On the last one I had to stop for maybe 2 sec at around 50 sec and then continue.",
+        "expected": {
+            "session_date": "2026-09-24",
+            "session_name": "Full Body",
+            "session_place": "home",
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "ring dips 8,8,7 (no added weight)",
+                    "exercise_name": "Ring dip",
+                    "sets": [
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 7,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Bodyweight only."
+                },
+                {
+                    "verbatim_raw_text": "Bulgarian split squats holding 16s — 10 each leg x 3. The 16s are dumbbells, one in each hand.",
+                    "exercise_name": "Bulgarian split squat",
+                    "sets": [
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 32.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 32.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 32.0
+                        }
+                    ],
+                    "notes": "16 kg dumbbell in each hand; 32 kg total external load. 10 reps each leg per set."
+                },
+                {
+                    "verbatim_raw_text": "Plank after: 45 sec, 45, 60. On the last one I had to stop for maybe 2 sec at around 50 sec and then continue.",
+                    "exercise_name": "Plank",
+                    "sets": [
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 45,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 45,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 60,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Last set included an approximately 2-second pause around the 50-second mark."
+                }
+            ],
+            "session_notes": "Full-body workout at home."
+        }
+    },
+    {
+        "raw_input": "25-09-26, legs. 1) single leg RDL: 8kg x 12, 12 x 10, then 16 x 8. All on Bosu except the last set. 2) Copenhagen, short lever, 3 sets of 20 sec each side. 3) seated leg extension 30kg 12, 11, 9. Last set to failure. Also did some random mobility between sets.",
+        "expected": {
+            "session_date": "2026-09-25",
+            "session_name": "Legs",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "single leg RDL: 8kg x 12, 12 x 10, then 16 x 8. All on Bosu except the last set.",
+                    "exercise_name": "Single leg RDL",
+                    "sets": [
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 8.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 12.0
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 16.0
+                        }
+                    ],
+                    "notes": "First two sets on Bosu; last set without Bosu."
+                },
+                {
+                    "verbatim_raw_text": "Copenhagen, short lever, 3 sets of 20 sec each side.",
+                    "exercise_name": "Copenhagen",
+                    "sets": [
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 20,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 20,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 20,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Short lever; each set performed on each side."
+                },
+                {
+                    "verbatim_raw_text": "seated leg extension 30kg 12, 11, 9. Last set to failure.",
+                    "exercise_name": "Seated leg extension",
+                    "sets": [
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 30.0
+                        },
+                        {
+                            "rep_count": 11,
+                            "duration_seconds": null,
+                            "weight_kg": 30.0
+                        },
+                        {
+                            "rep_count": 9,
+                            "duration_seconds": null,
+                            "weight_kg": 30.0
+                        }
+                    ],
+                    "notes": "Last set to failure."
+                }
+            ],
+            "session_notes": "Random mobility work was performed between sets."
+        }
+    },
+    {
+        "raw_input": "26/9 chest + arms. Started incline DB press 15kg each: 12, 10, 10. Immediately after each set did pushups to whatever was left in the tank: 8, 7, 5. Then cable triceps 25kg 15x2 and 30kg 11. Biceps was just curls, 10kg per hand for 12/12/10. Pretty short session, ~40 min.",
+        "expected": {
+            "session_date": "2026-09-26",
+            "session_name": "Chest + Arms",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "incline DB press 15kg each: 12, 10, 10.",
+                    "exercise_name": "Incline dumbbell press",
+                    "sets": [
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 30.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 30.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 30.0
+                        }
+                    ],
+                    "notes": "15 kg dumbbell in each hand; 30 kg total external load."
+                },
+                {
+                    "verbatim_raw_text": "pushups to whatever was left in the tank: 8, 7, 5.",
+                    "exercise_name": "Push-up",
+                    "sets": [
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 7,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 5,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Performed immediately after each incline dumbbell press set."
+                },
+                {
+                    "verbatim_raw_text": "cable triceps 25kg 15x2 and 30kg 11.",
+                    "exercise_name": "Cable triceps extension",
+                    "sets": [
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": 25.0
+                        },
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": 25.0
+                        },
+                        {
+                            "rep_count": 11,
+                            "duration_seconds": null,
+                            "weight_kg": 30.0
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "curls, 10kg per hand for 12/12/10.",
+                    "exercise_name": "Dumbbell curl",
+                    "sets": [
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 20.0
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 20.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 20.0
+                        }
+                    ],
+                    "notes": "10 kg dumbbell in each hand; 20 kg total external load."
+                }
+            ],
+            "session_notes": "Short session, approximately 40 minutes."
+        }
+    },
+    {
+        "raw_input": "Sun 27/9 — easy recovery thing. 10 min treadmill walk, then 3 rounds: air squat 20, reverse lunge 10/leg, dead hang 30 sec. Didn't really count this as training but logging it anyway. Last dead hang was 42 sec.",
+        "expected": {
+            "session_date": "2026-09-27",
+            "session_name": "Recovery",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "10 min treadmill walk",
+                    "exercise_name": "Treadmill walk",
+                    "sets": [
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 600,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "air squat 20",
+                    "exercise_name": "Air squat",
+                    "sets": [
+                        {
+                            "rep_count": 20,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 20,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 20,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Three rounds."
+                },
+                {
+                    "verbatim_raw_text": "reverse lunge 10/leg",
+                    "exercise_name": "Reverse lunge",
+                    "sets": [
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "10 reps per leg; three rounds."
+                },
+                {
+                    "verbatim_raw_text": "dead hang 30 sec. Last dead hang was 42 sec.",
+                    "exercise_name": "Dead hang",
+                    "sets": [
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 30,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 30,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 42,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": null
+                }
+            ],
+            "session_notes": "User described this as recovery work rather than a training session."
+        }
+    },
+    {
+        "raw_input": "28/9. Back day. Lat pulldown: 45 x 10, 45 x 10, then bumped it one plate and got 7. Machine says 50 but no idea if that's actually kg. Don't convert it. Seated row was 40kg 12, 12, 10. Face pulls 17.5 for 15, 15, 13.",
+        "expected": {
+            "session_date": "2026-09-28",
+            "session_name": "Back Day",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "Lat pulldown: 45 x 10, 45 x 10, then bumped it one plate and got 7. Machine says 50 but no idea if that's actually kg. Don't convert it.",
+                    "exercise_name": "Lat pulldown",
+                    "sets": [
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 45.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 45.0
+                        },
+                        {
+                            "rep_count": 7,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Machine displayed 50 on the final set, but the user explicitly states the unit is unknown; do not interpret it as kg."
+                },
+                {
+                    "verbatim_raw_text": "Seated row was 40kg 12, 12, 10.",
+                    "exercise_name": "Seated row",
+                    "sets": [
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 40.0
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 40.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 40.0
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "Face pulls 17.5 for 15, 15, 13.",
+                    "exercise_name": "Face pull",
+                    "sets": [
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": 17.5
+                        },
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": 17.5
+                        },
+                        {
+                            "rep_count": 13,
+                            "duration_seconds": null,
+                            "weight_kg": 17.5
+                        }
+                    ],
+                    "notes": null
+                }
+            ],
+            "session_notes": "Do not treat the final lat pulldown machine value of 50 as kilograms."
+        }
+    },
+    {
+        "raw_input": "29 Sep, legs again lol. Started with RDL: 40kg x 10, x10, x8. Then Bulgarian split squat 12 each hand x 8 each leg for 3. Superset with standing calf: 20kg 15, 15, 12. On RDL I used straps on set 3 only. Hamstrings felt good.",
+        "expected": {
+            "session_date": "2026-09-29",
+            "session_name": "Legs",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "RDL: 40kg x 10, x10, x8.",
+                    "exercise_name": "Romanian deadlift",
+                    "sets": [
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 40.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 40.0
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 40.0
+                        }
+                    ],
+                    "notes": "Straps used on set 3 only."
+                },
+                {
+                    "verbatim_raw_text": "Bulgarian split squat 12 each hand x 8 each leg for 3.",
+                    "exercise_name": "Bulgarian split squat",
+                    "sets": [
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 24.0
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 24.0
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 24.0
+                        }
+                    ],
+                    "notes": "12 kg dumbbell in each hand; 8 reps per leg."
+                },
+                {
+                    "verbatim_raw_text": "standing calf: 20kg 15, 15, 12.",
+                    "exercise_name": "Standing calf raise",
+                    "sets": [
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": 20.0
+                        },
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": 20.0
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 20.0
+                        }
+                    ],
+                    "notes": null
+                }
+            ],
+            "session_notes": "Bulgarian split squats and standing calf raises were supersetted. Hamstrings felt good."
+        }
+    },
+    {
+        "raw_input": "30/9 morning. Quick upper. Push-ups 25 then 20 then 17. Ring rows feet elevated: 12, 12, 10. Added a 5kg plate to my lap for the last two, so 12, 12, 10 with only last two weighted? Actually first was BW, second and third +5. Finished with hollow hold 35 sec + 30 sec + 25 sec.",
+        "expected": {
+            "session_date": "2026-09-30",
+            "session_name": "Upper",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "Push-ups 25 then 20 then 17.",
+                    "exercise_name": "Push-up",
+                    "sets": [
+                        {
+                            "rep_count": 25,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 20,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 17,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "Ring rows feet elevated: 12, 12, 10. Added a 5kg plate to my lap for the last two, so 12, 12, 10 with only last two weighted? Actually first was BW, second and third +5.",
+                    "exercise_name": "Ring row",
+                    "sets": [
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 5.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 5.0
+                        }
+                    ],
+                    "notes": "Feet elevated. First set bodyweight; second and third sets with a 5 kg plate on the lap."
+                },
+                {
+                    "verbatim_raw_text": "hollow hold 35 sec + 30 sec + 25 sec.",
+                    "exercise_name": "Hollow body hold",
+                    "sets": [
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 35,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 30,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 25,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": null
+                }
+            ],
+            "session_notes": "Quick upper-body session in the morning."
+        }
+    },
+    {
+        "raw_input": "Oct 1 — soccer strength thing after work. Copenhagen 3x8 each side, last rep each set held for 5 sec. Then adductor machine 25kg for 12, 12, 10. Single-leg calf raises: BW 15/leg, 15/leg, then 12 holding 10kg. I was rushing so rests were basically 30-45 sec.",
+        "expected": {
+            "session_date": "2026-10-01",
+            "session_name": "Soccer Strength",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "Copenhagen 3x8 each side, last rep each set held for 5 sec.",
+                    "exercise_name": "Copenhagen",
+                    "sets": [
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "8 reps each side per set. Last rep of each set held for 5 seconds."
+                },
+                {
+                    "verbatim_raw_text": "adductor machine 25kg for 12, 12, 10.",
+                    "exercise_name": "Adductor machine",
+                    "sets": [
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 25.0
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 25.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 25.0
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "Single-leg calf raises: BW 15/leg, 15/leg, then 12 holding 10kg.",
+                    "exercise_name": "Single-leg calf raise",
+                    "sets": [
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 10.0
+                        }
+                    ],
+                    "notes": "First two sets bodyweight; third set holding 10 kg."
+                }
+            ],
+            "session_notes": "Short rests of approximately 30–45 seconds because the user was rushing."
+        }
+    },
+    {
+        "raw_input": "10/2/26 07:15 - morning push. Incline bench: 30kg for 10, 35 for 8, 35 for 7. Last rep assisted by spotter. Then lateral raises 7.5s x 15 x 3 (each hand). Triceps rope thing 22.5 x 12, 22.5 x 11, 20 x 13. Felt pretty normal.",
+        "expected": {
+            "session_date": "2026-02-10",
+            "session_name": "Morning Push",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "Incline bench: 30kg for 10, 35 for 8, 35 for 7. Last rep assisted by spotter.",
+                    "exercise_name": "Incline bench press",
+                    "sets": [
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 30.0
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 35.0
+                        },
+                        {
+                            "rep_count": 7,
+                            "duration_seconds": null,
+                            "weight_kg": 35.0
+                        }
+                    ],
+                    "notes": "Last rep of final set was assisted by a spotter."
+                },
+                {
+                    "verbatim_raw_text": "lateral raises 7.5s x 15 x 3 (each hand).",
+                    "exercise_name": "Dumbbell lateral raise",
+                    "sets": [
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": 15.0
+                        },
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": 15.0
+                        },
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": 15.0
+                        }
+                    ],
+                    "notes": "7.5 kg dumbbell in each hand; 15 kg total external load."
+                },
+                {
+                    "verbatim_raw_text": "Triceps rope thing 22.5 x 12, 22.5 x 11, 20 x 13.",
+                    "exercise_name": "Rope triceps extension",
+                    "sets": [
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 22.5
+                        },
+                        {
+                            "rep_count": 11,
+                            "duration_seconds": null,
+                            "weight_kg": 22.5
+                        },
+                        {
+                            "rep_count": 13,
+                            "duration_seconds": null,
+                            "weight_kg": 20.0
+                        }
+                    ],
+                    "notes": null
+                }
+            ],
+            "session_notes": "Morning session at 07:15. Felt pretty normal."
+        }
+    },
+    {
+        "raw_input": "2/10. Deadlift day-ish. Conventional deadlift: 60x5, 70x5, 80x3, 80x3. Then RDL with the same bar, 50 for 10x3. Tried 60 on the fourth but only got 6 so stopped there. Did not do the planned rows because lower back was getting tired.",
+        "expected": {
+            "session_date": "2026-10-02",
+            "session_name": "Deadlift Day",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "Conventional deadlift: 60x5, 70x5, 80x3, 80x3.",
+                    "exercise_name": "Deadlift",
+                    "sets": [
+                        {
+                            "rep_count": 5,
+                            "duration_seconds": null,
+                            "weight_kg": 60.0
+                        },
+                        {
+                            "rep_count": 5,
+                            "duration_seconds": null,
+                            "weight_kg": 70.0
+                        },
+                        {
+                            "rep_count": 3,
+                            "duration_seconds": null,
+                            "weight_kg": 80.0
+                        },
+                        {
+                            "rep_count": 3,
+                            "duration_seconds": null,
+                            "weight_kg": 80.0
+                        }
+                    ],
+                    "notes": "Conventional deadlift."
+                },
+                {
+                    "verbatim_raw_text": "RDL with the same bar, 50 for 10x3. Tried 60 on the fourth but only got 6 so stopped there.",
+                    "exercise_name": "Romanian deadlift",
+                    "sets": [
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 50.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 50.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 50.0
+                        },
+                        {
+                            "rep_count": 6,
+                            "duration_seconds": null,
+                            "weight_kg": 60.0
+                        }
+                    ],
+                    "notes": "Fourth set at 60 kg was stopped after 6 reps."
+                }
+            ],
+            "session_notes": "Planned rows were skipped because lower back was getting tired."
+        }
+    },
+    {
+        "raw_input": "03.10.26 — home pull. 4 rounds of: 6 pullups + 10 ring rows + 20 sec hang. Except round 3 pullups were only 5. I used a band for the final 2 pullups in round 4. Ring rows were feet on floor every time. No weights.",
+        "expected": {
+            "session_date": "2026-10-03",
+            "session_name": "Home Pull",
+            "session_place": "home",
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "4 rounds of: 6 pullups + 10 ring rows + 20 sec hang. Except round 3 pullups were only 5. I used a band for the final 2 pullups in round 4.",
+                    "exercise_name": "Pull-up",
+                    "sets": [
+                        {
+                            "rep_count": 6,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 6,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 5,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 6,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Round 4 included a resistance band for the final 2 reps. No added weight."
+                },
+                {
+                    "verbatim_raw_text": "10 ring rows",
+                    "exercise_name": "Ring row",
+                    "sets": [
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Feet on floor for all sets."
+                },
+                {
+                    "verbatim_raw_text": "20 sec hang",
+                    "exercise_name": "Dead hang",
+                    "sets": [
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 20,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 20,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 20,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 20,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": null
+                }
+            ],
+            "session_notes": "Four-round home circuit. No external weights."
+        }
+    },
+    {
+        "raw_input": "4 Oct gym. Squats first: 20kg warmup x10, 40 x8, 50 x6, 50 x6. Don't include the warmup in the working sets. Then walking lunges 10kg each hand, 12 steps each leg, 3 sets. Calf press on leg press 70kg 15, 14, 12. I think machine carriage itself adds weight but no clue how much.",
+        "expected": {
+            "session_date": "2026-10-04",
+            "session_name": "Legs",
+            "session_place": "gym",
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "Squats first: 20kg warmup x10, 40 x8, 50 x6, 50 x6. Don't include the warmup in the working sets.",
+                    "exercise_name": "Squat",
+                    "sets": [
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 40.0
+                        },
+                        {
+                            "rep_count": 6,
+                            "duration_seconds": null,
+                            "weight_kg": 50.0
+                        },
+                        {
+                            "rep_count": 6,
+                            "duration_seconds": null,
+                            "weight_kg": 50.0
+                        }
+                    ],
+                    "notes": "20 kg x10 warmup explicitly excluded from working sets."
+                },
+                {
+                    "verbatim_raw_text": "walking lunges 10kg each hand, 12 steps each leg, 3 sets.",
+                    "exercise_name": "Walking lunge",
+                    "sets": [
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 20.0
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 20.0
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 20.0
+                        }
+                    ],
+                    "notes": "10 kg dumbbell in each hand; 12 steps per leg."
+                },
+                {
+                    "verbatim_raw_text": "Calf press on leg press 70kg 15, 14, 12. I think machine carriage itself adds weight but no clue how much.",
+                    "exercise_name": "Leg press calf raise",
+                    "sets": [
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": 70.0
+                        },
+                        {
+                            "rep_count": 14,
+                            "duration_seconds": null,
+                            "weight_kg": 70.0
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 70.0
+                        }
+                    ],
+                    "notes": "70 kg refers to the loaded plates; machine carriage weight is unknown and excluded."
+                }
+            ],
+            "session_notes": null
+        }
+    },
+    {
+        "raw_input": "5/10, 6pm. Chest + back supersets. A1 flat DB press 17.5 each, 10/9/8. A2 chest-supported row 20 each, 12/12/10. B1 dips BW 10/8/7. B2 pulldown 45kg 10/9/8. Rested about 90 sec between rounds.",
+        "expected": {
+            "session_date": "2026-10-05",
+            "session_name": "Chest + Back",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "A1 flat DB press 17.5 each, 10/9/8.",
+                    "exercise_name": "Dumbbell bench press",
+                    "sets": [
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 35.0
+                        },
+                        {
+                            "rep_count": 9,
+                            "duration_seconds": null,
+                            "weight_kg": 35.0
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 35.0
+                        }
+                    ],
+                    "notes": "17.5 kg dumbbell in each hand; 35 kg total external load."
+                },
+                {
+                    "verbatim_raw_text": "A2 chest-supported row 20 each, 12/12/10.",
+                    "exercise_name": "Chest-supported row",
+                    "sets": [
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 40.0
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 40.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 40.0
+                        }
+                    ],
+                    "notes": "20 kg dumbbell in each hand; 40 kg total external load."
+                },
+                {
+                    "verbatim_raw_text": "B1 dips BW 10/8/7.",
+                    "exercise_name": "Dip",
+                    "sets": [
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 7,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Bodyweight only."
+                },
+                {
+                    "verbatim_raw_text": "B2 pulldown 45kg 10/9/8.",
+                    "exercise_name": "Lat pulldown",
+                    "sets": [
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 45.0
+                        },
+                        {
+                            "rep_count": 9,
+                            "duration_seconds": null,
+                            "weight_kg": 45.0
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 45.0
+                        }
+                    ],
+                    "notes": null
+                }
+            ],
+            "session_notes": "A1/A2 and B1/B2 were performed as supersets. Approximately 90 seconds rest between rounds."
+        }
+    },
+    {
+        "raw_input": "6 Oct — mobility-ish leg maintenance. Hip airplanes 6 per side x 2. Then step-downs from a box, 8 each leg, 8 each leg, then 6 each because right knee felt weird. No weight. Finish: single-leg balance 30 sec left, 30 right, 45 left, 45 right.",
+        "expected": {
+            "session_date": "2026-10-06",
+            "session_name": "Leg Maintenance",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "Hip airplanes 6 per side x 2.",
+                    "exercise_name": "Hip airplane",
+                    "sets": [
+                        {
+                            "rep_count": 6,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 6,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "6 reps per side."
+                },
+                {
+                    "verbatim_raw_text": "step-downs from a box, 8 each leg, 8 each leg, then 6 each because right knee felt weird. No weight.",
+                    "exercise_name": "Step-down",
+                    "sets": [
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 6,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "8 reps each leg for first two sets, 6 each leg for third. Bodyweight only. User noted right knee felt weird."
+                },
+                {
+                    "verbatim_raw_text": "single-leg balance 30 sec left, 30 right, 45 left, 45 right.",
+                    "exercise_name": "Single-leg balance",
+                    "sets": [
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 30,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 30,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 45,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 45,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Alternating left and right: 30s left, 30s right, 45s left, 45s right."
+                }
+            ],
+            "session_notes": "Mobility/leg-maintenance session."
+        }
+    },
+    {
+        "raw_input": "7.10.26. Did my usual upper template but changed the order. OHP first: 20 x 10, 25 x 8, then same 25 for 6. Pullups between sets, 6/6/5. Later I did ring dips 3 sets of 10, except last was 8. No added load anywhere. Shoulder felt fine.",
+        "expected": {
+            "session_date": "2026-10-07",
+            "session_name": "Upper",
+            "session_place": null,
+            "session_template": "usual upper template",
+            "exercises": [
+                {
+                    "verbatim_raw_text": "OHP first: 20 x 10, 25 x 8, then same 25 for 6.",
+                    "exercise_name": "Overhead press",
+                    "sets": [
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 20.0
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 25.0
+                        },
+                        {
+                            "rep_count": 6,
+                            "duration_seconds": null,
+                            "weight_kg": 25.0
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "Pullups between sets, 6/6/5.",
+                    "exercise_name": "Pull-up",
+                    "sets": [
+                        {
+                            "rep_count": 6,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 6,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 5,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Performed between overhead press sets; bodyweight only."
+                },
+                {
+                    "verbatim_raw_text": "ring dips 3 sets of 10, except last was 8. No added load anywhere.",
+                    "exercise_name": "Ring dip",
+                    "sets": [
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Bodyweight only."
+                }
+            ],
+            "session_notes": "Used usual upper template but changed exercise order. Shoulder felt fine."
+        }
+    },
+    {
+        "raw_input": "8/10. Friday football prep. 3 rounds: Copenhagen 10 each, lateral band walks 12 each direction, then pogo jumps x20. On Copenhagen last rep each side was a 10-second hold. Band has no measurable weight obviously. Pogo was just bodyweight. This was more activation than workout.",
+        "expected": {
+            "session_date": "2026-10-08",
+            "session_name": "Football Prep",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "Copenhagen 10 each, ... On Copenhagen last rep each side was a 10-second hold.",
+                    "exercise_name": "Copenhagen",
+                    "sets": [
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "10 reps each side. Last rep of each set held for 10 seconds."
+                },
+                {
+                    "verbatim_raw_text": "lateral band walks 12 each direction",
+                    "exercise_name": "Lateral band walk",
+                    "sets": [
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "12 steps/reps in each direction. Resistance band used; band resistance not quantified."
+                },
+                {
+                    "verbatim_raw_text": "pogo jumps x20.",
+                    "exercise_name": "Pogo jump",
+                    "sets": [
+                        {
+                            "rep_count": 20,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 20,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 20,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Bodyweight only."
+                }
+            ],
+            "session_notes": "Three-round activation session before football rather than a full workout."
+        }
+    },
+    {
+        "raw_input": "9/10 — arms. EZ curls: 10kg plates on the bar, 12, 12, 10. I don't know the bar weight so just log 10 as the load, not 20 or anything. Rope pushdown 25kg 15, 14, 12. Then hammer curl drop set: 12.5s for 8, immediately 10s for 6, immediately 7.5s for 7.",
+        "expected": {
+            "session_date": "2026-10-09",
+            "session_name": "Arms",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "EZ curls: 10kg plates on the bar, 12, 12, 10. I don't know the bar weight so just log 10 as the load, not 20 or anything.",
+                    "exercise_name": "EZ-bar curl",
+                    "sets": [
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 10.0
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 10.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 10.0
+                        }
+                    ],
+                    "notes": "10 kg of plates explicitly logged as load; EZ-bar weight is unknown and excluded."
+                },
+                {
+                    "verbatim_raw_text": "Rope pushdown 25kg 15, 14, 12.",
+                    "exercise_name": "Rope triceps extension",
+                    "sets": [
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": 25.0
+                        },
+                        {
+                            "rep_count": 14,
+                            "duration_seconds": null,
+                            "weight_kg": 25.0
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 25.0
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "hammer curl drop set: 12.5s for 8, immediately 10s for 6, immediately 7.5s for 7.",
+                    "exercise_name": "Hammer curl",
+                    "sets": [
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 25.0
+                        },
+                        {
+                            "rep_count": 6,
+                            "duration_seconds": null,
+                            "weight_kg": 20.0
+                        },
+                        {
+                            "rep_count": 7,
+                            "duration_seconds": null,
+                            "weight_kg": 15.0
+                        }
+                    ],
+                    "notes": "Drop set with 12.5 kg, then 10 kg, then 7.5 kg dumbbell in each hand. No rest between drops."
+                }
+            ],
+            "session_notes": null
+        }
+    },
+    {
+        "raw_input": "10 Oct, 11am. Long one. Started with 5 min rower, then bench 40 x 8, 40 x 8, 42.5 x 6. Squat later 50 x 8 x 3. In between those I did 3 rounds of ab wheel: 15, 13, 12. At the end farmer carries, 24kg in each hand for 30m, 30m, 25m. Grip gave up on last one.",
+        "expected": {
+            "session_date": "2026-10-10",
+            "session_name": "Full Body",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "5 min rower",
+                    "exercise_name": "Rowing machine",
+                    "sets": [
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 300,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Warm-up."
+                },
+                {
+                    "verbatim_raw_text": "bench 40 x 8, 40 x 8, 42.5 x 6.",
+                    "exercise_name": "Bench press",
+                    "sets": [
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 40.0
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 40.0
+                        },
+                        {
+                            "rep_count": 6,
+                            "duration_seconds": null,
+                            "weight_kg": 42.5
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "Squat later 50 x 8 x 3.",
+                    "exercise_name": "Squat",
+                    "sets": [
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 50.0
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 50.0
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 50.0
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "3 rounds of ab wheel: 15, 13, 12.",
+                    "exercise_name": "Ab wheel",
+                    "sets": [
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 13,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "farmer carries, 24kg in each hand for 30m, 30m, 25m.",
+                    "exercise_name": "Farmer carry",
+                    "sets": [
+                        {
+                            "rep_count": null,
+                            "duration_seconds": null,
+                            "weight_kg": 48.0
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": null,
+                            "weight_kg": 48.0
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": null,
+                            "weight_kg": 48.0
+                        }
+                    ],
+                    "notes": "24 kg in each hand; distances were 30 m, 30 m, and 25 m. Third carry ended when grip gave up."
+                }
+            ],
+            "session_notes": "Long full-body session starting at 11:00. Farmer carries performed for distance rather than repetitions."
+        }
+    },
+    {
+        "raw_input": "11/10. Leg curl was weird today: 15kg x 15, then I accidentally moved the pin to 20 and did 12, then back to 15 for 13. Then hip thrust 60kg 10x3. Actually scratch that, hip thrust was 50kg, I remembered wrong. Keep 50. Finished with bodyweight squats 25 reps.",
+        "expected": {
+            "session_date": "2026-10-11",
+            "session_name": "Legs",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "Leg curl was weird today: 15kg x 15, then I accidentally moved the pin to 20 and did 12, then back to 15 for 13.",
+                    "exercise_name": "Leg curl",
+                    "sets": [
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": 15.0
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 20.0
+                        },
+                        {
+                            "rep_count": 13,
+                            "duration_seconds": null,
+                            "weight_kg": 15.0
+                        }
+                    ],
+                    "notes": "Second set was accidentally performed at 20 kg."
+                },
+                {
+                    "verbatim_raw_text": "hip thrust 60kg 10x3. Actually scratch that, hip thrust was 50kg, I remembered wrong. Keep 50.",
+                    "exercise_name": "Hip thrust",
+                    "sets": [
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 50.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 50.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 50.0
+                        }
+                    ],
+                    "notes": "User explicitly corrected the initially stated 60 kg to 50 kg."
+                },
+                {
+                    "verbatim_raw_text": "bodyweight squats 25 reps.",
+                    "exercise_name": "Bodyweight squat",
+                    "sets": [
+                        {
+                            "rep_count": 25,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Bodyweight only."
+                }
+            ],
+            "session_notes": null
+        }
+    },
+    {
+        "raw_input": "12 Oct — morning circuit at park. 5 rounds but not perfectly: pullups 5 each round except round 5 = 4. Pushups 15 each round. Walking lunges 10 per leg each round. Then hangs 20 sec after rounds 1-3 only. No equipment besides bar, all BW. Took around 25 mins.",
+        "expected": {
+            "session_date": "2026-10-12",
+            "session_name": "Park Circuit",
+            "session_place": "park",
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "pullups 5 each round except round 5 = 4.",
+                    "exercise_name": "Pull-up",
+                    "sets": [
+                        {
+                            "rep_count": 5,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 5,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 5,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 5,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 4,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Bodyweight only."
+                },
+                {
+                    "verbatim_raw_text": "Pushups 15 each round.",
+                    "exercise_name": "Push-up",
+                    "sets": [
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Bodyweight only."
+                },
+                {
+                    "verbatim_raw_text": "Walking lunges 10 per leg each round.",
+                    "exercise_name": "Walking lunge",
+                    "sets": [
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "10 reps per leg per round; bodyweight only."
+                },
+                {
+                    "verbatim_raw_text": "Then hangs 20 sec after rounds 1-3 only.",
+                    "exercise_name": "Dead hang",
+                    "sets": [
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 20,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 20,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 20,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Performed after rounds 1, 2, and 3 only."
+                }
+            ],
+            "session_notes": "Approximately 25 minutes. Five-round bodyweight park circuit."
+        }
+    },
+    {
+        "raw_input": "13/10. Chest. Flat bench 45kg 5x5. Well, first set was actually 5, second 5, third 5, fourth 4, fifth 4. So 5/5/5/4/4. Then incline machine 35 for 12, 11, 10. Pec deck 30 x 15 twice. Left side lagged a little on pec deck.",
+        "expected": {
+            "session_date": "2026-10-13",
+            "session_name": "Chest",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "Flat bench 45kg 5x5. Well, first set was actually 5, second 5, third 5, fourth 4, fifth 4. So 5/5/5/4/4.",
+                    "exercise_name": "Bench press",
+                    "sets": [
+                        {
+                            "rep_count": 5,
+                            "duration_seconds": null,
+                            "weight_kg": 45.0
+                        },
+                        {
+                            "rep_count": 5,
+                            "duration_seconds": null,
+                            "weight_kg": 45.0
+                        },
+                        {
+                            "rep_count": 5,
+                            "duration_seconds": null,
+                            "weight_kg": 45.0
+                        },
+                        {
+                            "rep_count": 4,
+                            "duration_seconds": null,
+                            "weight_kg": 45.0
+                        },
+                        {
+                            "rep_count": 4,
+                            "duration_seconds": null,
+                            "weight_kg": 45.0
+                        }
+                    ],
+                    "notes": "User corrected an initial shorthand of 5x5 to actual reps of 5/5/5/4/4."
+                },
+                {
+                    "verbatim_raw_text": "incline machine 35 for 12, 11, 10.",
+                    "exercise_name": "Incline chest press machine",
+                    "sets": [
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 35.0
+                        },
+                        {
+                            "rep_count": 11,
+                            "duration_seconds": null,
+                            "weight_kg": 35.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 35.0
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "Pec deck 30 x 15 twice. Left side lagged a little on pec deck.",
+                    "exercise_name": "Pec deck",
+                    "sets": [
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": 30.0
+                        },
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": 30.0
+                        }
+                    ],
+                    "notes": "Left side lagged slightly."
+                }
+            ],
+            "session_notes": null
+        }
+    },
+    {
+        "raw_input": "14 Oct, probably 7ish. Full body. Goblet squat 24kg x 12 x 3. One-arm DB row: 18kg, 12 each side x 3. Pushups 20, 17, 15. Then calf raises on a step, holding the same 24kg kettlebell for 15, 14, 12. Last set paused at the top for every rep.",
+        "expected": {
+            "session_date": "2026-10-14",
+            "session_name": "Full Body",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "Goblet squat 24kg x 12 x 3.",
+                    "exercise_name": "Goblet squat",
+                    "sets": [
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 24.0
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 24.0
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 24.0
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "One-arm DB row: 18kg, 12 each side x 3.",
+                    "exercise_name": "One-arm dumbbell row",
+                    "sets": [
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 18.0
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 18.0
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 18.0
+                        }
+                    ],
+                    "notes": "12 reps per side."
+                },
+                {
+                    "verbatim_raw_text": "Pushups 20, 17, 15.",
+                    "exercise_name": "Push-up",
+                    "sets": [
+                        {
+                            "rep_count": 20,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 17,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "calf raises on a step, holding the same 24kg kettlebell for 15, 14, 12. Last set paused at the top for every rep.",
+                    "exercise_name": "Calf raise",
+                    "sets": [
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": 24.0
+                        },
+                        {
+                            "rep_count": 14,
+                            "duration_seconds": null,
+                            "weight_kg": 24.0
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 24.0
+                        }
+                    ],
+                    "notes": "Performed on a step while holding a 24 kg kettlebell. Last set included a pause at the top of every rep."
+                }
+            ],
+            "session_notes": "Session started around 07:00; exact start time uncertain."
+        }
+    },
+    {
+        "raw_input": "15/10 evening. RDL 45 x 10, 45 x 10, 50 x 8. On the last rep of each set I did a slow 3-second eccentric. Then hamstring sliders 12, 10, 8. No weight. Finished with a 1-minute wall sit, then another 40 sec. Second one was accidental because I forgot I already did it.",
+        "expected": {
+            "session_date": "2026-10-15",
+            "session_name": "Lower",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "RDL 45 x 10, 45 x 10, 50 x 8. On the last rep of each set I did a slow 3-second eccentric.",
+                    "exercise_name": "Romanian deadlift",
+                    "sets": [
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 45.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 45.0
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 50.0
+                        }
+                    ],
+                    "notes": "Last rep of every set used a slow 3-second eccentric."
+                },
+                {
+                    "verbatim_raw_text": "hamstring sliders 12, 10, 8. No weight.",
+                    "exercise_name": "Hamstring slider curl",
+                    "sets": [
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Bodyweight only."
+                },
+                {
+                    "verbatim_raw_text": "1-minute wall sit, then another 40 sec.",
+                    "exercise_name": "Wall sit",
+                    "sets": [
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 60,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 40,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Second set was performed accidentally after forgetting the first had already been completed."
+                }
+            ],
+            "session_notes": null
+        }
+    },
+    {
+        "raw_input": "16/10 — quick hotel workout. No gym. 4 sets pushups: 30, 25, 20, 18. Split squats holding suitcase, 12/leg x3. Suitcase was probably 12-15kg, don't put a weight because I didn't weigh it. Plank 60 sec. Side plank 30 sec each side. That's it.",
+        "expected": {
+            "session_date": "2026-10-16",
+            "session_name": "Hotel Workout",
+            "session_place": "hotel",
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "4 sets pushups: 30, 25, 20, 18.",
+                    "exercise_name": "Push-up",
+                    "sets": [
+                        {
+                            "rep_count": 30,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 25,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 20,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 18,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Bodyweight only."
+                },
+                {
+                    "verbatim_raw_text": "Split squats holding suitcase, 12/leg x3. Suitcase was probably 12-15kg, don't put a weight because I didn't weigh it.",
+                    "exercise_name": "Split squat",
+                    "sets": [
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "12 reps per leg. Suitcase used as external load, but its weight was not measured; do not assign a numeric weight."
+                },
+                {
+                    "verbatim_raw_text": "Plank 60 sec.",
+                    "exercise_name": "Plank",
+                    "sets": [
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 60,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "Side plank 30 sec each side.",
+                    "exercise_name": "Side plank",
+                    "sets": [
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 30,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 30,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "One set per side."
+                }
+            ],
+            "session_notes": "Hotel workout with no gym equipment."
+        }
+    },
+    {
+        "raw_input": "17.10.26, 20:00. Upper pull. Seated cable row 30kg 15, 35kg 12, 35kg 11. Then pullups 8, 7, 6 + one negative after each set. Don't count the negatives as reps. Rear delt fly 6kg each hand 15, 14, 12. Last set had partials after rep 12 but don't count them.",
+        "expected": {
+            "session_date": "2026-10-17",
+            "session_name": "Upper Pull",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "Seated cable row 30kg 15, 35kg 12, 35kg 11.",
+                    "exercise_name": "Seated cable row",
+                    "sets": [
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": 30.0
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 35.0
+                        },
+                        {
+                            "rep_count": 11,
+                            "duration_seconds": null,
+                            "weight_kg": 35.0
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "pullups 8, 7, 6 + one negative after each set. Don't count the negatives as reps.",
+                    "exercise_name": "Pull-up",
+                    "sets": [
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 7,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 6,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "One negative performed after each set; negatives are not counted in rep_count."
+                },
+                {
+                    "verbatim_raw_text": "Rear delt fly 6kg each hand 15, 14, 12. Last set had partials after rep 12 but don't count them.",
+                    "exercise_name": "Dumbbell rear delt fly",
+                    "sets": [
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": 12.0
+                        },
+                        {
+                            "rep_count": 14,
+                            "duration_seconds": null,
+                            "weight_kg": 12.0
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 12.0
+                        }
+                    ],
+                    "notes": "6 kg dumbbell in each hand. Partial reps after rep 12 on the final set were not counted."
+                }
+            ],
+            "session_notes": null
+        }
+    },
+    {
+        "raw_input": "18/10. Legs. Started with leg press: 80 x 12, 100 x 10, 100 x 8. Then single-leg RDL 14kg 10 each leg x3. I alternated legs without putting the DB down. Copenhagen was 2x10 each side, then one static hold 20 sec each side. Calf raise machine 40kg 15x3.",
+        "expected": {
+            "session_date": "2026-10-18",
+            "session_name": "Legs",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "leg press: 80 x 12, 100 x 10, 100 x 8.",
+                    "exercise_name": "Leg press",
+                    "sets": [
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 80.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 100.0
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 100.0
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "single-leg RDL 14kg 10 each leg x3. I alternated legs without putting the DB down.",
+                    "exercise_name": "Single-leg RDL",
+                    "sets": [
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 14.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 14.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 14.0
+                        }
+                    ],
+                    "notes": "10 reps per leg per set. Alternated legs without putting the 14 kg dumbbell down."
+                },
+                {
+                    "verbatim_raw_text": "Copenhagen was 2x10 each side, then one static hold 20 sec each side.",
+                    "exercise_name": "Copenhagen",
+                    "sets": [
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 20,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 20,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "First two sets were 10 reps each side; then one 20-second static hold per side."
+                },
+                {
+                    "verbatim_raw_text": "Calf raise machine 40kg 15x3.",
+                    "exercise_name": "Calf raise machine",
+                    "sets": [
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": 40.0
+                        },
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": 40.0
+                        },
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": 40.0
+                        }
+                    ],
+                    "notes": null
+                }
+            ],
+            "session_notes": null
+        }
+    },
+    {
+        "raw_input": "19 Oct. Random gym session. Started with dead hangs because the bar was free, 30s / 30s / 25s. Bench: 35kg 10, 40kg 8, 40kg 8. Then cable fly 15kg each side 12, 12, 10 — that's 30kg total if you want total load. Finished with 10 pushups because I had 2 minutes left.",
+        "expected": {
+            "session_date": "2026-10-19",
+            "session_name": "Random Gym Session",
+            "session_place": "gym",
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "dead hangs because the bar was free, 30s / 30s / 25s.",
+                    "exercise_name": "Dead hang",
+                    "sets": [
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 30,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 30,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 25,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "Bench: 35kg 10, 40kg 8, 40kg 8.",
+                    "exercise_name": "Bench press",
+                    "sets": [
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 35.0
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 40.0
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 40.0
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "cable fly 15kg each side 12, 12, 10 — that's 30kg total if you want total load.",
+                    "exercise_name": "Cable fly",
+                    "sets": [
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 30.0
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 30.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 30.0
+                        }
+                    ],
+                    "notes": "15 kg per side; 30 kg total external cable load."
+                },
+                {
+                    "verbatim_raw_text": "10 pushups because I had 2 minutes left.",
+                    "exercise_name": "Push-up",
+                    "sets": [
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Bodyweight only."
+                }
+            ],
+            "session_notes": "Unstructured gym session; started with dead hangs because the bar was free. Final push-up set was done because only two minutes remained."
+        }
+    },
+    {
+        "raw_input": "20/10/26. Upper. 1A DB bench 20s: 8, 8, 7. 1B chinups: 7, 6, 5. 2A seated shoulder press machine 30kg 10, 9, 8. 2B cable row 35 12, 12, 10. Then lateral raises: 5kg each hand for 20, 17, 15. Rest between A/B was basically none; between supersets around 2 min.",
+        "expected": {
+            "session_date": "2026-10-20",
+            "session_name": "Upper",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "1A DB bench 20s: 8, 8, 7.",
+                    "exercise_name": "Dumbbell bench press",
+                    "sets": [
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 40.0
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 40.0
+                        },
+                        {
+                            "rep_count": 7,
+                            "duration_seconds": null,
+                            "weight_kg": 40.0
+                        }
+                    ],
+                    "notes": "20 kg dumbbell in each hand; 40 kg total external load."
+                },
+                {
+                    "verbatim_raw_text": "1B chinups: 7, 6, 5.",
+                    "exercise_name": "Chin-up",
+                    "sets": [
+                        {
+                            "rep_count": 7,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 6,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 5,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Bodyweight only."
+                },
+                {
+                    "verbatim_raw_text": "2A seated shoulder press machine 30kg 10, 9, 8.",
+                    "exercise_name": "Seated shoulder press machine",
+                    "sets": [
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 30.0
+                        },
+                        {
+                            "rep_count": 9,
+                            "duration_seconds": null,
+                            "weight_kg": 30.0
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 30.0
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "2B cable row 35 12, 12, 10.",
+                    "exercise_name": "Cable row",
+                    "sets": [
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 35.0
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 35.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 35.0
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "lateral raises: 5kg each hand for 20, 17, 15.",
+                    "exercise_name": "Dumbbell lateral raise",
+                    "sets": [
+                        {
+                            "rep_count": 20,
+                            "duration_seconds": null,
+                            "weight_kg": 10.0
+                        },
+                        {
+                            "rep_count": 17,
+                            "duration_seconds": null,
+                            "weight_kg": 10.0
+                        },
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": 10.0
+                        }
+                    ],
+                    "notes": "5 kg dumbbell in each hand; 10 kg total external load."
+                }
+            ],
+            "session_notes": "1A/1B and 2A/2B were supersets. Approximately no rest between A and B exercises and approximately 2 minutes between supersets."
+        }
+    },
+    {
+        "raw_input": "21/10 — very short leg session. Squat 40 x 8, 45 x 8, 45 x 7. Then RDL, same 45kg for 10, 10, 9. I was going to do Copenhagen but skipped it. Did 2 sets of calf raises, 20 and 17 reps, bodyweight. Session ended because I had to leave.",
+        "expected": {
+            "session_date": "2026-10-21",
+            "session_name": "Short Leg Session",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "Squat 40 x 8, 45 x 8, 45 x 7.",
+                    "exercise_name": "Squat",
+                    "sets": [
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 40.0
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": 45.0
+                        },
+                        {
+                            "rep_count": 7,
+                            "duration_seconds": null,
+                            "weight_kg": 45.0
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "RDL, same 45kg for 10, 10, 9.",
+                    "exercise_name": "Romanian deadlift",
+                    "sets": [
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 45.0
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 45.0
+                        },
+                        {
+                            "rep_count": 9,
+                            "duration_seconds": null,
+                            "weight_kg": 45.0
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "2 sets of calf raises, 20 and 17 reps, bodyweight.",
+                    "exercise_name": "Calf raise",
+                    "sets": [
+                        {
+                            "rep_count": 20,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 17,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Bodyweight only."
+                }
+            ],
+            "session_notes": "Copenhagen was planned but skipped. Session ended early because the user had to leave."
+        }
+    },
+    {
+        "raw_input": "22 Oct. Did a weird ladder: pushups 5,10,15,20,15,10,5. Then pullups 3,4,5,4,3. No added weight. After that 3x40 sec plank. Not really sets in the normal sense but log them as sets.",
+        "expected": {
+            "session_date": "2026-10-22",
+            "session_name": "Upper Body Ladder",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "pushups 5,10,15,20,15,10,5.",
+                    "exercise_name": "Push-up",
+                    "sets": [
+                        {
+                            "rep_count": 5,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 20,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 5,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Bodyweight ladder."
+                },
+                {
+                    "verbatim_raw_text": "pullups 3,4,5,4,3. No added weight.",
+                    "exercise_name": "Pull-up",
+                    "sets": [
+                        {
+                            "rep_count": 3,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 4,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 5,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 4,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 3,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Bodyweight only."
+                },
+                {
+                    "verbatim_raw_text": "3x40 sec plank.",
+                    "exercise_name": "Plank",
+                    "sets": [
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 40,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 40,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 40,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": null
+                }
+            ],
+            "session_notes": "Ladder-style session; user explicitly requested that ladder entries be represented as individual sets."
+        }
+    },
+    {
+        "raw_input": "23/10. Last one before rest day. Leg press 90kg 12, 12, 11. Ham curl 22.5kg 12, 10, 10. Copenhagen 8 reps each side x2 + 15sec hold each side. Then standing calf raise holding 16kg DB in right hand only: 15, 14, 12. Left hand was free for balance. Finished feeling good.",
+        "expected": {
+            "session_date": "2026-10-23",
+            "session_name": "Legs",
+            "session_place": null,
+            "session_template": null,
+            "exercises": [
+                {
+                    "verbatim_raw_text": "Leg press 90kg 12, 12, 11.",
+                    "exercise_name": "Leg press",
+                    "sets": [
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 90.0
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 90.0
+                        },
+                        {
+                            "rep_count": 11,
+                            "duration_seconds": null,
+                            "weight_kg": 90.0
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "Ham curl 22.5kg 12, 10, 10.",
+                    "exercise_name": "Hamstring curl",
+                    "sets": [
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 22.5
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 22.5
+                        },
+                        {
+                            "rep_count": 10,
+                            "duration_seconds": null,
+                            "weight_kg": 22.5
+                        }
+                    ],
+                    "notes": null
+                },
+                {
+                    "verbatim_raw_text": "Copenhagen 8 reps each side x2 + 15sec hold each side.",
+                    "exercise_name": "Copenhagen",
+                    "sets": [
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": 8,
+                            "duration_seconds": null,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 15,
+                            "weight_kg": null
+                        },
+                        {
+                            "rep_count": null,
+                            "duration_seconds": 15,
+                            "weight_kg": null
+                        }
+                    ],
+                    "notes": "Two sets of 8 reps per side, followed by one 15-second static hold per side."
+                },
+                {
+                    "verbatim_raw_text": "standing calf raise holding 16kg DB in right hand only: 15, 14, 12. Left hand was free for balance.",
+                    "exercise_name": "Standing calf raise",
+                    "sets": [
+                        {
+                            "rep_count": 15,
+                            "duration_seconds": null,
+                            "weight_kg": 16.0
+                        },
+                        {
+                            "rep_count": 14,
+                            "duration_seconds": null,
+                            "weight_kg": 16.0
+                        },
+                        {
+                            "rep_count": 12,
+                            "duration_seconds": null,
+                            "weight_kg": 16.0
+                        }
+                    ],
+                    "notes": "16 kg dumbbell held in right hand only; left hand free for balance."
+                }
+            ],
+            "session_notes": "Last workout before a planned rest day. Finished feeling good."
+        }
+    }
+]

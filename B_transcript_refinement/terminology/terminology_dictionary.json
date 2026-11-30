@@ -1,0 +1,621 @@
+{
+  "schema_version": 1,
+  "scope": "Starter vocabulary evidenced by the 17 same-name STT/manual transcript pairs in A_stt/transcripts/ground_truth_manual/after_manual. This is not a complete exercise or anatomy catalogue.",
+  "normalization_safety_values": [
+    "safe_deterministic",
+    "contextual_only",
+    "review_required"
+  ],
+  "entries": [
+    {
+      "term_id": "EX-001",
+      "canonical_term": "bench press",
+      "aliases": ["בבנצ' פרס", "בנצ' פרס", "בנש פרס", "בנג' פרוס", "Bench press"],
+      "category": "exercise",
+      "notes": "The manual output uses both 'Bench press' and 'bench press'. The bare phrase בנצ' פרס is a clear mapping. Preserve a Hebrew prefix such as ב in בבנצ' פרס and do not enforce case.",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_10", "audio_14", "audio_18", "audio_23", "audio_24", "audio_28"]
+    },
+    {
+      "term_id": "EX-002",
+      "canonical_term": "מתח",
+      "aliases": [],
+      "category": "exercise",
+      "notes": "Manual transcripts use מתח. Treat מתח משקל as a weighted variation, not as an interchangeable alias.",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_4", "audio_5", "audio_14", "audio_18", "audio_23", "audio_24"]
+    },
+    {
+      "term_id": "EX-003",
+      "canonical_term": "pistol squat",
+      "aliases": ["פיסטול סקוואט", "פיסטול"],
+      "category": "exercise",
+      "notes": "פיסטול alone is only interpretable as the exercise in workout context.",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_4", "audio_12"]
+    },
+    {
+      "term_id": "EX-004",
+      "canonical_term": "good mornings",
+      "aliases": ["גוד מורינגס", "גוד מורנינגס"],
+      "category": "exercise",
+      "notes": "Use the plural form shown in the manually corrected transcripts.",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": ["audio_2", "audio_4", "audio_5"]
+    },
+    {
+      "term_id": "EX-005",
+      "canonical_term": "step up",
+      "aliases": ["סטאפ אפ"],
+      "category": "exercise",
+      "notes": "The manual transcript uses the English exercise name.",
+      "confidence": "medium",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": ["audio_2"]
+    },
+    {
+      "term_id": "EX-006",
+      "canonical_term": "bar leg raise",
+      "aliases": ["בר לג רייז"],
+      "category": "exercise",
+      "notes": "Do not infer a different leg-raise variation if the bar context is absent.",
+      "confidence": "medium",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_2"]
+    },
+    {
+      "term_id": "EX-007",
+      "canonical_term": "pike pushup",
+      "aliases": ["פייק, פושאפ"],
+      "category": "exercise",
+      "notes": "The manual transcript joins the phonetic words into the English exercise name.",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": ["audio_3"]
+    },
+    {
+      "term_id": "EX-008",
+      "canonical_term": "side sit-up",
+      "aliases": ["סייד, סיט-אפ"],
+      "category": "exercise",
+      "notes": "Retain the side qualifier; do not reduce this to a generic sit-up.",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": ["audio_3"]
+    },
+    {
+      "term_id": "EX-009",
+      "canonical_term": null,
+      "aliases": ["פייסבול", "פייספול", "face pull", "facepull"],
+      "category": "exercise",
+      "notes": "The manual transcripts use both 'face pull' and 'facepull'. The exercise identity is clear, but the preferred spacing is inconsistent.",
+      "confidence": "high",
+      "normalization_safety": "review_required",
+      "source_recordings": ["audio_4", "audio_14"]
+    },
+    {
+      "term_id": "EX-010",
+      "canonical_term": "חתירה יד אחת",
+      "aliases": ["חתירי הד אחת"],
+      "category": "exercise",
+      "notes": "The full phrase identifies a one-arm row. A bare חתירה is broader and should remain contextual.",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_14", "audio_24", "audio_28"]
+    },
+    {
+      "term_id": "EX-011",
+      "canonical_term": null,
+      "aliases": ["הרמת כתף לטרליות", "הרמות כתף לטרליות", "הרמת כתף צידית", "כתף לטרלית", "shoulder raise"],
+      "category": "exercise",
+      "notes": "The manual transcripts vary between Hebrew descriptions and 'shoulder raise'. Keep the exact side/raise wording when present.",
+      "confidence": "medium",
+      "normalization_safety": "review_required",
+      "source_recordings": ["audio_3", "audio_10", "audio_14", "audio_24"]
+    },
+    {
+      "term_id": "EX-012",
+      "canonical_term": "single leg deadlift",
+      "aliases": ["סינגל לג דדליפט"],
+      "category": "exercise",
+      "notes": "Do not conflate with the explicitly named Romanian variation.",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": ["audio_12"]
+    },
+    {
+      "term_id": "EX-013",
+      "canonical_term": "single leg romanian deadlift",
+      "aliases": ["סינגל אג רומניאן דדליפט"],
+      "category": "exercise",
+      "notes": "The manual transcript retains the Romanian variation and mentions a straight rear leg in context.",
+      "confidence": "medium",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_26"]
+    },
+    {
+      "term_id": "EX-014",
+      "canonical_term": "hack squat",
+      "aliases": ["להק סקוט", "הק סקוט", "Hack Squat"],
+      "category": "exercise",
+      "notes": "The manual transcript uses both 'Hack Squat' and 'hack squat'; capitalization is not resolved.",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": ["audio_20", "audio_22"]
+    },
+    {
+      "term_id": "EX-015",
+      "canonical_term": "spanish squat",
+      "aliases": ["ספאניש סקווט"],
+      "category": "exercise",
+      "notes": "The manual transcript uses the English name; retain mention of the band or load as separate context.",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": ["audio_20", "audio_27"]
+    },
+    {
+      "term_id": "EX-016",
+      "canonical_term": "copenhagen",
+      "aliases": ["קופן אגן", "קופנהגן"],
+      "category": "exercise",
+      "notes": "The manual transcript consistently uses 'copenhagen'. A following hold/duration is additional detail, not part of the alias.",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": ["audio_12", "audio_18", "audio_20", "audio_27"]
+    },
+    {
+      "term_id": "EX-017",
+      "canonical_term": "hip thrust",
+      "aliases": ["היפ טרוסט"],
+      "category": "exercise",
+      "notes": "The manual transcript uses 'hip thrust'.",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": ["audio_12", "audio_25", "audio_26"]
+    },
+    {
+      "term_id": "EX-018",
+      "canonical_term": "hollow body",
+      "aliases": ["הולו בדי"],
+      "category": "exercise",
+      "notes": "Keep any stated duration separate and unchanged.",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": ["audio_10", "audio_12", "audio_28"]
+    },
+    {
+      "term_id": "EX-019",
+      "canonical_term": null,
+      "aliases": ["וול סיט", "וולסיט", "wall sit", "wall-sit"],
+      "category": "exercise",
+      "notes": "The manual transcript uses both 'wall sit' and 'wall-sit'. Preserve one-leg/two-leg and raised-heel qualifiers.",
+      "confidence": "high",
+      "normalization_safety": "review_required",
+      "source_recordings": ["audio_20", "audio_22", "audio_27"]
+    },
+    {
+      "term_id": "EX-020",
+      "canonical_term": null,
+      "aliases": ["לג קרל", "leg curl"],
+      "category": "exercise",
+      "notes": "The same manual transcript switches between 'leg curl' and the Hebrew phonetic form. Do not impose one spelling without a style decision.",
+      "confidence": "high",
+      "normalization_safety": "review_required",
+      "source_recordings": ["audio_20"]
+    },
+    {
+      "term_id": "EX-021",
+      "canonical_term": "לאנג'ים",
+      "aliases": ["לנג'ים", "lunging"],
+      "category": "exercise",
+      "notes": "Manual wording uses לאנג'ים. Preserve stated weight per hand and reps separately.",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": ["audio_25", "audio_27"]
+    },
+    {
+      "term_id": "EX-022",
+      "canonical_term": "nordic",
+      "aliases": ["נורדיק"],
+      "category": "exercise",
+      "notes": "The manual transcript writes the exercise name in English and retains a repeated mention when spoken.",
+      "confidence": "medium",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": ["audio_27"]
+    },
+    {
+      "term_id": "EX-023",
+      "canonical_term": "hinge הפוך",
+      "aliases": ["הינג'ה פוך"],
+      "category": "exercise_technique",
+      "notes": "Observed once in a description of a seated lower-back machine. Apply only when that context fits.",
+      "confidence": "medium",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_23"]
+    },
+    {
+      "term_id": "EX-024",
+      "canonical_term": "bicep curl",
+      "aliases": ["בייספ קרל"],
+      "category": "exercise",
+      "notes": "Do not infer a curl when the transcript mentions only bicep/יד קדמית.",
+      "confidence": "medium",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_14"]
+    },
+    {
+      "term_id": "EX-025",
+      "canonical_term": "כפיפות בטן",
+      "aliases": ["כיפות בטן", "תפיפת בטן", "קליפות בטן"],
+      "category": "exercise",
+      "notes": "Repeated phonetic misrecognitions of the Hebrew exercise name. Retain any side/direction qualifier.",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": ["audio_10", "audio_12", "audio_28"]
+    },
+    {
+      "term_id": "EX-026",
+      "canonical_term": null,
+      "aliases": ["פלנק", "פלאנק"],
+      "category": "exercise",
+      "notes": "The manual transcripts contain both spellings. Do not change the stated duration or movement variation.",
+      "confidence": "medium",
+      "normalization_safety": "review_required",
+      "source_recordings": ["audio_10", "audio_28"]
+    },
+    {
+      "term_id": "EQ-001",
+      "canonical_term": "kettlebell",
+      "aliases": ["קטלבל"],
+      "category": "equipment",
+      "notes": "The manual transcript uses the English spelling.",
+      "confidence": "medium",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": ["audio_10"]
+    },
+    {
+      "term_id": "EQ-002",
+      "canonical_term": "cable machine",
+      "aliases": ["קייבל משין", "קבל משם"],
+      "category": "equipment",
+      "notes": "קבל משם is a phonetic STT error in a context explicitly referring to the machine.",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_14", "audio_23"]
+    },
+    {
+      "term_id": "EQ-003",
+      "canonical_term": null,
+      "aliases": ["משקולות יד", "דאמבלים", "דמבלים"],
+      "category": "equipment",
+      "notes": "Both forms occur in the manual transcripts. They refer to dumbbells, but the user's preferred language varies by sentence.",
+      "confidence": "high",
+      "normalization_safety": "review_required",
+      "source_recordings": ["audio_10", "audio_14", "audio_18", "audio_23"]
+    },
+    {
+      "term_id": "EQ-004",
+      "canonical_term": null,
+      "aliases": ["כיסא רומי", "הכיסא הרומי", "ספסל רומי"],
+      "category": "equipment",
+      "notes": "Both names are used for the Roman-chair station in the manual transcripts. Keep the user's wording unless a preferred name is selected.",
+      "confidence": "high",
+      "normalization_safety": "review_required",
+      "source_recordings": ["audio_14", "audio_18", "audio_23", "audio_28"]
+    },
+    {
+      "term_id": "EQ-005",
+      "canonical_term": "מוט אולימפי",
+      "aliases": ["המוט האולימפי"],
+      "category": "equipment",
+      "notes": "A bare מוט is generic; do not expand it to מוט אולימפי without explicit context.",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_24", "audio_28"]
+    },
+    {
+      "term_id": "EQ-006",
+      "canonical_term": "גומיה",
+      "aliases": [],
+      "category": "equipment",
+      "notes": "Keep stated resistance and whether the band is behind the knee; do not infer band strength.",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_20", "audio_27"]
+    },
+    {
+      "term_id": "EQ-007",
+      "canonical_term": "סליידרים",
+      "aliases": [],
+      "category": "equipment",
+      "notes": "The manual transcript uses this term for the sliding exercise equipment.",
+      "confidence": "medium",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_22"]
+    },
+    {
+      "term_id": "EQ-008",
+      "canonical_term": "כדור כוח",
+      "aliases": [],
+      "category": "equipment",
+      "notes": "Preserve the distinction from a different ball or device if the speaker supplies one.",
+      "confidence": "medium",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_10"]
+    },
+    {
+      "term_id": "EQ-009",
+      "canonical_term": "גלגל בטן",
+      "aliases": [],
+      "category": "equipment",
+      "notes": "The term names the ab wheel; do not infer a rep count from unclear speech.",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_12", "audio_20", "audio_22", "audio_26"]
+    },
+    {
+      "term_id": "MG-001",
+      "canonical_term": "מקרבי ירך",
+      "aliases": ["מקרבי ערך"],
+      "category": "muscle_group",
+      "notes": "The phonetic alias is supported by a clear exercise context.",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": ["audio_12", "audio_13"]
+    },
+    {
+      "term_id": "MG-002",
+      "canonical_term": "מרחיקי ירך",
+      "aliases": ["מרחיקי ערך"],
+      "category": "muscle_group",
+      "notes": "Keep distinct from מקרבי ירך; the two terms refer to opposing movement groups.",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": ["audio_12"]
+    },
+    {
+      "term_id": "MG-003",
+      "canonical_term": "hamstring",
+      "aliases": ["המסטרינג", "האמסטרנג"],
+      "category": "muscle_group",
+      "notes": "The manual transcript uses the English singular form. Preserve plural/possessive grammar in context.",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_20", "audio_25", "audio_26"]
+    },
+    {
+      "term_id": "MG-004",
+      "canonical_term": "hip flexors",
+      "aliases": ["היפ פלקסורס"],
+      "category": "muscle_group",
+      "notes": "The manual transcript uses the English term.",
+      "confidence": "medium",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": ["audio_26"]
+    },
+    {
+      "term_id": "MG-005",
+      "canonical_term": null,
+      "aliases": ["quads", "הקוד", "הארבע ראשי"],
+      "category": "muscle_group",
+      "notes": "The manual text uses both English quads and Hebrew ארבע ראשי in one thought. The STT form הקוד is only interpretable from context; preserve bilingual wording rather than choosing a language.",
+      "confidence": "medium",
+      "normalization_safety": "review_required",
+      "source_recordings": ["audio_13"]
+    },
+    {
+      "term_id": "MG-006",
+      "canonical_term": "glute",
+      "aliases": ["הגלות"],
+      "category": "muscle_group",
+      "notes": "The phonetic alias is supported by explicit glute-training context.",
+      "confidence": "medium",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_22"]
+    },
+    {
+      "term_id": "MG-007",
+      "canonical_term": "soleus",
+      "aliases": ["סולאוס", "הסולאוס"],
+      "category": "muscle_group",
+      "notes": "The manual transcript code-switches to soleus; keep the knee-bent context if provided.",
+      "confidence": "medium",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_27"]
+    },
+    {
+      "term_id": "MG-008",
+      "canonical_term": "תאומים",
+      "aliases": [],
+      "category": "muscle_group",
+      "notes": "Keep distinct from soleus when the transcript specifies soleus.",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_25", "audio_27"]
+    },
+    {
+      "term_id": "MG-009",
+      "canonical_term": "גב תחתון",
+      "aliases": ["גב דחתון"],
+      "category": "muscle_group",
+      "notes": "The alias is a phonetic recognition error; preserve any stated side or machine context.",
+      "confidence": "high",
+      "normalization_safety": "safe_deterministic",
+      "source_recordings": ["audio_14", "audio_23", "audio_28"]
+    },
+    {
+      "term_id": "MG-010",
+      "canonical_term": null,
+      "aliases": ["bicep", "יד קדמית", "בייסאפ"],
+      "category": "muscle_group",
+      "notes": "The manual text uses both English bicep and Hebrew יד קדמית. Do not infer a bicep curl unless curl/exercise context is present.",
+      "confidence": "medium",
+      "normalization_safety": "review_required",
+      "source_recordings": ["audio_14", "audio_23"]
+    },
+    {
+      "term_id": "MG-011",
+      "canonical_term": "Hips",
+      "aliases": ["להיפס"],
+      "category": "anatomical_term",
+      "notes": "The manual transcript uses capitalized Hips in one sentence. Do not normalize capitalization globally.",
+      "confidence": "medium",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_10"]
+    },
+    {
+      "term_id": "TM-001",
+      "canonical_term": "סופרסט",
+      "aliases": ["סופו סט", "סופר סט", "superset"],
+      "category": "training_method",
+      "notes": "The manual uses both סופרסט and סופר סט. Preserve set relationships; do not infer which exercises are paired from an incomplete phrase.",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_12", "audio_14", "audio_18", "audio_20", "audio_22", "audio_23", "audio_25", "audio_26"]
+    },
+    {
+      "term_id": "TM-002",
+      "canonical_term": null,
+      "aliases": ["סינגל סט", "סט אחד"],
+      "category": "training_method",
+      "notes": "The manual uses both סינגל סט and סט אחד. Preserve the wording rather than enforcing one form, and distinguish this from a superset.",
+      "confidence": "medium",
+      "normalization_safety": "review_required",
+      "source_recordings": ["audio_14", "audio_23"]
+    },
+    {
+      "term_id": "TM-003",
+      "canonical_term": null,
+      "aliases": ["מולטיסט", "מולטי סט"],
+      "category": "training_method",
+      "notes": "Spacing differs in the manual transcript. Do not equate this automatically with סט משולש unless the described structure confirms it.",
+      "confidence": "medium",
+      "normalization_safety": "review_required",
+      "source_recordings": ["audio_22", "audio_26"]
+    },
+    {
+      "term_id": "TM-004",
+      "canonical_term": "איזומטרי",
+      "aliases": ["איזומטרים"],
+      "category": "training_method",
+      "notes": "Singular and plural forms occur; preserve Hebrew agreement and do not rewrite exercise details.",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_18", "audio_20", "audio_22", "audio_25", "audio_26", "audio_27"]
+    },
+    {
+      "term_id": "TM-005",
+      "canonical_term": "hold",
+      "aliases": ["הולד", "החזקה", "החזקות"],
+      "category": "training_method",
+      "notes": "These forms appear in different grammatical contexts. Preserve the user's chosen language and any duration.",
+      "confidence": "medium",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_12", "audio_20", "audio_27"]
+    },
+    {
+      "term_id": "TM-006",
+      "canonical_term": "full range of motion",
+      "aliases": [],
+      "category": "training_method",
+      "notes": "Appears as an English phrase; do not expand or abbreviate it.",
+      "confidence": "medium",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_10"]
+    },
+    {
+      "term_id": "TM-007",
+      "canonical_term": "bodyweight",
+      "aliases": ["בדי וייט"],
+      "category": "training_method",
+      "notes": "Use only when the text refers to an exercise/load without added weight; do not infer repetitions or sets.",
+      "confidence": "medium",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_18"]
+    },
+    {
+      "term_id": "TM-008",
+      "canonical_term": "rotational",
+      "aliases": ["רוטיישנר"],
+      "category": "training_method",
+      "notes": "This mapping is inferred from one manual correction and has not been audio-verified. Keep it provisional and use context.",
+      "confidence": "low",
+      "normalization_safety": "review_required",
+      "source_recordings": ["audio_10"]
+    },
+    {
+      "term_id": "QN-001",
+      "canonical_term": "סט",
+      "aliases": ["סטים"],
+      "category": "workout_count",
+      "notes": "Singular/plural forms are grammatical variants, not replacements for the stated number. Preserve every count.",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_10", "audio_12", "audio_14", "audio_20", "audio_23", "audio_24", "audio_26", "audio_28"]
+    },
+    {
+      "term_id": "QN-002",
+      "canonical_term": "חזרות",
+      "aliases": ["חזרה"],
+      "category": "workout_count",
+      "notes": "Never infer or alter a repetition count from a term mapping.",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_10", "audio_12", "audio_14", "audio_18", "audio_20", "audio_22", "audio_23", "audio_24", "audio_25", "audio_26", "audio_27", "audio_28"]
+    },
+    {
+      "term_id": "QN-003",
+      "canonical_term": "קילו",
+      "aliases": [],
+      "category": "weight_unit",
+      "notes": "Preserve the exact value and scope. Do not convert units or assume per-hand/per-side allocation.",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_5", "audio_10", "audio_12", "audio_14", "audio_18", "audio_20", "audio_22", "audio_23", "audio_24", "audio_25", "audio_26"]
+    },
+    {
+      "term_id": "QN-004",
+      "canonical_term": "שניות",
+      "aliases": [],
+      "category": "duration_unit",
+      "notes": "Preserve the exact duration; do not resolve unclear number words using workout expectations.",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_10", "audio_12", "audio_18", "audio_20", "audio_25", "audio_26", "audio_27", "audio_28"]
+    },
+    {
+      "term_id": "QN-005",
+      "canonical_term": "כל יד",
+      "aliases": [],
+      "category": "load_scope",
+      "notes": "This specifies a per-hand load. Never add it if the transcript does not say it.",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_10", "audio_14", "audio_23", "audio_25", "audio_26"]
+    },
+    {
+      "term_id": "QN-006",
+      "canonical_term": "כל רגל",
+      "aliases": [],
+      "category": "load_scope",
+      "notes": "Keep distinct from כל יד and כל צד; preserve which body part the count/load applies to.",
+      "confidence": "high",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_20", "audio_22"]
+    },
+    {
+      "term_id": "QN-007",
+      "canonical_term": "טוטאל",
+      "aliases": ["טוטל"],
+      "category": "load_scope",
+      "notes": "The manual uses טוטאל; טוטל is the STT spelling. Preserve the stated total and never calculate or infer the load.",
+      "confidence": "medium",
+      "normalization_safety": "contextual_only",
+      "source_recordings": ["audio_24", "audio_28"]
+    }
+  ]
+}

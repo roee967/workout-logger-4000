@@ -1,0 +1,115 @@
+table_name,column_name,column_default,is_nullable,data_type
+exercise_lib,id,,NO,uuid
+exercise_lib,name,,NO,text
+exercise_lib,aliases,,YES,ARRAY
+exercise_lib,primary_muscles,,YES,ARRAY
+exercise_lib,secondary_muscles,,YES,ARRAY
+exercise_lib,force,,YES,USER-DEFINED
+exercise_lib,level,,NO,USER-DEFINED
+exercise_lib,mechanic,,YES,USER-DEFINED
+exercise_lib,equipment,,YES,USER-DEFINED
+exercise_lib,category,,NO,USER-DEFINED
+exercise_lib,instructions,,YES,ARRAY
+exercise_lib,description,,YES,text
+exercise_lib,tips,,YES,ARRAY
+exercise_lib,date_created,now(),NO,timestamp with time zone
+exercise_lib,date_updated,statement_timestamp(),NO,timestamp with time zone
+global_exercise,id,,NO,uuid
+global_exercise,canonical_name,,NO,character varying
+global_exercise,description,,YES,text
+global_exercise,measurement_type,,NO,USER-DEFINED
+global_exercise,movement_type,,NO,USER-DEFINED
+global_exercise,body_region,,YES,character varying
+global_exercise,equipment,,YES,character varying
+global_exercise,laterality,,NO,USER-DEFINED
+global_exercise,created_at,,NO,timestamp with time zone
+global_exercise,updated_at,,NO,timestamp with time zone
+global_exercise_alias,id,,NO,uuid
+global_exercise_alias,global_exercise_id,,NO,uuid
+global_exercise_alias,alias,,NO,character varying
+global_exercise_alias,locale,,YES,character varying
+global_exercise_alias,alias_kind,,NO,USER-DEFINED
+global_exercise_alias,created_at,,NO,timestamp with time zone
+source_db_gym_visual,source_id,,NO,character varying
+source_db_gym_visual,name,,NO,character varying
+source_db_gym_visual,exercise_type,,YES,USER-DEFINED
+source_db_gym_visual,body_part,,YES,jsonb
+source_db_gym_visual,equipment,,YES,jsonb
+source_db_gym_visual,muscle_1,,YES,jsonb
+source_db_gym_visual,muscle_2,,YES,jsonb
+source_db_gym_visual,source_file,,NO,character varying
+source_db_gym_visual,source_sheet,,NO,character varying
+source_db_gym_visual,source_row_num,,NO,integer
+source_db_gym_visual,ingested_at,now(),NO,timestamp with time zone
+source_db_gym_visual,updated_at,now(),NO,timestamp with time zone
+source_db_strength_to_overcome,id,gen_random_uuid(),NO,uuid
+source_db_strength_to_overcome,user_id,,NO,uuid
+source_db_strength_to_overcome,family_id,,YES,uuid
+source_db_strength_to_overcome,canonical_name,,NO,character varying
+source_db_strength_to_overcome,body_region,,YES,character varying
+source_db_strength_to_overcome,primary_muscle_group,,NO,character varying
+source_db_strength_to_overcome,equipment,,YES,character varying
+source_db_strength_to_overcome,laterality,,YES,character varying
+source_db_strength_to_overcome,force_type,,YES,character varying
+source_db_strength_to_overcome,difficulty_level,,YES,character varying
+source_db_strength_to_overcome,prime_mover_muscle,,YES,character varying
+source_db_strength_to_overcome,secondary_muscles,'{}'::text[],NO,ARRAY
+source_db_strength_to_overcome,biomechanics_profile,'{}'::jsonb,NO,jsonb
+source_db_strength_to_overcome,demo_video_url,,YES,character varying
+source_db_strength_to_overcome,explanation_video_url,,YES,character varying
+source_db_strength_to_overcome,is_custom,FALSE,NO,boolean
+source_db_strength_to_overcome,created_at,now(),NO,timestamp with time zone
+user_exercise,id,,NO,uuid
+user_exercise,user_id,,NO,uuid
+user_exercise,global_exercise_id,,YES,uuid
+user_exercise,name,,NO,character varying
+user_exercise,measurement_type,'unknown'::measurement_type,NO,USER-DEFINED
+user_exercise,movement_type,'unknown'::movement_type,NO,USER-DEFINED
+user_exercise,laterality,'unknown'::laterality_type,NO,USER-DEFINED
+user_exercise,body_region,,YES,character varying
+user_exercise,equipment,,YES,character varying
+user_exercise,description,,YES,text
+user_exercise,notes,,YES,text
+user_exercise,status,'active'::user_exercise_status,NO,USER-DEFINED
+user_exercise,created_at,,NO,timestamp with time zone
+user_exercise,updated_at,,NO,timestamp with time zone
+user_exercise_alias,id,,NO,uuid
+user_exercise_alias,user_exercise_id,,NO,uuid
+user_exercise_alias,alias,,NO,character varying
+user_exercise_alias,locale,,YES,character varying
+user_exercise_alias,alias_kind,,NO,USER-DEFINED
+user_exercise_alias,is_primary,FALSE,NO,boolean
+user_exercise_alias,created_at,,NO,timestamp with time zone
+users,id,,NO,uuid
+users,username,,NO,character varying
+users,user_status,'active'::character varying,NO,character varying
+users,created_at,,NO,timestamp with time zone
+workout_exercise,id,,NO,uuid
+workout_exercise,workout_session_id,,NO,uuid
+workout_exercise,user_exercise_id,,NO,uuid
+workout_exercise,notes,,YES,text
+workout_exercise,created_at,,NO,timestamp with time zone
+workout_session,id,,NO,uuid
+workout_session,user_id,,NO,uuid
+workout_session,occurred_at,,NO,timestamp with time zone
+workout_session,session_name,,YES,character varying
+workout_session,raw_input_text,,YES,text
+workout_session,raw_audio_uri,,YES,character varying
+workout_session,notes,,YES,text
+workout_session,parse_status,'unparsed'::parse_status,NO,USER-DEFINED
+workout_session,parser_run_id,,YES,uuid
+workout_session,created_at,,NO,timestamp with time zone
+workout_session,updated_at,,NO,timestamp with time zone
+workout_set,id,,NO,uuid
+workout_set,workout_exercise_id,,NO,uuid
+workout_set,order_in_session,,NO,integer
+workout_set,reps,,YES,integer
+workout_set,duration_seconds,,YES,integer
+workout_set,load_value,,YES,numeric
+workout_set,load_unit,,YES,character varying
+workout_set,rep_scope,'unknown'::rep_scope,NO,USER-DEFINED
+workout_set,side,,YES,USER-DEFINED
+workout_set,rest_after_seconds,,YES,integer
+workout_set,notes,,YES,text
+workout_set,details_json,,YES,jsonb
+workout_set,created_at,,NO,timestamp with time zone

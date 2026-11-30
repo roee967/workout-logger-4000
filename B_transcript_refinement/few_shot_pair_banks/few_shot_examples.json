@@ -1,0 +1,182 @@
+[
+  {
+    "example_id": "FS-001",
+    "source_recording_id": "audio_3",
+    "input": "פייק, פושאפ, 8, 8, 7",
+    "corrected": "pike pushup 8, 8, 7",
+    "error_category": "exercise_name_normalization",
+    "explanation": "Recognizes a phonetic Hebrew rendering of an English exercise name while preserving the rep counts.",
+    "priority": "high"
+  },
+  {
+    "example_id": "FS-002",
+    "source_recording_id": "audio_3",
+    "input": "סייד, סיט-אפ, 12, 12, 12",
+    "corrected": "side sit-up, 12, 12, 12",
+    "error_category": "exercise_name_normalization",
+    "explanation": "Normalizes a phonetic exercise name to the user's English spelling without changing the counts.",
+    "priority": "medium"
+  },
+  {
+    "example_id": "FS-003",
+    "source_recording_id": "audio_4",
+    "input": "גוד מורינגס, עשרים, חמש עשרה, שתים עשרה",
+    "corrected": "good mornings, 20,15,12",
+    "error_category": "exercise_name_and_number_recognition",
+    "explanation": "Recovers the exercise name and formats the same spoken rep sequence as numerals.",
+    "priority": "high"
+  },
+  {
+    "example_id": "FS-004",
+    "source_recording_id": "audio_5",
+    "input": "כתפיים מרחקות עם משקולת מאולתרת של חמש קילו",
+    "corrected": "כתפיים הרחקות עם משקולת מאולתרת של חמש קילו",
+    "error_category": "phonetic_word_recognition",
+    "explanation": "Corrects a likely phonetic error in an exercise description and preserves the stated load.",
+    "priority": "medium"
+  },
+  {
+    "example_id": "FS-005",
+    "source_recording_id": "audio_10",
+    "input": "בבנצ' פרס, שקולות יד, 22 קילו, 10 חזרות",
+    "corrected": "בBench press, משקולות יד, 22 קילו, 10 חזרות",
+    "error_category": "bilingual_workout_terminology",
+    "explanation": "Normalizes an exercise name across Hebrew and English while preserving equipment and numbers.",
+    "priority": "high"
+  },
+  {
+    "example_id": "FS-006",
+    "source_recording_id": "audio_10",
+    "input": "שקיבה לגב, חזה פרפר",
+    "corrected": "שכיבה על הגב, חזה פרפר",
+    "error_category": "phonetic_phrase_recognition",
+    "explanation": "Uses local exercise context to correct a garbled Hebrew phrase without adding details.",
+    "priority": "medium"
+  },
+  {
+    "example_id": "FS-007",
+    "source_recording_id": "audio_10",
+    "input": "מחזיק קטלבל ואז עושה סווינג מצד לצד דרך האמצע",
+    "corrected": "מחזיק kettlebell ואז עושה swing מצד לצד דרך האמצע",
+    "error_category": "bilingual_workout_terminology",
+    "explanation": "Keeps the Hebrew sentence and code-switching while standardizing two workout terms.",
+    "priority": "high"
+  },
+  {
+    "example_id": "FS-008",
+    "source_recording_id": "audio_12",
+    "input": "מקרבי ערך",
+    "corrected": "מקרבי ירך",
+    "error_category": "anatomical_term_recognition",
+    "explanation": "Corrects a phonetic recognition error in the Hebrew name for hip adductors.",
+    "priority": "high"
+  },
+  {
+    "example_id": "FS-009",
+    "source_recording_id": "audio_12",
+    "input": "סינגל לג דדליפט",
+    "corrected": "single leg deadlift",
+    "error_category": "exercise_name_normalization",
+    "explanation": "Standardizes a phonetic English exercise name without expanding the transcript.",
+    "priority": "high"
+  },
+  {
+    "example_id": "FS-010",
+    "source_recording_id": "audio_12",
+    "input": "הולו בדי ל-35 שניות",
+    "corrected": "hollow body ל-35 שניות",
+    "error_category": "exercise_name_and_code_switching",
+    "explanation": "Normalizes the exercise name and preserves the exact duration.",
+    "priority": "high"
+  },
+  {
+    "example_id": "FS-011",
+    "source_recording_id": "audio_14",
+    "input": "פייספול חברים שתי חבלים לקבל, קבל משם שבע וחצי קילו",
+    "corrected": "facepull מחברים שתי חבלים לקבל, cable machine שבע וחצי קילו",
+    "error_category": "exercise_and_equipment_terminology",
+    "explanation": "Recovers exercise and equipment terms in a Hebrew-English sentence while retaining the load.",
+    "priority": "high"
+  },
+  {
+    "example_id": "FS-012",
+    "source_recording_id": "audio_20",
+    "input": "וול סיט עם רגל אחת",
+    "corrected": "wall-sit עם רגל אחת",
+    "error_category": "exercise_name_normalization",
+    "explanation": "Uses the canonical English exercise spelling and leaves the Hebrew description intact.",
+    "priority": "medium"
+  },
+  {
+    "example_id": "FS-013",
+    "source_recording_id": "audio_20",
+    "input": "לג קרל בשביל ההמסטרינג",
+    "corrected": "leg curl בשביל ה hamstring",
+    "error_category": "exercise_and_muscle_terminology",
+    "explanation": "Normalizes exercise and muscle terminology while preserving the speaker's mixed-language phrasing.",
+    "priority": "high"
+  },
+  {
+    "example_id": "FS-014",
+    "source_recording_id": "audio_20",
+    "input": "ספאניש סקווט עם גומיה",
+    "corrected": "spanish squat עם גומיה",
+    "error_category": "exercise_name_normalization",
+    "explanation": "Standardizes a phonetic exercise name and retains the original Hebrew wording.",
+    "priority": "medium"
+  },
+  {
+    "example_id": "FS-015",
+    "source_recording_id": "audio_22",
+    "input": "להק סקוט",
+    "corrected": "hack squat",
+    "error_category": "exercise_name_recognition",
+    "explanation": "Recognizes a phonetic rendering of a common exercise name from workout context.",
+    "priority": "high"
+  },
+  {
+    "example_id": "FS-016",
+    "source_recording_id": "audio_23",
+    "input": "הינג'ה פוך",
+    "corrected": "hinge הפוך",
+    "error_category": "technical_term_and_code_switching",
+    "explanation": "Corrects a phonetic technical term while preserving the surrounding Hebrew phrase.",
+    "priority": "medium"
+  },
+  {
+    "example_id": "FS-017",
+    "source_recording_id": "audio_23",
+    "input": "כי זה מעריך את האימון",
+    "corrected": "כי זה מאריך את האימון",
+    "error_category": "phonetic_word_recognition",
+    "explanation": "Uses sentence meaning to fix a one-word recognition error without rewriting the statement.",
+    "priority": "medium"
+  },
+  {
+    "example_id": "FS-018",
+    "source_recording_id": "audio_25",
+    "input": "lunging עם 16 קילו כל יד",
+    "corrected": "לאנג'ים עם 16 קילו כל יד",
+    "error_category": "bilingual_workout_terminology",
+    "explanation": "Uses the user's Hebrew rendering specifically for lunges and preserves the load allocation.",
+    "priority": "medium"
+  },
+  {
+    "example_id": "FS-019",
+    "source_recording_id": "audio_26",
+    "input": "תרגיל להיפ פלקסורס",
+    "corrected": "תרגיל ל hip flexors",
+    "error_category": "anatomical_term_and_code_switching",
+    "explanation": "Normalizes a phonetic anatomical term while retaining the speaker's sentence structure.",
+    "priority": "high"
+  },
+  {
+    "example_id": "FS-020",
+    "source_recording_id": "audio_27",
+    "input": "נורדיק נורדיק עם מחזקה של חמש שניות כל חזרה",
+    "corrected": "nordic, nordic עם החזקה של 5 שניות כל חזרה",
+    "error_category": "exercise_name_and_phonetic_word_recognition",
+    "explanation": "Standardizes a repeated exercise name, corrects a nearby word, and preserves the five-second hold.",
+    "priority": "high"
+  }
+]

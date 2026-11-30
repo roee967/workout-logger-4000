@@ -1,0 +1,35 @@
+table_name,column_name,column_default,is_nullable,data_type,dev_notes
+user_exercise,id,,NO,uuid,
+user_exercise,user_id,,NO,uuid,
+user_exercise,global_exercise_id,,YES,uuid,"for future implementation, integrate with global exercise bank"
+user_exercise,name,,NO,character varying,exercise name
+user_exercise,measurement_type,'unknown'::measurement_type,NO,USER-DEFINED,reps/duration
+user_exercise,movement_type,'unknown'::movement_type,NO,USER-DEFINED,push/pull
+user_exercise,body_region,,YES,character varying,upper/lower/full/core
+user_exercise,body_part,,YES,character varying,legs/back/abs/chest/shoulders/arms
+user_exercise,target_muscle,,YES,character varying,glutes/lats/biceps/triceps/abs/obliques/etc….
+user_exercise,equipment,,YES,character varying,fitball/dumbbell/barbell/machine/etc...
+user_exercise,notes,,YES,text,free form notes
+user_exercise,status,'active'::user_exercise_status,NO,USER-DEFINED,
+user_exercise,created_at,,NO,timestamp with time zone,
+user_exercise,updated_at,,NO,timestamp with time zone,
+workout_session,id,,NO,uuid,
+workout_session,user_id,,NO,uuid,
+workout_session,occurred_at,,NO,timestamp with time zone,
+workout_session,session_name,,YES,character varying,
+workout_session,raw_input_text,,YES,text,
+workout_session,raw_audio_uri,,YES,character varying,
+workout_session,notes,,YES,text,
+workout_session,parse_status,'unparsed'::parse_status,NO,USER-DEFINED,
+workout_session,created_at,,NO,timestamp with time zone,
+workout_session,updated_at,,NO,timestamp with time zone,
+workout_set,id,,NO,uuid,
+workout_set,workout_session_id,,NO,uuid,
+workout_set,exercise_id,,NO,uuid,
+workout_set,order_in_session,,NO,integer,
+workout_set,reps,,YES,integer,
+workout_set,duration_seconds,,YES,integer,
+workout_set,load_value,,YES,numeric,
+workout_set,rest_after_seconds,,YES,integer,
+workout_set,notes,,YES,text,
+workout_set,created_at,,NO,timestamp with time zone,

@@ -1,0 +1,20 @@
+{
+  "config_id": "my-refinement-v1",
+  "split_version": "initial_v1",
+  "model_id": "",
+  "model_version": "",
+  "prompt_id": "prompt3",
+  "prompt_version": "auto",
+  "prompt_file": "B_transcript_refinement/prompts/refinement/prompt3.md",
+  "terminology_included": false,
+  "terminology_version": null,
+  "terminology_file": null,
+  "few_shot_example_ids": [],
+  "few_shot_bank_version": null,
+  "generation_parameters": {
+    "temperature": 0
+  },
+  "other_addons": [],
+  "transcripts_dir": "transcripts",
+  "run_notes": ""
+}

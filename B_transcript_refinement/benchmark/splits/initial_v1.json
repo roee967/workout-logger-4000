@@ -1,0 +1,31 @@
+{
+  "split_version": "initial_v1",
+  "description": "Fixed 12-recording development / 5-recording held-out test split for Layer B transcript refinement.",
+  "evaluation_scope": "Input is the existing Whisper transcript; output is an LLM-refined transcript; reference is the manually corrected transcript. This split does not evaluate speech-to-text.",
+  "development": [
+    { "recording_id": "audio_3", "filename": "audio_3@04-06-2026_17-05-12.txt" },
+    { "recording_id": "audio_4", "filename": "audio_4@06-06-2026_23-02-14.txt" },
+    { "recording_id": "audio_5", "filename": "audio_5@14-06-2026_01-26-05.txt" },
+    { "recording_id": "audio_10", "filename": "audio_10@21-07-2026_02-15-25.txt" },
+    { "recording_id": "audio_12", "filename": "audio_12@21-08-2026_17-29-40.txt" },
+    { "recording_id": "audio_14", "filename": "audio_14@31-08-2026_22-57-05.txt" },
+    { "recording_id": "audio_20", "filename": "audio_20@22-10-2026_23-08-03.txt" },
+    { "recording_id": "audio_22", "filename": "audio_22@03-11-2026_00-48-44.txt" },
+    { "recording_id": "audio_23", "filename": "audio_23@04-11-2026_12-54-21.txt" },
+    { "recording_id": "audio_25", "filename": "audio_25@11-11-2026_18-56-12.txt" },
+    { "recording_id": "audio_26", "filename": "audio_26@16-11-2026_18-37-25.txt" },
+    { "recording_id": "audio_27", "filename": "audio_27@21-11-2026_00-17-05.txt" }
+  ],
+  "test": [
+    { "recording_id": "audio_2", "filename": "audio_2@02-06-2026_20-28-36.txt" },
+    { "recording_id": "audio_13", "filename": "audio_13@21-08-2026_17-31-18.txt" },
+    { "recording_id": "audio_18", "filename": "audio_18@16-10-2026_16-40-01.txt" },
+    { "recording_id": "audio_24", "filename": "audio_24@08-11-2026_20-05-32.txt" },
+    { "recording_id": "audio_28", "filename": "audio_28@25-11-2026_11-11-49.txt" }
+  ],
+  "split_notes": [
+    "Keep this split fixed for the initial experiment series; create a new split version when the corpus grows.",
+    "All current few-shot example source recordings are in development, not test.",
+    "Only exact-name pairs present in ground_truth_manual/after_manual are included; unmatched Whisper files are ignored."
+  ]
+}
