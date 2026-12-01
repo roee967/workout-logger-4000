@@ -17,6 +17,7 @@ from typing import Any, Sequence
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 LAYER_B_DIR = Path(__file__).resolve().parent
 RUNS_DIR = LAYER_B_DIR / "runs"
+DEFAULT_CONFIG_FILE = LAYER_B_DIR / "run_config.json"
 DEFAULT_PROMPT_FILE = LAYER_B_DIR / "prompts" / "refinement" / "prompt3.md"
 FEW_SHOT_FILE = LAYER_B_DIR / "few_shot_pair_banks" / "few_shot_examples.json"
 FEW_SHOT_SETS_FILE = LAYER_B_DIR / "few_shot_pair_banks" / "few_shot_sets.json"
@@ -173,6 +174,89 @@ def read_dev_terminology() -> dict[str, Any]:
     return dictionary
 
 
+def load_run_config(path: Path) -> dict[str, Any]:
+    try:
+        raw_config = json.loads(path.read_text(encoding="utf-8-sig"))
+    except FileNotFoundError as error:
+        raise RefinementError(f"Run config file not found: {path}") from error
+    except json.JSONDecodeError as error:
+        raise RefinementError(f"Invalid JSON in run config {path}: {error}") from error
+    except OSError as error:
+        raise RefinementError(f"Could not read run config {path}: {error}") from error
+    if not isinstance(raw_config, dict):
+        raise RefinementError(f"Run config must contain a JSON object: {path}")
+
+    allowed_keys = {
+        "model",
+        "prompt_file",
+        "temperature",
+        "top_p",
+        "max_tokens",
+        "few_shot_ids",
+        "include_terminology",
+    }
+    unknown_keys = set(raw_config) - allowed_keys
+    if unknown_keys:
+        raise RefinementError(
+            f"Unknown run config keys: {', '.join(sorted(unknown_keys))}"
+        )
+
+    settings: dict[str, Any] = {
+        "model": config.OPENROUTER_MODELS.GPT_4o_mini.value,
+        "prompt_file": DEFAULT_PROMPT_FILE,
+        "temperature": 0.0,
+        "top_p": None,
+        "max_tokens": None,
+        "few_shot_ids": [],
+        "include_terminology": False,
+    }
+    model = raw_config.get("model", settings["model"])
+    if not isinstance(model, str) or not model.strip():
+        raise RefinementError("Run config 'model' must be a non-empty string.")
+    settings["model"] = model
+
+    prompt_file = raw_config.get("prompt_file")
+    if prompt_file is not None:
+        if not isinstance(prompt_file, str) or not prompt_file.strip():
+            raise RefinementError("Run config 'prompt_file' must be a non-empty path.")
+        prompt_path = Path(prompt_file)
+        settings["prompt_file"] = (
+            prompt_path if prompt_path.is_absolute() else PROJECT_ROOT / prompt_path
+        )
+
+    temperature = raw_config.get("temperature", settings["temperature"])
+    if isinstance(temperature, bool) or not isinstance(temperature, (int, float)):
+        raise RefinementError("Run config 'temperature' must be a number.")
+    settings["temperature"] = float(temperature)
+
+    top_p = raw_config.get("top_p", settings["top_p"])
+    if top_p is not None and (
+        isinstance(top_p, bool) or not isinstance(top_p, (int, float))
+    ):
+        raise RefinementError("Run config 'top_p' must be a number or null.")
+    settings["top_p"] = float(top_p) if top_p is not None else None
+
+    max_tokens = raw_config.get("max_tokens", settings["max_tokens"])
+    if max_tokens is not None and (
+        isinstance(max_tokens, bool) or not isinstance(max_tokens, int)
+    ):
+        raise RefinementError("Run config 'max_tokens' must be an integer or null.")
+    settings["max_tokens"] = max_tokens
+
+    few_shot_ids = raw_config.get("few_shot_ids", [])
+    if not isinstance(few_shot_ids, list) or not all(
+        isinstance(example_id, str) and example_id for example_id in few_shot_ids
+    ):
+        raise RefinementError("Run config 'few_shot_ids' must be an array of IDs.")
+    settings["few_shot_ids"] = few_shot_ids
+
+    include_terminology = raw_config.get("include_terminology", False)
+    if not isinstance(include_terminology, bool):
+        raise RefinementError("Run config 'include_terminology' must be true or false.")
+    settings["include_terminology"] = include_terminology
+    return settings
+
+
 def build_system_prompt(
     prompt_text: str,
     examples: list[dict[str, Any]],
@@ -237,21 +321,42 @@ def write_manifest(path: Path, manifest: dict[str, Any]) -> None:
 def run_refinement(
     transcript: str,
     *,
-    model_id: str = config.OPENROUTER_MODELS.GPT_4o_mini.value,
-    prompt_file: Path = DEFAULT_PROMPT_FILE,
-    few_shot_ids: Sequence[str] = (),
+    model_id: str | None = None,
+    prompt_file: Path | None = None,
+    few_shot_ids: Sequence[str] | None = None,
     few_shot_selection_mode: str | None = None,
     few_shot_set_name: str | None = None,
-    include_terminology: bool = False,
-    temperature: float = 0.0,
+    include_terminology: bool | None = None,
+    temperature: float | None = None,
     top_p: float | None = None,
     max_tokens: int | None = None,
+    config_file: Path | None = None,
     recording_id: str | None = None,
     source_path: Path | None = None,
     slug: str | None = None,
 ) -> RefinementRun:
     if not transcript.strip():
         raise RefinementError("Input transcript is empty.")
+    active_config_file = config_file or DEFAULT_CONFIG_FILE
+    if not active_config_file.is_absolute():
+        active_config_file = PROJECT_ROOT / active_config_file
+    settings = load_run_config(active_config_file)
+    model_id = settings["model"] if model_id is None else model_id
+    prompt_file = prompt_file or settings["prompt_file"]
+    few_shot_ids = list(
+        settings["few_shot_ids"] if few_shot_ids is None else few_shot_ids
+    )
+    include_terminology = (
+        settings["include_terminology"]
+        if include_terminology is None
+        else include_terminology
+    )
+    temperature = settings["temperature"] if temperature is None else temperature
+    top_p = settings["top_p"] if top_p is None else top_p
+    max_tokens = settings["max_tokens"] if max_tokens is None else max_tokens
+    if not prompt_file.is_absolute():
+        prompt_file = PROJECT_ROOT / prompt_file
+
     if not config.OPENROUTER_API_KEY:
         raise RefinementError(
             "OPEN_ROUTER_API_KEY is missing. Add it to the project .env file or environment."
@@ -298,13 +403,16 @@ def run_refinement(
         "model_id": model_id,
         "provider": "OpenRouter",
         "api_base_url": OPENROUTER_BASE_URL,
+        "config_file": project_path(active_config_file),
+        "config_sha256": file_hash(active_config_file),
         "prompt_file": project_path(prompt_file),
         "prompt_sha256": file_hash(prompt_file),
         "system_prompt_sha256": file_hash(system_prompt_path),
         "few_shot_example_ids": list(few_shot_ids),
         "few_shot_bank_sha256": few_shot_hash,
         "few_shot_selection": {
-            "mode": few_shot_selection_mode or ("explicit" if few_shot_ids else "none"),
+            "mode": few_shot_selection_mode
+            or ("config" if few_shot_ids else "none"),
             "set_name": few_shot_set_name,
         },
         "terminology_included": include_terminology,
@@ -386,11 +494,17 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--recording-id", help="Optional ID, e.g. audio_2.")
     parser.add_argument("--slug", help="Short label for the run-folder name.")
     parser.add_argument(
+        "--config-file",
+        type=Path,
+        default=DEFAULT_CONFIG_FILE,
+        help="JSON defaults file (default: B_transcript_refinement/run_config.json).",
+    )
+    parser.add_argument(
         "--model",
-        default=config.OPENROUTER_MODELS.GPT_4o_mini.value,
+        default=None,
         help="OpenRouter model ID.",
     )
-    parser.add_argument("--prompt-file", type=Path, default=DEFAULT_PROMPT_FILE)
+    parser.add_argument("--prompt-file", type=Path)
     few_shot_selection = parser.add_mutually_exclusive_group()
     few_shot_selection.add_argument(
         "--few-shot",
@@ -412,10 +526,11 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--terminology",
-        action="store_true",
+        action=argparse.BooleanOptionalAction,
+        default=None,
         help="Include the generated development-only terminology snapshot.",
     )
-    parser.add_argument("--temperature", type=float, default=0.0)
+    parser.add_argument("--temperature", type=float)
     parser.add_argument("--top-p", type=float)
     parser.add_argument("--max-tokens", type=int)
     return parser.parse_args()
@@ -433,10 +548,19 @@ def main() -> int:
                 raise RefinementError(f"Could not read input file {source_path}: {error}") from error
         else:
             transcript = args.text
-        few_shot_ids = resolve_few_shot_ids(
-            args.few_shot,
-            include_all=args.all_few_shots,
-            set_name=args.few_shot_set,
+        has_few_shot_override = (
+            args.all_few_shots
+            or args.few_shot_set is not None
+            or args.few_shot is not None
+        )
+        few_shot_ids = (
+            resolve_few_shot_ids(
+                args.few_shot,
+                include_all=args.all_few_shots,
+                set_name=args.few_shot_set,
+            )
+            if has_few_shot_override
+            else None
         )
         if args.all_few_shots:
             few_shot_selection_mode = "all"
@@ -444,16 +568,14 @@ def main() -> int:
             few_shot_selection_mode = "preset"
         elif args.few_shot:
             few_shot_selection_mode = "explicit"
+        elif has_few_shot_override:
+            few_shot_selection_mode = "explicit"
         else:
-            few_shot_selection_mode = "none"
+            few_shot_selection_mode = None
         result = run_refinement(
             transcript,
             model_id=args.model,
-            prompt_file=(
-                args.prompt_file
-                if args.prompt_file.is_absolute()
-                else PROJECT_ROOT / args.prompt_file
-            ),
+            prompt_file=args.prompt_file,
             few_shot_ids=few_shot_ids,
             few_shot_selection_mode=few_shot_selection_mode,
             few_shot_set_name=args.few_shot_set,
@@ -461,6 +583,7 @@ def main() -> int:
             temperature=args.temperature,
             top_p=args.top_p,
             max_tokens=args.max_tokens,
+            config_file=args.config_file,
             recording_id=args.recording_id,
             source_path=source_path,
             slug=args.slug,

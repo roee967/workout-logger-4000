@@ -1,11 +1,5 @@
 
-from whisper_stt_common import run_variant
-
-
-BASE_PROMPT = (
-    "אימון כוח: מתח, חתירה יד אחת, האק סקוואט, לג קרל, סינגל לג, דדליפט, "
-    "בנצ' פרס, שכיבות סמיכה, כפיפות בטן, סופרסט, מולטיסט, סטים, חזרות, קילו."
-)
+from whisper_stt_common import BASE_PROMPT, run_variant
 
 
 if __name__ == "__main__":

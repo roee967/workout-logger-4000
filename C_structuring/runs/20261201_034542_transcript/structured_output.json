@@ -1,0 +1,75 @@
+{
+  "session_date": null,
+  "session_name": "Isometric Leg Corrections",
+  "session_place": null,
+  "session_template": null,
+  "exercises": [
+    {
+      "verbatim_raw_text": "צריך לשנות את wall sit ל wall sit single leg",
+      "exercise_name": "wall sit single leg",
+      "sets": [
+        {
+          "rep_count": null,
+          "duration_seconds": null,
+          "weight_kg": null
+        },
+        {
+          "rep_count": null,
+          "duration_seconds": null,
+          "weight_kg": null
+        },
+        {
+          "rep_count": null,
+          "duration_seconds": null,
+          "weight_kg": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "verbatim_raw_text": "פספסת את הסט ה3 של ה לג קרל",
+      "exercise_name": "leg curl",
+      "sets": [
+        {
+          "rep_count": null,
+          "duration_seconds": null,
+          "weight_kg": null
+        },
+        {
+          "rep_count": null,
+          "duration_seconds": null,
+          "weight_kg": null
+        },
+        {
+          "rep_count": null,
+          "duration_seconds": null,
+          "weight_kg": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "verbatim_raw_text": "בקופנהאגן זה 3 סטים כאלה, לא אחד",
+      "exercise_name": "Copenhagen",
+      "sets": [
+        {
+          "rep_count": null,
+          "duration_seconds": null,
+          "weight_kg": null
+        },
+        {
+          "rep_count": null,
+          "duration_seconds": null,
+          "weight_kg": null
+        },
+        {
+          "rep_count": null,
+          "duration_seconds": null,
+          "weight_kg": null
+        }
+      ],
+      "notes": null
+    }
+  ],
+  "session_notes": "First isometric superset was 3 sets; wall sit changed to single-leg; leg curl had 3 sets; Copenhagen was 3 sets."
+}

@@ -1,42 +1,70 @@
 import os
+from pathlib import Path
+from typing import Any
+
 from openai import OpenAI
 from config import config
 import requests
 import json
-from dotenv import load_dotenv
 
-# Step 1: Read .env and inject its key-values into Python's memory
-load_dotenv(override=True)
 
-def create_open_ai_client():
+CONFIG_FILE = Path(__file__).with_name("common_functions_config.json")
+
+
+def _load_call_settings() -> dict[str, Any]:
+    settings = json.loads(CONFIG_FILE.read_text(encoding="utf-8-sig"))
+    if not isinstance(settings, dict):
+        raise ValueError(f"LLM config must contain a JSON object: {CONFIG_FILE}")
+    return settings
+
+
+def create_open_ai_client() -> OpenAI:
     client2 = OpenAI(
         base_url=config.LLM_SERVER_URL,
-        api_key=config.API_KEY  # Required by OpenAI client, ignored by Ollama
+        api_key=config.OPEN_AI_API_KEY or "local-server",
     )
     return client2
-def create_open_ai_stream_response(user_prompt, system_prompt, model_chosen=config.LOCAL_MODELS.QWEN_3B):  # FIXED: Added missing colon ':' at end of function definition
+
+
+def create_open_ai_stream_response(
+    user_prompt: str,
+    system_prompt: str | None = None,
+    model_chosen: str | None = None,
+    temperature: float | None = None,
+) -> Any:
+    settings = _load_call_settings()
     client = create_open_ai_client()
     response = client.chat.completions.create(
-        model=model_chosen,
+        model=model_chosen or settings["local_model"],
         messages=[
-            {"role": "system", "content": system_prompt},
+            {
+                "role": "system",
+                "content": system_prompt or settings["local_system_prompt"],
+            },
             {"role": "user", "content": user_prompt}
         ],
-        temperature=0.1,
+        temperature=(
+            settings["local_temperature"] if temperature is None else temperature
+        ),
         stream=True
     )
     return response
 
+
 def create_stream_openrouter(
     user_prompt: str,
-    system_prompt: str = "You are a helpful assistant.",
-    api_key: str = None,
-    model: str = "openrouter/free"
+    system_prompt: str | None = None,
+    api_key: str | None = None,
+    model: str | None = None,
+    temperature: float | None = None,
 ) -> str:
     """
     Streams the response from OpenRouter to stdout and returns the full response string.
     """
-    api_key = api_key or os.getenv("OPEN_ROUTER_API_KEY")
+    settings = _load_call_settings()
+    api_key = api_key or os.getenv("OPEN_ROUTER_API_KEY") or config.OPENROUTER_API_KEY
+    if not api_key:
+        raise RuntimeError("OPEN_ROUTER_API_KEY is missing.")
     url = "https://openrouter.ai/api/v1/chat/completions"
     
     headers = {
@@ -48,17 +76,22 @@ def create_stream_openrouter(
     }
     
     payload = {
-        "model": model,
+        "model": model or settings["openrouter_model"],
         "messages": [
-            {"role": "system", "content": system_prompt},
+            {
+                "role": "system",
+                "content": system_prompt or settings["openrouter_system_prompt"],
+            },
             {"role": "user", "content": user_prompt}
         ],
+        "temperature": (
+            settings["openrouter_temperature"] if temperature is None else temperature
+        ),
         "stream": True,
     }
 
     full_response = []
     print(f"DEBUG MODEL: '{payload.get('model')}'")
-    print(f"DEBUG API: '{headers.get('Authorization')}'")
     with requests.post(url, headers=headers, json=payload, stream=True) as response:
         response.raise_for_status()
         

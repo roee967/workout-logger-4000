@@ -20,3 +20,5 @@ Parsing Rules:
 7. deciding whether an exercise is rep-based or time-based:
    - Infer measurement type from common exercise semantics (e.g., Planks, Holds, Wall sits default to duration_seconds; Squats, Curls, Presses default to rep_count). 
    - If the text says 'plank 3 sets of 60, record duration_seconds: 60. if the text says: 'pushups for 15', record rep_count: 15.
+8. Workout naming: Always invent a fitting, descriptive workout name of 2-8 words. Do not copy a long sentence or invent a routine/template name.
+9. Relative dates: The user message includes a local reference date and time. Resolve "today", "yesterday", and similar relative dates against that reference and return the workout date as YYYY-MM-DD. If the transcript does not state or imply a date, use null.

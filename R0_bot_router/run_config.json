@@ -1,0 +1,8 @@
+{
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "system_prompt_file": "R0_bot_router\\system_prompt.md",
+  "temperature": 0.2,
+  "top_p": null,
+  "max_tokens": 400,
+  "history_messages": 8
+}

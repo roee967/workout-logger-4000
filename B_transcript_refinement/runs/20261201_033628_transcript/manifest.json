@@ -1,0 +1,50 @@
+{
+  "run_id": "20261201_033628_transcript",
+  "status": "completed",
+  "started_at": "2026-12-01T03:36:28+02:00",
+  "recording_id": null,
+  "input_source": "cli_text",
+  "input_sha256": "0340d1e3da674bd5722efcf0db48992b79c574a37ab0a0355c59561d3edfa493",
+  "model_id": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "OpenRouter",
+  "api_base_url": "https://openrouter.ai/api/v1",
+  "config_file": "B_transcript_refinement/run_config.json",
+  "config_sha256": "8ab989a30698a5f8758659db4eca14a1cd074bef170a3510f12daac380c0ed6f",
+  "prompt_file": "B_transcript_refinement/prompts/refinement/prompt3.md",
+  "prompt_sha256": "1dd35f83b62db002bfb87a397dc74a4da83f6b9e5edc8ce968467c1ff4e85864",
+  "system_prompt_sha256": "4f6e0da581328bdc004e8053a33019a89be6da2204ceff89e83bbdcdb991d51f",
+  "few_shot_example_ids": [
+    "FS-012",
+    "FS-013",
+    "FS-016",
+    "FS-017",
+    "FS-003",
+    "FS-006"
+  ],
+  "few_shot_bank_sha256": "b9c6ca5daa6f747954d07d7c9d34d789b708258e4f6ef7c8ea22c526c612fbb7",
+  "few_shot_selection": {
+    "mode": "config",
+    "set_name": null
+  },
+  "terminology_included": false,
+  "terminology_version": null,
+  "generation_parameters": {
+    "temperature": 0.0,
+    "top_p": null,
+    "max_tokens": null
+  },
+  "files": {
+    "input": "input.txt",
+    "system_prompt": "system_prompt.md",
+    "refined_output": "refined.txt"
+  },
+  "completed_at": "2026-12-01T03:37:14+02:00",
+  "response_id": "gen-1796088989-RVhiybGlTQIfuASDgLJu",
+  "response_model": "deepseek/deepseek-v4.1-flash-1017",
+  "usage": {
+    "prompt_tokens": 1040,
+    "completion_tokens": 7042,
+    "total_tokens": 8082
+  },
+  "output_sha256": "21736af9f617a47cb6e03388e49c18dc8cd1f236980f3929e4ab3b3b7314c838"
+}

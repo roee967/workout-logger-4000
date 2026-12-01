@@ -1,0 +1,7 @@
+{
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "prompt_file": "orchestration/prompts/patch_system.txt",
+  "temperature": 0.0,
+  "top_p": null,
+  "max_tokens": null
+}

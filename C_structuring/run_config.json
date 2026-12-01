@@ -1,5 +1,5 @@
 {
-  "model": "openai/gpt-4o-mini",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
   "prompt_file": "C_structuring\\sys_prompts\\sp_v1",
   "temperature": 0.0,
   "top_p": null,

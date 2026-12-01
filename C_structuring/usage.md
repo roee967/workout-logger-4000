@@ -60,6 +60,10 @@ matching config values for that invocation. Precedence is:
 
 **command line > `run_config.json` > built-in fallback**
 
+The Telegram pipeline reads the same config. The model input includes a
+separate local reference date/time; relative dates are resolved to an ISO
+calendar date. The C prompt also requires a descriptive 2–8-word workout name.
+
 For example, set your usual model and prompt in the JSON file, then override
 only the model for one run:
 

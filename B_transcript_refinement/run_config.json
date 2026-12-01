@@ -1,0 +1,9 @@
+{
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "prompt_file": "B_transcript_refinement\\prompts\\refinement\\prompt3.md",
+  "temperature": 0.0,
+  "top_p": null,
+  "max_tokens": null,
+  "few_shot_ids": ["FS-012","FS-013","FS-016","FS-017", "FS-003", "FS-006"],
+  "include_terminology": false
+}

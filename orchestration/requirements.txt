@@ -1,0 +1,4 @@
+openai>=1.0,<3
+python-dotenv>=1.0,<2
+python-telegram-bot>=21,<23
+faster-whisper>=1.2,<2

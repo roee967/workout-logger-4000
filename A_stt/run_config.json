@@ -1,0 +1,10 @@
+{
+  "model": "large-v3",
+  "device": "cuda",
+  "compute_type": "float16",
+  "language": "he",
+  "initial_prompt": "אימון כוח: מתח, חתירה יד אחת, האק סקוואט, לג קרל, סינגל לג, דדליפט, בנצ' פרס, שכיבות סמיכה, כפיפות בטן, סופרסט, מולטיסט, סטים, חזרות, קילו.",
+  "beam_size": 5,
+  "vad_filter": true,
+  "condition_on_previous_text": false
+}

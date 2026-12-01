@@ -181,18 +181,32 @@ def mark_failed(
 def run_structuring(
     transcript: str,
     *,
-    model_id: str = config.OPENROUTER_MODELS.GPT_4o_mini.value,
-    prompt_file: Path = DEFAULT_PROMPT_FILE,
-    temperature: float = 0.0,
+    model_id: str | None = None,
+    prompt_file: Path | None = None,
+    temperature: float | None = None,
     top_p: float | None = None,
     max_tokens: int | None = None,
     recording_id: str | None = None,
     source_path: Path | None = None,
     slug: str | None = None,
     config_file: Path | None = None,
+    reference_datetime: datetime | None = None,
 ) -> StructuringRun:
     if not transcript.strip():
         raise StructuringError("Input transcript is empty.")
+    active_config_file = config_file or DEFAULT_CONFIG_FILE
+    if not active_config_file.is_absolute():
+        active_config_file = PROJECT_ROOT / active_config_file
+    settings = load_run_config(active_config_file)
+    model_id = settings["model"] if model_id is None else model_id
+    prompt_file = prompt_file or settings["prompt_file"]
+    temperature = settings["temperature"] if temperature is None else temperature
+    top_p = settings["top_p"] if top_p is None else top_p
+    max_tokens = settings["max_tokens"] if max_tokens is None else max_tokens
+    if not prompt_file.is_absolute():
+        prompt_file = PROJECT_ROOT / prompt_file
+    reference_datetime = (reference_datetime or datetime.now().astimezone()).astimezone()
+
     if not config.OPENROUTER_API_KEY:
         raise StructuringError(
             "OPEN_ROUTER_API_KEY is missing. Add it to the project .env file or environment."
@@ -237,14 +251,15 @@ def run_structuring(
         "recording_id": recording_id,
         "input_source": project_path(source_path) if source_path else "cli_text",
         "input_sha256": hashlib.sha256(transcript.encode("utf-8")).hexdigest(),
+        "reference_datetime": reference_datetime.isoformat(timespec="seconds"),
         "model_id": model_id,
         "provider": "OpenRouter",
         "api_base_url": OPENROUTER_BASE_URL,
         "prompt_file": project_path(prompt_file),
         "prompt_sha256": file_hash(prompt_file),
         "system_prompt_sha256": hashlib.sha256(prompt_text.encode("utf-8")).hexdigest(),
-        "config_file": project_path(config_file) if config_file else None,
-        "config_sha256": file_hash(config_file) if config_file else None,
+        "config_file": project_path(active_config_file),
+        "config_sha256": file_hash(active_config_file),
         "schema_name": "WorkoutSession",
         "schema_file": project_path(LAYER_C_DIR / "pydantic_schemas.py"),
         "schema_sha256": hashlib.sha256(schema_text.encode("utf-8")).hexdigest(),
@@ -268,7 +283,14 @@ def run_structuring(
             {"role": "system", "content": prompt_text},
             {
                 "role": "user",
-                "content": "Extract the workout session from this transcript:\n\n" + transcript,
+                "content": (
+                    "Reference date and time (local): "
+                    f"{reference_datetime.isoformat(timespec='seconds')}.\n"
+                    "Use this only to resolve relative dates stated in the transcript. "
+                    "Do not treat it as workout content.\n\n"
+                    "Extract the workout session from this transcript:\n\n"
+                    + transcript
+                ),
             },
         ],
         "response_format": {

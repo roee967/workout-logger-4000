@@ -1,0 +1,8 @@
+{
+  "local_model": "qwen2.5:3b",
+  "local_system_prompt": "You are a helpful assistant.",
+  "local_temperature": 0.1,
+  "openrouter_model": "openrouter/free",
+  "openrouter_system_prompt": "You are a helpful assistant.",
+  "openrouter_temperature": 0.1
+}

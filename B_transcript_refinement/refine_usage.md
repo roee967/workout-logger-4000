@@ -9,6 +9,10 @@ Each invocation makes a real API request. Make sure the configured OpenRouter
 account and selected model are appropriate before running it. Review the
 refined transcript, especially all numbers, units, and workout details.
 
+Persistent defaults live in `B_transcript_refinement\run_config.json`. The
+Telegram pipeline reads this file too. Command-line options override the file
+for one invocation.
+
 ## Before the first run
 
 1. Set `OPEN_ROUTER_API_KEY` in the project-root `.env` file or in your
@@ -43,19 +47,20 @@ paths. Absolute paths are also accepted.
 
 | Option | Required? | Meaning |
 | --- | --- | --- |
+| `--config-file PATH` | No | JSON defaults file; defaults to `B_transcript_refinement\run_config.json`. |
 | `--input PATH` | One of `--input` or `--text` | Read a transcript from a text file. |
 | `--text TEXT` | One of `--input` or `--text` | Supply transcript text directly. Useful for pipeline callers or quick tests. |
 | `--recording-id ID` | No | Optional recording label, such as `audio_2`. It is saved in the run manifest; it does not select or read the input file. |
 | `--slug TEXT` | No | Optional short label for the run folder, such as `--slug try_1`. It is a label, not a model or prompt setting. |
 | `--model MODEL_ID` | No | OpenRouter chat model ID. See [Model](#model) below. |
 | `--prompt-file PATH` | No | Prompt file to use. Defaults to `B_transcript_refinement\prompts\refinement\prompt3.md`. |
-| `--few-shot ID [ID ...]` | No | Add one or more example IDs directly. |
+| `--few-shot ID [ID ...]` | No | Override configured examples with one or more IDs. |
 | `--all-few-shots` | No | Include every example in the bank. |
 | `--few-shot-set NAME` | No | Use a named, reusable example set from `few_shot_pair_banks\few_shot_sets.json`. |
-| `--terminology` | No | Include the development-only terminology snapshot in the system prompt. Omit it to exclude the dictionary. |
-| `--temperature NUMBER` | No | Sampling control from `0` to `2`. Defaults to `0`. |
-| `--top-p NUMBER` | No | Optional sampling control greater than `0` and at most `1`. Omitted unless supplied. |
-| `--max-tokens NUMBER` | No | Optional maximum number of generated tokens; must be positive. Omitted unless supplied. |
+| `--terminology` / `--no-terminology` | No | Override whether the development-only terminology snapshot is included. |
+| `--temperature NUMBER` | No | Override configured temperature (0 to 2). |
+| `--top-p NUMBER` | No | Override configured top-p; `null` in config omits it. |
+| `--max-tokens NUMBER` | No | Override configured token limit; `null` in config omits it. |
 
 ### Recording ID
 
@@ -98,8 +103,8 @@ The `--model` value is an OpenRouter model ID, usually written as
 --model openai/gpt-4o-mini
 ```
 
-If `--model` is omitted, the default is `openai/gpt-4o-mini`, read from
-`config.OPENROUTER_MODELS.GPT_4o_mini` in `config.py`. You can supply another
+If `--model` is omitted, the default is read from `run_config.json`
+(initially `openai/gpt-4o-mini`). You can supply another
 model ID supported by OpenRouter's chat-completions API. The model ID is
 recorded in the run manifest.
 
@@ -132,7 +137,8 @@ example:
 --few-shot FS-001 FS-003 FS-004
 ```
 
-The option accepts multiple IDs after one flag. It can also be repeated:
+The option accepts multiple IDs after one flag. It can also be repeated. When
+no few-shot override is provided, the configured `few_shot_ids` are used:
 
 ```powershell
 --few-shot FS-001 FS-003 --few-shot FS-004
@@ -172,7 +178,8 @@ a name, optional description, and an `example_ids` array, for example:
 
 Use the set name—not its ID list—in the command. The direct IDs, all-examples
 switch, and named set are alternative selection modes; use only one mode per
-run. Omit all three to use no examples. In each mode the script checks IDs and
+run. If all three are omitted, `run_config.json`'s `few_shot_ids` are used
+(empty by default). In each mode the script checks IDs and
 blocks examples sourced from the held-out test split. Selected IDs, selection
 mode, set name when applicable, and the bank hash are recorded in the run
 manifest.

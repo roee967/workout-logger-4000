@@ -1,0 +1,41 @@
+{
+  "run_id": "20261201_033716_transcript",
+  "status": "completed",
+  "started_at": "2026-12-01T03:37:16+02:00",
+  "recording_id": null,
+  "input_source": "cli_text",
+  "input_sha256": "21736af9f617a47cb6e03388e49c18dc8cd1f236980f3929e4ab3b3b7314c838",
+  "reference_datetime": "2026-12-01T03:36:05+02:00",
+  "model_id": "openai/gpt-4o-mini",
+  "provider": "OpenRouter",
+  "api_base_url": "https://openrouter.ai/api/v1",
+  "prompt_file": "C_structuring/sys_prompts/sp_v1",
+  "prompt_sha256": "e73c048cbd1bae7a3dcf0ce051c1028f834f87574125ff1083675d04c192fa7e",
+  "system_prompt_sha256": "0a19b18c761c35e0f66fa8bdceee27a8e9868d227977a4dd95e2b9b2bee05219",
+  "config_file": "C_structuring/run_config.json",
+  "config_sha256": "5d226bdbb0c48b71c5ccd638c29ce9fb85cdbde0fb5cf6c051312c21aeb6f131",
+  "schema_name": "WorkoutSession",
+  "schema_file": "C_structuring/pydantic_schemas.py",
+  "schema_sha256": "fa2acd9c6014c441832aaf3fe18a30360f394e9006d2f349aef25a0767dc8342",
+  "generation_parameters": {
+    "temperature": 0.0,
+    "top_p": null,
+    "max_tokens": null
+  },
+  "files": {
+    "input": "input.txt",
+    "system_prompt": "system_prompt.txt",
+    "raw_response": "raw_response.txt",
+    "structured_output": "structured_output.json"
+  },
+  "completed_at": "2026-12-01T03:37:22+02:00",
+  "response_id": "gen-1796089037-2cKl2xX3dAnqq0UCiwVx",
+  "response_model": "openai/gpt-4o-mini",
+  "usage": {
+    "prompt_tokens": 1629,
+    "completion_tokens": 601,
+    "total_tokens": 2230
+  },
+  "raw_response_sha256": "cc09f9c452a229a3b64106a92b2291c441e27a1282bd436a534c30e6dfbc52ab",
+  "structured_output_sha256": "ccd82fdda698f2dc9b3daf9cf2ede9db1660c13b131ea6dd0e264bcf91d643c2"
+}

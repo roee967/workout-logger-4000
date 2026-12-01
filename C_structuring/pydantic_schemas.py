@@ -32,10 +32,10 @@ class WorkoutSession(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
     session_date: Optional[str] = Field(
-        ..., description="Explicit or relative date mentioned (e.g., '2026-09-29', 'yesterday', 'this morning'). Null when absent."
+        ..., description="Workout date as YYYY-MM-DD. Resolve relative dates using the supplied reference date and time. Null when absent."
     )
     session_name: str = Field(
-        ..., description="Short descriptive title for the workout (e.g., 'Upper Body Push', 'Leg Day')."
+        ..., description="Fitting, descriptive workout title of 2-8 words (e.g., 'Upper Body Push', 'Leg Day')."
     )
     session_place: Optional[str] = Field(
         ..., description="Location if mentioned (e.g., 'gym', 'outdoors', 'home'). Null when absent."
