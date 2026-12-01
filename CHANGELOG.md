@@ -44,3 +44,8 @@ Notable changes to the workout logger, newest first.
   instead of the unavailable `Connection.executemany`.
 - Added component documentation and usage guides for the bot, orchestration,
   and PostgreSQL data layer.
+
+### To do
+- requesting a workout fix is not intuitive. maybe introduce some buttons instead of making an llm call every time.
+- there needs to be an accumilating bank of exercises and some kind of validation with pydantic - let the llm decide from the bank of exercises what best fits the description, or whether it is a new exercise all together.
+- the router does not operate cleanly. maybe buttons are the fix. i need to decide what the router can do - if it has more capabilities, it affects the straightforwardness of the pipeline. maybe buttons for - analysis/log workout then we know at least in what realm we're in.
